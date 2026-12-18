@@ -1,7 +1,7 @@
 {
     "graduate": [
         {
-            "avatar": "data\/images\/JoshuaLaPlante-2019-02-05-11-02-14.png",
+            "avatar": "data/images/JoshuaLaPlante-2019-02-05-11-02-14.png",
             "type": "graduate-ms",
             "year": "2019",
             "school": "UMass Dartmouth",
@@ -11,11 +11,11 @@
             "firstname": "Joshua",
             "middlename": "",
             "lastname": "LaPlante",
-            "bio": "<p>Hello!<\/p>\n<p>My name is Joshua LaPlante and I am a Senior Software Engineer at a healthcare technology company in beautiful Bedford MA.<\/p>\n<p>I graduated UMass Lowell in 2007 and I am currently a CIS grad student at UMass Dartmouth.<\/p>",
+            "bio": "<p>Hello!</p>\n<p>My name is Joshua LaPlante and I am a Senior Software Engineer at a healthcare technology company in beautiful Bedford MA.</p>\n<p>I graduated UMass Lowell in 2007 and I am currently a CIS grad student at UMass Dartmouth.</p>",
             "id": "6V66tIYUTj"
         },
         {
-            "avatar": "data\/images\/RuiMing-2019-02-06-06-02-23.png",
+            "avatar": "data/images/RuiMing-2019-02-06-06-02-23.png",
             "type": "graduate-ms",
             "year": "2019",
             "school": "UMass Dartmouth",
@@ -24,7 +24,7 @@
             "lastname": "Ming",
             "email": "rming@umassd.edu",
             "email2": "mingerui98@Gmail.com",
-            "bio": "<p><span style=\"background-color: #ffffff; color: #111111; font-family: Ubuntu, Arial, Tahoma; font-size: 16.0016px;\">Obtained my B.S. degree at Tianjin University of Technology.<\/span><\/p>\n<p><span style=\"color: #111111; font-family: Ubuntu, Arial, Tahoma; font-size: 16.0016px; background-color: #ffffff;\">Currently a M.S. student in Computer &amp; Information Science at UMass Dartmouth.<\/span><\/p>",
+            "bio": "<p><span style=\"background-color: #ffffff; color: #111111; font-family: Ubuntu, Arial, Tahoma; font-size: 16.0016px;\">Obtained my B.S. degree at Tianjin University of Technology.</span></p>\n<p><span style=\"color: #111111; font-family: Ubuntu, Arial, Tahoma; font-size: 16.0016px; background-color: #ffffff;\">Currently a M.S. student in Computer &amp; Information Science at UMass Dartmouth.</span></p>",
             "id": "LsWSt8awev",
             "file": "",
             "country": "",
@@ -33,7 +33,7 @@
             "endDate": ""
         },
         {
-            "avatar": "data\/images\/YucongCao-2018-01-06-01-01-49.jpg",
+            "avatar": "data/images/YucongCao-2018-01-06-01-01-49.jpg",
             "type": "graduate-ms",
             "year": "2019",
             "school": "UMass Dartmouth",
@@ -48,12 +48,12 @@
             "state": "",
             "startDate": "",
             "endDate": "",
-            "bio": "<p><span style=\"background-color: #ffffff; color: #000000;\"><span style=\"color: rgba(0, 0, 0, 0.87); font-family: Lato, sans-serif;\">Received a B.S. from Nanjing University of posts and telecommunications&nbsp;in 2012. (<\/span><\/span><span style=\"background-color: #ffffff; color: #000000;\"><span style=\"color: rgba(0, 0, 0, 0.87); font-family: Lato, sans-serif;\">\u66f9\u5b87\u806a)<\/span><\/span><\/p>\n<p><span style=\"background-color: #ffffff; color: #000000;\"><span style=\"color: rgba(0, 0, 0, 0.87); font-family: Lato, sans-serif;\">Currently working on Master's Thesis.<\/span><\/span><\/p>",
+            "bio": "<p><span style=\"background-color: #ffffff; color: #000000;\"><span style=\"color: rgba(0, 0, 0, 0.87); font-family: Lato, sans-serif;\">Received a B.S. from Nanjing University of posts and telecommunications&nbsp;in 2012. (</span></span><span style=\"background-color: #ffffff; color: #000000;\"><span style=\"color: rgba(0, 0, 0, 0.87); font-family: Lato, sans-serif;\">曹宇聪)</span></span></p>\n<p><span style=\"background-color: #ffffff; color: #000000;\"><span style=\"color: rgba(0, 0, 0, 0.87); font-family: Lato, sans-serif;\">Currently working on Master's Thesis.</span></span></p>",
             "email2": "leon_caoyc@hotmail.com",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/yucong-cao-1aa41b168\/"
+            "linkedin": "https://www.linkedin.com/in/yucong-cao-1aa41b168/"
         },
         {
-            "avatar": "data\/images\/MinhHaiHa-2018-01-19-04-01-00.jpg",
+            "avatar": "data/images/MinhHaiHa-2018-01-19-04-01-00.jpg",
             "type": "graduate-ms",
             "firstname": "Minh Hai",
             "lastname": "Ha",
@@ -62,7 +62,7 @@
             "fullname": "Minh Hai Ha",
             "school": "UMass Dartmouth",
             "facebook": "",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/haiminhha\/",
+            "linkedin": "https://www.linkedin.com/in/haiminhha/",
             "middlename": "",
             "year": "2019",
             "email2": "hai@gmail.com",
@@ -71,27 +71,10 @@
             "startDate": "",
             "endDate": "",
             "homepage": null,
-            "bio": "<p>Currently working on Master's Thesis.<\/p>"
+            "bio": "<p>Currently working on Master's Thesis.</p>"
         },
         {
-            "avatar": "data\/images\/AlvinThamrin-2019-02-06-03-02-49.jpg",
-            "type": "graduate-ms",
-            "year": "2020",
-            "school": "UMass Dartmouth",
-            "email": "alvintham@live.com",
-            "firstname": "Alvin",
-            "lastname": "Thamrin",
-            "email2": "athamrin@umassd.edu",
-            "id": "MFjQkL0itm",
-            "bio": "<p><span style=\"color: rgba(0, 0, 0, 0.87); font-family: Lato, sans-serif; font-size: 16px; background-color: #ffffff;\">Received a B.S. from the University of Massachusetts Dartmouth in 2018.&nbsp;<\/span><br style=\"color: rgba(0, 0, 0, 0.87); font-family: Lato, sans-serif; font-size: 16px; background-color: #ffffff;\" \/><span style=\"color: rgba(0, 0, 0, 0.87); font-family: Lato, sans-serif; font-size: 16px; background-color: #ffffff;\">Currently in the M.S. program at the University of Massachusetts Dartmouth.<\/span><\/p>",
-            "file": "",
-            "country": "",
-            "state": "",
-            "startDate": "",
-            "endDate": ""
-        },
-        {
-            "avatar": "data\/images\/WilliamScott-2019-03-01-02-03-37.png",
+            "avatar": "data/images/WilliamScott-2019-03-01-02-03-37.png",
             "type": "graduate-ms",
             "year": "2019",
             "school": "UMass Dartmouth",
@@ -100,7 +83,7 @@
             "middlename": "",
             "lastname": "Scott",
             "email": "wscott@umassd.edu",
-            "bio": "<p>Graduated from Cedarville University in 2014 with a BS in Electrical Engineering.<\/p>\n<p>Currently working as a systems engineer at Ally Invest in Charlotte, North Carolina.<\/p>",
+            "bio": "<p>Graduated from Cedarville University in 2014 with a BS in Electrical Engineering.</p>\n<p>Currently working as a systems engineer at Ally Invest in Charlotte, North Carolina.</p>",
             "id": "s1FmtueNW0",
             "country": "",
             "state": "",
@@ -111,7 +94,7 @@
     "alumni": [
         {
             "type": "alumni",
-            "avatar": "data\/images\/YuhanZhang-2019-02-24-10-02-10.jpg",
+            "avatar": "data/images/YuhanZhang-2019-02-24-10-02-10.jpg",
             "firstname": "Yuhan",
             "lastname": "Zhang",
             "year": "2015",
@@ -122,7 +105,7 @@
             "firstlast": "Yuhan Zhang"
         },
         {
-            "avatar": "images\/noimage.png",
+            "avatar": "images/noimage.png",
             "type": "alumni",
             "year": "2013",
             "school": "UMass Dartmouth",
@@ -139,10 +122,10 @@
             "endDate": "",
             "homepage": null,
             "facebook": null,
-            "linkedin": "https:\/\/www.linkedin.com\/in\/ran-wei-40305197\/"
+            "linkedin": "https://www.linkedin.com/in/ran-wei-40305197/"
         },
         {
-            "avatar": "data\/images\/AnkitGoel-2018-01-16-04-01-55.jpg",
+            "avatar": "data/images/AnkitGoel-2018-01-16-04-01-55.jpg",
             "type": "alumni",
             "year": "2010",
             "school": "UMass Dartmouth",
@@ -151,7 +134,7 @@
             "email": "ankitgoel2004@gmail.com",
             "id": "JXgdrHWDx8",
             "file": "",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/ankitgoel2004\/",
+            "linkedin": "https://www.linkedin.com/in/ankitgoel2004/",
             "employer": "Property Proctor",
             "position": "Chief Technology Officer",
             "state": "Maharashtra",
@@ -160,7 +143,7 @@
             "endDate": ""
         },
         {
-            "avatar": "images\/noimage.png",
+            "avatar": "images/noimage.png",
             "type": "alumni",
             "year": "2008",
             "school": "UMass Dartmouth",
@@ -176,10 +159,10 @@
             "endDate": "",
             "homepage": null,
             "facebook": null,
-            "linkedin": "https:\/\/www.linkedin.com\/in\/karthikreddy09\/"
+            "linkedin": "https://www.linkedin.com/in/karthikreddy09/"
         },
         {
-            "avatar": "images\/noimage.png",
+            "avatar": "images/noimage.png",
             "type": "alumni",
             "year": "2009",
             "school": "UMass Dartmouth",
@@ -195,10 +178,10 @@
             "endDate": "",
             "homepage": null,
             "facebook": null,
-            "linkedin": "https:\/\/www.linkedin.com\/in\/chris-bates-08b29214\/"
+            "linkedin": "https://www.linkedin.com/in/chris-bates-08b29214/"
         },
         {
-            "avatar": "data\/images\/DeeptiBhalerao-2018-01-16-04-01-54.jpg",
+            "avatar": "data/images/DeeptiBhalerao-2018-01-16-04-01-54.jpg",
             "type": "alumni",
             "year": "2014",
             "school": "UMass Dartmouth",
@@ -209,7 +192,7 @@
             "fullname": "Deepti S. Bhalerao",
             "id": "FcUNYFkuIQ",
             "file": "",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/deeptibhalerao\/",
+            "linkedin": "https://www.linkedin.com/in/deeptibhalerao/",
             "employer": "The MathWorks",
             "position": "Software Engineer",
             "state": "MA",
@@ -218,7 +201,7 @@
             "endDate": ""
         },
         {
-            "avatar": "data\/images\/HarmeetChawla-2018-01-16-04-01-25.jpg",
+            "avatar": "data/images/HarmeetChawla-2018-01-16-04-01-25.jpg",
             "type": "alumni",
             "year": "2011",
             "school": "UMass Dartmouth",
@@ -236,10 +219,10 @@
             "endDate": "",
             "homepage": null,
             "facebook": null,
-            "linkedin": "https:\/\/www.linkedin.com\/in\/harmeetchawla\/"
+            "linkedin": "https://www.linkedin.com/in/harmeetchawla/"
         },
         {
-            "avatar": "data\/images\/VishnuKumar-2018-01-16-05-01-45.jpg",
+            "avatar": "data/images/VishnuKumar-2018-01-16-05-01-45.jpg",
             "type": "alumni",
             "year": "2016",
             "school": "UMass Dartmouth",
@@ -251,18 +234,18 @@
             "state": "PA",
             "country": "USA",
             "email": "vkumar@umassd.edu",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/vishnu-vardhan-kumar-p-a1b720140\/",
+            "linkedin": "https://www.linkedin.com/in/vishnu-vardhan-kumar-p-a1b720140/",
             "id": "4Jw4KbUvvx"
         },
         {
-            "avatar": "data\/images\/HariniPughazhendi-2019-02-24-10-02-35.jpg",
+            "avatar": "data/images/HariniPughazhendi-2019-02-24-10-02-35.jpg",
             "type": "alumni",
             "year": "2016",
             "school": "UMass Dartmouth",
             "email": "hughazhendi@umassd.edu",
             "firstname": "Harini",
             "lastname": "Pughazhendi",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/harini-pughazhendi-18711aa3\/",
+            "linkedin": "https://www.linkedin.com/in/harini-pughazhendi-18711aa3/",
             "position": "Software Developer",
             "employer": "Deloitte",
             "state": "PA",
@@ -270,14 +253,14 @@
             "id": "ZWE6eZdU2K"
         },
         {
-            "avatar": "data\/images\/KirtiDighe-2018-01-16-05-01-11.jpg",
+            "avatar": "data/images/KirtiDighe-2018-01-16-05-01-11.jpg",
             "type": "alumni",
             "year": "2015",
             "school": "UMass Dartmouth",
             "firstname": "Kirti",
             "lastname": "Dighe",
             "email": "kdighe@umassd.edu",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/kirti-dighe-9377b481\/",
+            "linkedin": "https://www.linkedin.com/in/kirti-dighe-9377b481/",
             "position": "Associate Technical Consultant",
             "employer": "Perficient",
             "state": "NJ",
@@ -285,7 +268,7 @@
             "id": "HH7I5VahSC"
         },
         {
-            "avatar": "images\/noimage.png",
+            "avatar": "images/noimage.png",
             "type": "alumni",
             "year": "2012",
             "school": "University of Illinois at Chicago",
@@ -300,10 +283,10 @@
             "prefix": "Dr.",
             "startDate": "",
             "endDate": "",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/fei-dong-b5171514\/"
+            "linkedin": "https://www.linkedin.com/in/fei-dong-b5171514/"
         },
         {
-            "avatar": "data\/images\/BenjaminFord-2018-01-16-04-01-19.jpg",
+            "avatar": "data/images/BenjaminFord-2018-01-16-04-01-19.jpg",
             "type": "alumni",
             "year": "2010",
             "school": "UMass Dartmouth",
@@ -313,25 +296,25 @@
             "id": "q46sftcyNn",
             "email2": "",
             "employer": "Aptima, Inc.",
-            "position": "Research Engineer\/Data Scientist",
+            "position": "Research Engineer/Data Scientist",
             "state": "Massachusetts",
             "country": "USA",
             "startDate": "",
             "endDate": "",
             "homepage": null,
             "facebook": null,
-            "linkedin": "https:\/\/www.linkedin.com\/in\/benjaminfordcs\/",
+            "linkedin": "https://www.linkedin.com/in/benjaminfordcs/",
             "prefix": "Dr."
         },
         {
-            "avatar": "data\/images\/YashwanthNandanam-2018-01-16-04-01-43.jpg",
+            "avatar": "data/images/YashwanthNandanam-2018-01-16-04-01-43.jpg",
             "type": "alumni",
             "year": "2016",
             "school": "UMass Dartmouth",
             "firstname": "Yashwanth",
             "lastname": "Nandanam",
             "email": "ynandanam@umassd.edu",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/yashwanth-nandanam-1a33a7112\/",
+            "linkedin": "https://www.linkedin.com/in/yashwanth-nandanam-1a33a7112/",
             "employer": "Adecco Group",
             "position": "Network Test Engineer",
             "state": "CA",
@@ -339,7 +322,7 @@
             "id": "DPPNMQ2JVM"
         },
         {
-            "avatar": "data\/images\/LaxmanPothamshetti-2019-02-24-10-02-24.jpg",
+            "avatar": "data/images/LaxmanPothamshetti-2019-02-24-10-02-24.jpg",
             "type": "alumni",
             "year": "2015",
             "school": "UMass Dartmouth",
@@ -353,15 +336,15 @@
             "id": "3tDcfXDEkA",
             "homepage": null,
             "facebook": null,
-            "linkedin": "https:\/\/www.linkedin.com\/in\/laxman-pothamshetti-03256b156\/"
+            "linkedin": "https://www.linkedin.com/in/laxman-pothamshetti-03256b156/"
         },
         {
-            "avatar": "data\/images\/SaiYellanki-2018-01-16-07-01-53.jpg",
+            "avatar": "data/images/SaiYellanki-2018-01-16-07-01-53.jpg",
             "type": "alumni",
             "year": "2014",
             "school": "UMass Dartmouth",
             "email": "syellanki7@gmail.com",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/sai-yellanki-a61414a1\/",
+            "linkedin": "https://www.linkedin.com/in/sai-yellanki-a61414a1/",
             "employer": "Citizens Bank",
             "position": "Release Manager",
             "state": "MA",
@@ -371,7 +354,7 @@
             "id": "sha19M9lBT"
         },
         {
-            "avatar": "data\/images\/AnoopVeerepalli-2018-01-16-07-01-53.jpg",
+            "avatar": "data/images/AnoopVeerepalli-2018-01-16-07-01-53.jpg",
             "type": "alumni",
             "year": "2014",
             "school": "UMass Dartmouth",
@@ -382,11 +365,11 @@
             "employer": "Fidelity Investments",
             "state": "New Hampshire",
             "country": "USA",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/anoop-krishna-reddy-veerepalli-ab0670b7\/",
+            "linkedin": "https://www.linkedin.com/in/anoop-krishna-reddy-veerepalli-ab0670b7/",
             "id": "NYvSQRIIAY"
         },
         {
-            "avatar": "data\/images\/AlokGadgil-2018-01-16-07-01-57.jpg",
+            "avatar": "data/images/AlokGadgil-2018-01-16-07-01-57.jpg",
             "type": "alumni",
             "year": "2013",
             "school": "UMass Dartmouth",
@@ -398,17 +381,17 @@
             "state": "Detroit, Michigan",
             "country": "USA",
             "id": "3VWGnR8nIe",
-            "homepage": "http:\/\/vizualize.me\/alokgadgil",
+            "homepage": "http://vizualize.me/alokgadgil",
             "facebook": null,
-            "linkedin": "https:\/\/www.linkedin.com\/in\/alokgadgil\/"
+            "linkedin": "https://www.linkedin.com/in/alokgadgil/"
         },
         {
-            "avatar": "data\/images\/GreggBailey-2018-01-16-07-01-43.jpg",
+            "avatar": "data/images/GreggBailey-2018-01-16-07-01-43.jpg",
             "type": "alumni",
             "year": "2013",
             "school": "UMass Dartmouth",
             "email": "gbailey@umassd.edu",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/greggbailey\/",
+            "linkedin": "https://www.linkedin.com/in/greggbailey/",
             "position": "Software Engineer",
             "employer": "VoltServer Inc.",
             "state": "East Greenwich, RI",
@@ -418,14 +401,14 @@
             "id": "r5SKHAzHW9"
         },
         {
-            "avatar": "data\/images\/MayurChougule-2018-01-16-07-01-46.jpg",
+            "avatar": "data/images/MayurChougule-2018-01-16-07-01-46.jpg",
             "type": "alumni",
             "year": "2013",
             "school": "UMass Dartmouth",
             "firstname": "Mayur",
             "lastname": "Chougule",
             "email": "mchougule1@yahoo.com",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/mayur-chougule-55b09729\/",
+            "linkedin": "https://www.linkedin.com/in/mayur-chougule-55b09729/",
             "position": "Software Engineer",
             "employer": "QuantumBlack - McKinsey & Company",
             "state": "Greater Boston Area",
@@ -433,14 +416,14 @@
             "id": "W8QukobCYr"
         },
         {
-            "avatar": "data\/images\/KarthikPrasad-2018-01-16-07-01-02.jpg",
+            "avatar": "data/images/KarthikPrasad-2018-01-16-07-01-02.jpg",
             "type": "alumni",
             "year": "2012",
             "school": "UMass Dartmouth",
             "firstname": "Karthik",
             "lastname": "Prasad",
             "email": "ksp17788@hotmail.com",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/kprasad07\/",
+            "linkedin": "https://www.linkedin.com/in/kprasad07/",
             "employer": "PlayStation",
             "position": "Staff Software Engineer",
             "state": "San Francisco Bay Area",
@@ -448,14 +431,14 @@
             "id": "GXO1SenGsZ"
         },
         {
-            "avatar": "data\/images\/AmeyaLad-2018-01-16-07-01-06.jpg",
+            "avatar": "data/images/AmeyaLad-2018-01-16-07-01-06.jpg",
             "type": "alumni",
             "year": "2012",
             "school": "UMass Dartmouth",
             "firstname": "Ameya",
             "lastname": "Lad",
             "email": "lad.ameya10@gmail.com",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/ameyalad\/",
+            "linkedin": "https://www.linkedin.com/in/ameyalad/",
             "employer": "Infinera",
             "position": "Software Engineer",
             "state": "CA",
@@ -463,7 +446,7 @@
             "id": "84AW4k2Z6i"
         },
         {
-            "avatar": "data\/images\/AshokPeeta-2018-01-16-07-01-56.jpg",
+            "avatar": "data/images/AshokPeeta-2018-01-16-07-01-56.jpg",
             "type": "alumni",
             "year": "2013",
             "school": "UMass Dartmouth",
@@ -477,14 +460,14 @@
             "id": "esu8VTo0ap"
         },
         {
-            "avatar": "data\/images\/AmitAhirrao-2018-01-16-08-01-13.jpg",
+            "avatar": "data/images/AmitAhirrao-2018-01-16-08-01-13.jpg",
             "type": "alumni",
             "year": "2009",
             "school": "UMass Dartmouth",
             "email": "amitahirrao@msn.com",
             "firstname": "Amit",
             "lastname": "Ahirrao",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/amitahirrao\/",
+            "linkedin": "https://www.linkedin.com/in/amitahirrao/",
             "position": "Senior Software Engineer",
             "employer": "Apple",
             "state": "San Francisco Bay Area",
@@ -492,12 +475,12 @@
             "id": "rVY45ty83O"
         },
         {
-            "avatar": "data\/images\/SravanPatti-2018-01-16-08-01-27.jpg",
+            "avatar": "data/images/SravanPatti-2018-01-16-08-01-27.jpg",
             "type": "alumni",
             "year": "2007",
             "school": "UMass Dartmouth",
             "email": "sravan.patti@gmail.com",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/sravan-patti-b952b22\/",
+            "linkedin": "https://www.linkedin.com/in/sravan-patti-b952b22/",
             "employer": "MathWorks",
             "position": "Senior Software Engineer",
             "state": "Natick, Massachusetts",
@@ -507,7 +490,7 @@
             "id": "GVvst7SnOx"
         },
         {
-            "avatar": "images\/noimage.png",
+            "avatar": "images/noimage.png",
             "type": "alumni",
             "year": "2011",
             "school": "UMass Dartmouth",
@@ -517,13 +500,13 @@
             "email": "daniel.fitch@live.com",
             "fullname": "Daniel F. Fitch",
             "id": "qwjhFqatSX",
-            "facebook": "https:\/\/facebook.com",
-            "linkedin": "https:\/\/www.linkedin.com",
+            "facebook": "https://facebook.com",
+            "linkedin": "https://www.linkedin.com",
             "startDate": "",
             "endDate": ""
         },
         {
-            "avatar": "data\/images\/JoseManuelPernas-2018-01-17-05-01-53.jpg",
+            "avatar": "data/images/JoseManuelPernas-2018-01-17-05-01-53.jpg",
             "type": "alumni",
             "year": "2004",
             "school": "UMass Dartmouth",
@@ -533,18 +516,18 @@
             "email": "jpernas@umassd.edu",
             "id": "aMSplRllJX",
             "file": "",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/manuelvalladares\/",
+            "linkedin": "https://www.linkedin.com/in/manuelvalladares/",
             "employer": "Avature",
             "position": "Developer",
             "state": "Madrid Area",
             "country": "Spain",
             "startDate": "",
             "endDate": "",
-            "homepage": "https:\/\/twitter.com\/mavallad",
+            "homepage": "https://twitter.com/mavallad",
             "facebook": ""
         },
         {
-            "avatar": "data\/images\/Tsung-TaTu-2018-01-17-09-01-39.jpg",
+            "avatar": "data/images/Tsung-TaTu-2018-01-17-09-01-39.jpg",
             "type": "alumni",
             "year": "2004",
             "school": "UMass Dartmouth",
@@ -552,12 +535,12 @@
             "lastname": "Tu",
             "email": "ttu@umassd.edu",
             "id": "c1GDaTj1FQ",
-            "homepage": "https:\/\/plus.google.com\/101524040440392012823",
+            "homepage": "https://plus.google.com/101524040440392012823",
             "facebook": null,
             "linkedin": null
         },
         {
-            "avatar": "images\/noimage.png",
+            "avatar": "images/noimage.png",
             "type": "alumni",
             "year": "2005",
             "school": "UMass Dartmouth",
@@ -567,7 +550,7 @@
             "id": "gaxmOu7zg4"
         },
         {
-            "avatar": "data\/images\/RinkeshPatel-2018-01-18-04-01-14.jpg",
+            "avatar": "data/images/RinkeshPatel-2018-01-18-04-01-14.jpg",
             "type": "alumni",
             "year": "2007",
             "school": "UMass Dartmouth",
@@ -580,13 +563,13 @@
             "startDate": "",
             "endDate": "",
             "homepage": null,
-            "facebook": "https:\/\/www.facebook.com\/rinkesh.patel.1232",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/rinkspatel\/",
-            "state": "Dallas\/Fort Worth Area",
+            "facebook": "https://www.facebook.com/rinkesh.patel.1232",
+            "linkedin": "https://www.linkedin.com/in/rinkspatel/",
+            "state": "Dallas/Fort Worth Area",
             "country": "USA"
         },
         {
-            "avatar": "data\/images\/Kuan-LunChen-2017-12-20-08-12-06.jpg",
+            "avatar": "data/images/Kuan-LunChen-2017-12-20-08-12-06.jpg",
             "type": "alumni",
             "year": "2017",
             "school": "UMass Dartmouth",
@@ -594,16 +577,16 @@
             "firstname": "Kuan-Lun",
             "lastname": "Chen",
             "email": "polar2031@gmail.com",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/kuanlunchen\/",
-            "facebook": "https:\/\/www.facebook.com\/kuanlunc",
-            "bio": "<i>B.S. in Computer Science and Information Engineering from National Cheng Kung University <p>\nM.S. in Computer and Information Science from University of Massachusetts Dartmouth<\/i>",
+            "linkedin": "https://www.linkedin.com/in/kuanlunchen/",
+            "facebook": "https://www.facebook.com/kuanlunc",
+            "bio": "<i>B.S. in Computer Science and Information Engineering from National Cheng Kung University <p>\nM.S. in Computer and Information Science from University of Massachusetts Dartmouth</i>",
             "fullname": "Kuan-Lun Chen",
             "id": "9FXrfrQZ9d",
             "startDate": "",
             "endDate": ""
         },
         {
-            "avatar": "images\/noimage.png",
+            "avatar": "images/noimage.png",
             "type": "alumni",
             "year": "2003",
             "school": "UMass Dartmouth",
@@ -613,7 +596,7 @@
             "id": "dUqiCp7Qn1"
         },
         {
-            "avatar": "images\/noimage.png",
+            "avatar": "images/noimage.png",
             "type": "alumni",
             "year": "2003",
             "school": "UMass Dartmouth",
@@ -623,7 +606,7 @@
             "id": "gSvXnmMeo3"
         },
         {
-            "avatar": "images\/noimage.png",
+            "avatar": "images/noimage.png",
             "type": "alumni",
             "year": "2003",
             "school": "UMass Dartmouth",
@@ -633,7 +616,7 @@
             "id": "UpwEk3FTGz"
         },
         {
-            "avatar": "data\/images\/Yi-TsungCheng-2018-01-16-04-01-30.jpg",
+            "avatar": "data/images/Yi-TsungCheng-2018-01-16-04-01-30.jpg",
             "type": "alumni",
             "year": "2005",
             "school": "UMass Dartmouth",
@@ -648,10 +631,10 @@
             "endDate": "",
             "homepage": null,
             "facebook": null,
-            "linkedin": "https:\/\/www.linkedin.com\/in\/colliercheng\/"
+            "linkedin": "https://www.linkedin.com/in/colliercheng/"
         },
         {
-            "avatar": "data\/images\/MihirAyachit-2018-01-16-04-01-02.jpg",
+            "avatar": "data/images/MihirAyachit-2018-01-16-04-01-02.jpg",
             "type": "alumni",
             "year": "2006",
             "school": "UMass Dartmouth",
@@ -665,12 +648,12 @@
             "id": "DDRC6CmRuY",
             "homepage": null,
             "facebook": null,
-            "linkedin": "https:\/\/www.linkedin.com\/in\/mihir-ayachit-6599238\/",
+            "linkedin": "https://www.linkedin.com/in/mihir-ayachit-6599238/",
             "startDate": "",
             "endDate": ""
         },
         {
-            "avatar": "data\/images\/VishalSarode-2019-02-24-10-02-28.jpg",
+            "avatar": "data/images/VishalSarode-2019-02-24-10-02-28.jpg",
             "type": "alumni",
             "year": "2016",
             "school": "UMass Dartmouth",
@@ -680,7 +663,7 @@
             "id": "9f8GkTReon"
         },
         {
-            "avatar": "data\/images\/ChienSienLow-2018-01-18-04-01-42.jpg",
+            "avatar": "data/images/ChienSienLow-2018-01-18-04-01-42.jpg",
             "type": "alumni",
             "year": "2016",
             "school": "UMass Dartmouth",
@@ -689,11 +672,11 @@
             "email": "clow1@umassd.edu",
             "id": "Dv5bcP0E87",
             "homepage": null,
-            "facebook": "https:\/\/www.facebook.com\/ChienSien1990",
+            "facebook": "https://www.facebook.com/ChienSien1990",
             "linkedin": null
         },
         {
-            "avatar": "data\/images\/RoniHyam-2018-01-16-04-01-44.jpg",
+            "avatar": "data/images/RoniHyam-2018-01-16-04-01-44.jpg",
             "type": "alumni",
             "year": "2015",
             "school": "UMass Dartmouth",
@@ -707,12 +690,12 @@
             "id": "lFShcB81Fz",
             "homepage": null,
             "facebook": null,
-            "linkedin": "https:\/\/www.linkedin.com\/in\/ronihyam\/",
+            "linkedin": "https://www.linkedin.com/in/ronihyam/",
             "startDate": "",
             "endDate": ""
         },
         {
-            "avatar": "data\/images\/RahulKulkarni-2018-01-18-04-01-17.jpg",
+            "avatar": "data/images/RahulKulkarni-2018-01-18-04-01-17.jpg",
             "type": "alumni",
             "year": "2014",
             "school": "UMass Dartmouth",
@@ -721,12 +704,12 @@
             "lastname": "Kulkarni",
             "email": "rKulkarni@umassd.edu",
             "id": "2qkDFSKn5o",
-            "homepage": "http:\/\/umassd.academia.edu\/RahulKulkarni",
+            "homepage": "http://umassd.academia.edu/RahulKulkarni",
             "facebook": null,
             "linkedin": null
         },
         {
-            "avatar": "images\/noimage.png",
+            "avatar": "images/noimage.png",
             "type": "alumni",
             "year": "2014",
             "school": "UMass Dartmouth",
@@ -736,7 +719,7 @@
             "id": "z0QF4HTmuh"
         },
         {
-            "avatar": "images\/noimage.png",
+            "avatar": "images/noimage.png",
             "type": "alumni",
             "year": "2010",
             "school": "UMass Dartmouth",
@@ -746,7 +729,7 @@
             "id": "FKWdb5hxXC"
         },
         {
-            "avatar": "images\/noimage.png",
+            "avatar": "images/noimage.png",
             "type": "alumni",
             "year": "2004",
             "school": "UMass Dartmouth",
@@ -757,7 +740,7 @@
             "id": "XsXiLbt7AT"
         },
         {
-            "avatar": "images\/noimage.png",
+            "avatar": "images/noimage.png",
             "type": "alumni",
             "year": "2007",
             "school": "UMass Dartmouth",
@@ -770,7 +753,7 @@
             "endDate": ""
         },
         {
-            "avatar": "images\/noimage.png",
+            "avatar": "images/noimage.png",
             "type": "alumni",
             "year": "2006",
             "school": "Xi'an Jiaotong University",
@@ -787,7 +770,7 @@
             "country": "China"
         },
         {
-            "avatar": "data\/images\/JoshuaKillion-2019-02-24-10-02-58.jpg",
+            "avatar": "data/images/JoshuaKillion-2019-02-24-10-02-58.jpg",
             "type": "alumni",
             "year": "2016",
             "school": "UMass Dartmouth",
@@ -803,7 +786,7 @@
             "endDate": ""
         },
         {
-            "avatar": "data\/images\/JeanRahme-2018-01-16-07-01-26.jpg",
+            "avatar": "data/images/JeanRahme-2018-01-16-07-01-26.jpg",
             "type": "alumni",
             "year": "2018",
             "school": "UMass Dartmouth",
@@ -820,11 +803,11 @@
             "endDate": "",
             "homepage": null,
             "facebook": null,
-            "linkedin": "https:\/\/www.linkedin.com\/in\/johnrahme87",
+            "linkedin": "https://www.linkedin.com/in/johnrahme87",
             "email2": "jrahme@umassd.edu"
         },
         {
-            "avatar": "data\/images\/ArturoLi-2018-01-16-04-01-46.jpg",
+            "avatar": "data/images/ArturoLi-2018-01-16-04-01-46.jpg",
             "type": "alumni",
             "year": "2013",
             "school": "UMass Dartmouth",
@@ -842,10 +825,10 @@
             "endDate": "",
             "homepage": null,
             "facebook": null,
-            "linkedin": "https:\/\/www.linkedin.com\/in\/arturo-li-58098470\/"
+            "linkedin": "https://www.linkedin.com/in/arturo-li-58098470/"
         },
         {
-            "avatar": "data\/images\/NilayUpadhyay-2017-12-29-03-12-51.jpg",
+            "avatar": "data/images/NilayUpadhyay-2017-12-29-03-12-51.jpg",
             "type": "alumni",
             "year": "2017",
             "school": "UMass Dartmouth",
@@ -855,8 +838,8 @@
             "lastname": "Upadhyay",
             "email": "nilay175@gmail.com",
             "email2": "nilay175@gmail.com",
-            "linkedin": "https:\/\/linkedin.com\/in\/nilayupadhyay",
-            "facebook": "https:\/\/www.facebook.com\/nilay175",
+            "linkedin": "https://linkedin.com/in/nilayupadhyay",
+            "facebook": "https://www.facebook.com/nilay175",
             "fullname": "Nilay S. Upadhyay",
             "id": "qRP525ODel",
             "startDate": "",
@@ -867,7 +850,7 @@
             "country": "United States"
         },
         {
-            "avatar": "data\/images\/RyanRobidoux-2018-01-17-11-01-30.png",
+            "avatar": "data/images/RyanRobidoux-2018-01-17-11-01-30.png",
             "type": "alumni",
             "year": "2007",
             "school": "UMass Dartmouth",
@@ -876,7 +859,7 @@
             "middlename": "M",
             "email": "robes2500@gmail.com",
             "id": "kQQuJ9CnhR",
-            "homepage": "http:\/\/www.kaputcenter.umassd.edu\/associates\/people\/index.php?person=robidouxr",
+            "homepage": "http://www.kaputcenter.umassd.edu/associates/people/index.php?person=robidouxr",
             "file": "",
             "position": "Instructor",
             "employer": "Old Colony Regional Technical High School",
@@ -885,10 +868,10 @@
             "startDate": "",
             "endDate": "",
             "email2": "ryan.robidoux@umassd.edu",
-            "bio": "<p>Former employer:&nbsp;Kaput Center for Research and Innovation<\/p>"
+            "bio": "<p>Former employer:&nbsp;Kaput Center for Research and Innovation</p>"
         },
         {
-            "avatar": "data\/images\/DhruvilPatel-2018-01-03-04-01-48.JPG",
+            "avatar": "data/images/DhruvilPatel-2018-01-03-04-01-48.JPG",
             "type": "alumni",
             "year": "2018",
             "school": "UMass Dartmouth",
@@ -905,14 +888,14 @@
             "startDate": "",
             "endDate": "",
             "homepage": null,
-            "facebook": "https:\/\/www.facebook.com\/rockdhruvil",
-            "linkedin": "http:\/\/www.linkedin.com\/in\/dhruvilp01",
+            "facebook": "https://www.facebook.com/rockdhruvil",
+            "linkedin": "http://www.linkedin.com/in/dhruvilp01",
             "employer": "Sam's Club",
             "position": "Hybrid Mobile Developer",
-            "bio": "<p><span class=\"lt-line-clamp__line\" style=\"box-sizing: inherit; margin: 0px; padding: 0px; border: 0px; outline: 0px; font-size: 16px; vertical-align: baseline; background: 0px 0px #ffffff; color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;\">3yrs+ experience in Hybrid Mobile(IONIC) and iOS Developer - Detail oriented, problem-solving, team<\/span><span class=\"lt-line-clamp__line\" style=\"box-sizing: inherit; margin: 0px; padding: 0px; border: 0px; outline: 0px; font-size: 16px; vertical-align: baseline; background: 0px 0px #ffffff; color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;\">player - Passionate about Apple technologies and their eco-system - Take challenges, motivate others,<\/span><span class=\"lt-line-clamp__line lt-line-clamp__line--last\" style=\"box-sizing: inherit; margin: 0px; padding: 0px; border: 0px; outline: 0px; font-size: 16px; vertical-align: baseline; background: 0px 0px #ffffff; color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;\">innovative problem-solving approach - Adaptive learner, dedicated and optimistic.<\/span><u><\/u><\/p>"
+            "bio": "<p><span class=\"lt-line-clamp__line\" style=\"box-sizing: inherit; margin: 0px; padding: 0px; border: 0px; outline: 0px; font-size: 16px; vertical-align: baseline; background: 0px 0px #ffffff; color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;\">3yrs+ experience in Hybrid Mobile(IONIC) and iOS Developer - Detail oriented, problem-solving, team</span><span class=\"lt-line-clamp__line\" style=\"box-sizing: inherit; margin: 0px; padding: 0px; border: 0px; outline: 0px; font-size: 16px; vertical-align: baseline; background: 0px 0px #ffffff; color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;\">player - Passionate about Apple technologies and their eco-system - Take challenges, motivate others,</span><span class=\"lt-line-clamp__line lt-line-clamp__line--last\" style=\"box-sizing: inherit; margin: 0px; padding: 0px; border: 0px; outline: 0px; font-size: 16px; vertical-align: baseline; background: 0px 0px #ffffff; color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;\">innovative problem-solving approach - Adaptive learner, dedicated and optimistic.</span><u></u></p>"
         },
         {
-            "avatar": "data\/images\/HardikSankhla-2018-01-16-07-01-24.jpg",
+            "avatar": "data/images/HardikSankhla-2018-01-16-07-01-24.jpg",
             "type": "alumni",
             "year": "2018",
             "school": "UMass Dartmouth",
@@ -924,17 +907,17 @@
             "id": "oZStr9UtCi",
             "homepage": null,
             "facebook": null,
-            "linkedin": "https:\/\/www.linkedin.com\/in\/hardik-sankhla-33897971\/",
+            "linkedin": "https://www.linkedin.com/in/hardik-sankhla-33897971/",
             "startDate": "",
             "endDate": "",
             "employer": "Chirpn IT Solutions",
             "position": "Machine Learning Researcher",
             "country": "India",
             "state": "Jodhpur Area",
-            "bio": "<h3>Machine Learning, Deep Learning, Neural network, Search engine, Natural language processing, Data science, Data engineer.<\/h3>\n<h5>&nbsp;<\/h5>"
+            "bio": "<h3>Machine Learning, Deep Learning, Neural network, Search engine, Natural language processing, Data science, Data engineer.</h3>\n<h5>&nbsp;</h5>"
         },
         {
-            "avatar": "data\/images\/VipanchErram-2018-01-16-04-01-32.jpg",
+            "avatar": "data/images/VipanchErram-2018-01-16-04-01-32.jpg",
             "type": "alumni",
             "year": "2017",
             "school": "UMass Dartmouth",
@@ -946,30 +929,30 @@
             "endDate": "",
             "homepage": null,
             "facebook": null,
-            "linkedin": "https:\/\/www.linkedin.com\/in\/vipanch-erram\/",
+            "linkedin": "https://www.linkedin.com/in/vipanch-erram/",
             "employer": "Walmart Labs",
             "position": "Software Engineer",
             "state": "San Francisco Bay Area",
             "country": "USA",
-            "bio": "<p><span style=\"color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: #ffffff; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;\">I have 3 years of experience in application development, Machine learning and 2 years of experience in tutoring various courses at UMass Dartmouth Computer and Information Science Department. <\/span><span style=\"color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: #ffffff; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;\">I am very well versed in C, JAVA, MySQL and Python. I am familiar with Tensorflow, Numpy. <\/span><span style=\"color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: #ffffff; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;\">I am very good at Algorithms, I've taken several courses in AI, Machine Learning, Statistics.<\/span><u><\/u><\/p>"
+            "bio": "<p><span style=\"color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: #ffffff; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;\">I have 3 years of experience in application development, Machine learning and 2 years of experience in tutoring various courses at UMass Dartmouth Computer and Information Science Department. </span><span style=\"color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: #ffffff; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;\">I am very well versed in C, JAVA, MySQL and Python. I am familiar with Tensorflow, Numpy. </span><span style=\"color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: #ffffff; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;\">I am very good at Algorithms, I've taken several courses in AI, Machine Learning, Statistics.</span><u></u></p>"
         },
         {
-            "avatar": "data\/images\/SuryaJuthuka-2018-01-16-05-01-15.jpg",
+            "avatar": "data/images/SuryaJuthuka-2018-01-16-05-01-15.jpg",
             "type": "alumni",
             "year": "2015",
             "school": "UMass Dartmouth",
             "firstname": "Surya",
             "lastname": "Juthuka",
             "middlename": "K",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/suryakiranjuthuka\/",
+            "linkedin": "https://www.linkedin.com/in/suryakiranjuthuka/",
             "email": "sjuthuka@umassd.edu",
-            "position": "UI\/UX Engineer, Web Designer\/Developer, and PHP Programmer",
+            "position": "UI/UX Engineer, Web Designer/Developer, and PHP Programmer",
             "id": "a45Q2i5yXK",
             "startDate": "",
             "endDate": ""
         },
         {
-            "avatar": "data\/images\/SafiaHabib-2019-02-05-09-02-52.jpg",
+            "avatar": "data/images/SafiaHabib-2019-02-05-09-02-52.jpg",
             "type": "alumni",
             "year": "2014",
             "school": "UMass Dartmouth",
@@ -987,11 +970,11 @@
             "endDate": "",
             "homepage": null,
             "facebook": null,
-            "linkedin": "https:\/\/www.linkedin.com\/in\/safiahabib\/",
-            "bio": "<p>Driven by learning and designing. Developing and providing solutions excites me to move forward.<\/p>"
+            "linkedin": "https://www.linkedin.com/in/safiahabib/",
+            "bio": "<p>Driven by learning and designing. Developing and providing solutions excites me to move forward.</p>"
         },
         {
-            "avatar": "data\/images\/PratikKadakia-2019-02-05-09-02-13.jpg",
+            "avatar": "data/images/PratikKadakia-2019-02-05-09-02-13.jpg",
             "type": "alumni",
             "year": "2006",
             "school": "UMass Dartmouth",
@@ -1005,15 +988,15 @@
             "position": "Senior Technical Client Manager",
             "state": "Greater New York City Area",
             "country": "USA",
-            "bio": "<p>Trusted Technology adviser providing pre-sales and post-sales technical services to key strategic client formaximizing client satisfaction and consolidating client relationships. Experienced in the financial industry,providing technical leadership for range of clients including top tier investment banks.<\/p>",
+            "bio": "<p>Trusted Technology adviser providing pre-sales and post-sales technical services to key strategic client formaximizing client satisfaction and consolidating client relationships. Experienced in the financial industry,providing technical leadership for range of clients including top tier investment banks.</p>",
             "startDate": "",
             "endDate": "",
             "homepage": null,
             "facebook": null,
-            "linkedin": "https:\/\/www.linkedin.com\/in\/pratik-kadakia-4552759\/"
+            "linkedin": "https://www.linkedin.com/in/pratik-kadakia-4552759/"
         },
         {
-            "avatar": "data\/images\/NaotoNicol-2019-02-06-01-02-25.jpg",
+            "avatar": "data/images/NaotoNicol-2019-02-06-01-02-25.jpg",
             "type": "alumni",
             "year": "2018",
             "school": "UMass Dartmouth",
@@ -1021,18 +1004,18 @@
             "lastname": "Nicol",
             "email": "nnicol@umassd.edu",
             "id": "giVekwsQfh",
-            "bio": "<p>Received a B.S. from the University of Massachusetts Dartmouth in 2016. <br \/>Currently in the M.S. program at the University of Massachusetts Dartmouth.<\/p>",
+            "bio": "<p>Received a B.S. from the University of Massachusetts Dartmouth in 2016. <br />Currently in the M.S. program at the University of Massachusetts Dartmouth.</p>",
             "country": "USA",
             "state": "Barrington, Rhode Island",
             "startDate": "",
             "endDate": "",
             "file": "",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/naoto-nicol-abb930137\/",
+            "linkedin": "https://www.linkedin.com/in/naoto-nicol-abb930137/",
             "position": "Quality Assurance Engineer",
             "employer": "Scientific Games"
         },
         {
-            "avatar": "data\/images\/VishalkumarLimbachiya-2018-01-17-05-01-44.JPG",
+            "avatar": "data/images/VishalkumarLimbachiya-2018-01-17-05-01-44.JPG",
             "type": "alumni",
             "year": "2018",
             "school": "UMass Dartmouth",
@@ -1042,16 +1025,16 @@
             "email": "vlimbachiya@umassd.edu",
             "id": "pzAndUbiwK",
             "homepage": null,
-            "facebook": "https:\/\/www.facebook.com\/Vify01",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/vishal-limbachiya\/",
+            "facebook": "https://www.facebook.com/Vify01",
+            "linkedin": "https://www.linkedin.com/in/vishal-limbachiya/",
             "country": "",
             "state": "",
             "startDate": "",
             "endDate": "",
-            "bio": "<p><span style=\"color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\">*Summary*&nbsp;<\/span><br style=\"box-sizing: inherit; color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\" \/><span style=\"color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\">- Around 3 years of professional IT experience in building Web Applications, working in Agile Environment, and Test Driven Development<\/span><br style=\"box-sizing: inherit; color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\" \/><span style=\"color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\">- Experience in developing websites using AngularJS, WordPress, Joomla.<\/span><br style=\"box-sizing: inherit; color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\" \/><span style=\"color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\">- Proficient in developing cross web browsers compatible Responsive web pages using AngularJS,<\/span><br style=\"box-sizing: inherit; color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\" \/><span style=\"color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\">HTML5,CSS3, javaScript, jQuery, Bootstrap.<\/span><br style=\"box-sizing: inherit; color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\" \/><span style=\"color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\">- Experience in building SPA(Single Page Applications) using AngularJS framework.<\/span><br style=\"box-sizing: inherit; color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\" \/><span style=\"color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\">- Experience in creating visualizations using SVG, d3.<\/span><br style=\"box-sizing: inherit; color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\" \/><span style=\"color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\">- open to relocate anywhere in USA.<\/span><br style=\"box-sizing: inherit; color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\" \/><span style=\"color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\">- I'm always interested in working with smart, motivated people and keep improving myself.<\/span><\/p>"
+            "bio": "<p><span style=\"color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\">*Summary*&nbsp;</span><br style=\"box-sizing: inherit; color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\" /><span style=\"color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\">- Around 3 years of professional IT experience in building Web Applications, working in Agile Environment, and Test Driven Development</span><br style=\"box-sizing: inherit; color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\" /><span style=\"color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\">- Experience in developing websites using AngularJS, WordPress, Joomla.</span><br style=\"box-sizing: inherit; color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\" /><span style=\"color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\">- Proficient in developing cross web browsers compatible Responsive web pages using AngularJS,</span><br style=\"box-sizing: inherit; color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\" /><span style=\"color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\">HTML5,CSS3, javaScript, jQuery, Bootstrap.</span><br style=\"box-sizing: inherit; color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\" /><span style=\"color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\">- Experience in building SPA(Single Page Applications) using AngularJS framework.</span><br style=\"box-sizing: inherit; color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\" /><span style=\"color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\">- Experience in creating visualizations using SVG, d3.</span><br style=\"box-sizing: inherit; color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\" /><span style=\"color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\">- open to relocate anywhere in USA.</span><br style=\"box-sizing: inherit; color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\" /><span style=\"color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Fira Sans', Ubuntu, Oxygen, 'Oxygen Sans', Cantarell, 'Droid Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Lucida Grande', Helvetica, Arial, sans-serif; font-size: 16px; background-color: #ffffff;\">- I'm always interested in working with smart, motivated people and keep improving myself.</span></p>"
         },
         {
-            "avatar": "data\/images\/AmolGade-2018-01-16-04-01-44.jpg",
+            "avatar": "data/images/AmolGade-2018-01-16-04-01-44.jpg",
             "type": "alumni",
             "year": "2016",
             "school": "UMass Dartmouth",
@@ -1062,8 +1045,8 @@
             "fullname": "Amol S. Gade",
             "id": "HpHEX9rmeH",
             "facebook": "",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/gadeamol\/",
-            "bio": "<p>- Software engineer with a strong foundation in software QA, software development, machine learning, data science, data visualization and agile methodologies.&nbsp;<br \/><br \/>- Experienced with JAVA, Selenium, TestNG, JUnit, Appium, SQL, Python, JavaScript, NodeJs, HTML, CSS, D3JS, R, and C++.<br \/><br \/>- Completed a Master&rsquo;s research thesis and three major projects as a graduate student. Also, completed Google&rsquo;s coding challenge (Google Foobar)<br \/><br \/>Git - https:\/\/github.com\/agade1<br \/><br \/>Publication -&nbsp;<br \/>In Proceedings of the 2017 IEEE International Conference on Smart City Innovations<br \/>http:\/\/www.cis.umassd.edu\/~hxu\/Papers\/UMD\/IEEE-SCI-2017-XU.pdf<\/p>",
+            "linkedin": "https://www.linkedin.com/in/gadeamol/",
+            "bio": "<p>- Software engineer with a strong foundation in software QA, software development, machine learning, data science, data visualization and agile methodologies.&nbsp;<br /><br />- Experienced with JAVA, Selenium, TestNG, JUnit, Appium, SQL, Python, JavaScript, NodeJs, HTML, CSS, D3JS, R, and C++.<br /><br />- Completed a Master&rsquo;s research thesis and three major projects as a graduate student. Also, completed Google&rsquo;s coding challenge (Google Foobar)<br /><br />Git - https://github.com/agade1<br /><br />Publication -&nbsp;<br />In Proceedings of the 2017 IEEE International Conference on Smart City Innovations<br />http://www.cis.umassd.edu/~hxu/Papers/UMD/IEEE-SCI-2017-XU.pdf</p>",
             "homepage": "",
             "email2": "",
             "state": "MA",
@@ -1075,7 +1058,7 @@
             "position": "Automation Engineer"
         },
         {
-            "avatar": "data\/images\/DucTuLuong-2017-12-29-09-12-21.png",
+            "avatar": "data/images/DucTuLuong-2017-12-29-09-12-21.png",
             "type": "alumni",
             "year": "2018",
             "school": "UMass Dartmouth",
@@ -1083,21 +1066,21 @@
             "lastname": "Luong",
             "email": "luongduc.tu1992@gmail.com",
             "email2": "dluong1@umassd.edu",
-            "facebook": "https:\/\/www.facebook.com\/luongductu\/",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/luongductu\/",
+            "facebook": "https://www.facebook.com/luongductu/",
+            "linkedin": "https://www.linkedin.com/in/luongductu/",
             "fullname": "Duc Tu Luong",
             "id": "QVf56cTbDq",
-            "homepage": "http:\/\/tuluong.com\/",
+            "homepage": "http://tuluong.com/",
             "startDate": "",
             "endDate": "",
-            "employer": "Technology Therapy\u2122 Group",
+            "employer": "Technology Therapy™ Group",
             "position": "Web Developer",
             "state": "Rhode Island",
             "country": "United States",
-            "bio": "<p>I am a huge fan of web development, especially in front-end development and optimization. I always try to optimize code as much as possible, I believe in the beauty of the optimized code and smart algorithms.<br \/><br \/>When I am not working, I usually spending time learning new technologies in web development via online courses as well as open-source technical websites.<br \/><br \/>- Back-end development: PHP (CakePHP), C#, WordPress, LAMP, Apache, Atlassian tools (Jira, Bitbucket), Git.<br \/>- Front-end development: HTML, CSS (LESS\/SASS), Bootstrap, Foundation, jQuery, Angular.js, Node.js, D3.js, Webpack, Yarn, Grunt\/Gulp.<\/p>"
+            "bio": "<p>I am a huge fan of web development, especially in front-end development and optimization. I always try to optimize code as much as possible, I believe in the beauty of the optimized code and smart algorithms.<br /><br />When I am not working, I usually spending time learning new technologies in web development via online courses as well as open-source technical websites.<br /><br />- Back-end development: PHP (CakePHP), C#, WordPress, LAMP, Apache, Atlassian tools (Jira, Bitbucket), Git.<br />- Front-end development: HTML, CSS (LESS/SASS), Bootstrap, Foundation, jQuery, Angular.js, Node.js, D3.js, Webpack, Yarn, Grunt/Gulp.</p>"
         },
         {
-            "avatar": "data\/images\/RutulParikh-2018-07-24-11-07-09.jpg",
+            "avatar": "data/images/RutulParikh-2018-07-24-11-07-09.jpg",
             "type": "alumni",
             "year": "2018",
             "school": "UMass Dartmouth",
@@ -1106,12 +1089,12 @@
             "lastname": "Parikh",
             "email": "rparikh@umassd.edu",
             "email2": "parikhrutul@live.com",
-            "facebook": "https:\/\/www.facebook.com\/real.rutulparikh",
-            "linkedin": "https:\/\/www.linkedin.com\/in\/rutul-parikh",
+            "facebook": "https://www.facebook.com/real.rutulparikh",
+            "linkedin": "https://www.linkedin.com/in/rutul-parikh",
             "fullname": "Rutul Parikh",
             "id": "UkhWfpHh8R",
             "file": "",
-            "bio": "<p>Received BE in Computer Engineering from Gujarat Technological University, India, and MS in Computer Science from University of Massachusetts Dartmouth, MA, USA.<\/p>\n<p>I'm a computer Software Engineer with a Master's degree in Computer Science. I love working with different platforms and different languages with different technologies. I also like movies, music, walking and reading.<\/p>",
+            "bio": "<p>Received BE in Computer Engineering from Gujarat Technological University, India, and MS in Computer Science from University of Massachusetts Dartmouth, MA, USA.</p>\n<p>I'm a computer Software Engineer with a Master's degree in Computer Science. I love working with different platforms and different languages with different technologies. I also like movies, music, walking and reading.</p>",
             "middlename": "H",
             "country": "USA",
             "state": "Virginia",
@@ -1121,7 +1104,7 @@
             "position": "Project Engineer"
         },
         {
-            "avatar": "data\/images\/JiahuanLi-2019-02-24-10-02-22.jpg",
+            "avatar": "data/images/JiahuanLi-2019-02-24-10-02-22.jpg",
             "type": "alumni",
             "year": "2017",
             "school": "UMass Dartmouth",
@@ -1134,12 +1117,12 @@
             "startDate": "",
             "endDate": "",
             "email2": "jli5@umassd.edu",
-            "bio": "<p>\u674e\u5609\u7115<\/p>",
+            "bio": "<p>李嘉焕</p>",
             "state": "Shanghai",
             "file": ""
         },
         {
-            "avatar": "data\/images\/RicharddeGroof-2017-12-20-04-12-14.jpg",
+            "avatar": "data/images/RicharddeGroof-2017-12-20-04-12-14.jpg",
             "type": "alumni",
             "year": "2016",
             "school": "UMass Dartmouth",
@@ -1149,12 +1132,28 @@
             "firstname": "Richard",
             "middlename": "P",
             "lastname": "de Groof",
-            "bio": "<p>Received a B.S. from the University of Massachusetts at Dartmouth in 2014. <br \/>Received a M.S. from the University of Massachusetts at Dartmouth in 2016.<\/p>",
+            "bio": "<p>Received a B.S. from the University of Massachusetts at Dartmouth in 2014. <br />Received a M.S. from the University of Massachusetts at Dartmouth in 2016.</p>",
             "fullname": "Richard P. de Groof",
             "id": "OtEtVEUDV3",
-            "homepage": "http:\/\/meritpages.com\/Richard-Peter-de-Groof\/1354645",
+            "homepage": "http://meritpages.com/Richard-Peter-de-Groof/1354645",
             "facebook": null,
             "linkedin": null,
+            "country": "",
+            "state": "",
+            "startDate": "",
+            "endDate": ""
+        },
+        {
+            "avatar": "data/images/AlvinThamrin-2019-02-06-03-02-49.jpg",
+            "type": "alumni",
+            "year": "2020",
+            "school": "UMass Dartmouth",
+            "email": "alvintham@live.com",
+            "firstname": "Alvin",
+            "lastname": "Thamrin",
+            "email2": "athamrin@umassd.edu",
+            "id": "MFjQkL0itm",
+            "bio": "<p><span style=\"color: rgba(0, 0, 0, 0.87); font-family: Lato, sans-serif; font-size: 16px; background-color: #ffffff;\">Received a B.S. from the University of Massachusetts Dartmouth in 2018.&nbsp;</span><br style=\"color: rgba(0, 0, 0, 0.87); font-family: Lato, sans-serif; font-size: 16px; background-color: #ffffff;\" /><span style=\"color: rgba(0, 0, 0, 0.87); font-family: Lato, sans-serif; font-size: 16px; background-color: #ffffff;\">Currently in the M.S. program at the University of Massachusetts Dartmouth.</span></p>",
             "country": "",
             "state": "",
             "startDate": "",
@@ -1163,7 +1162,7 @@
     ],
     "scholar": [
         {
-            "avatar": "data\/images\/TianguoJin-2017-12-16-05-12-43.jpg",
+            "avatar": "data/images/TianguoJin-2017-12-16-05-12-43.jpg",
             "type": "scholar",
             "year": "",
             "school": "University of Massachusetts Dartmouth",
@@ -1176,9 +1175,9 @@
             "id": "vTszvAmwvI",
             "prefix": "Dr.",
             "file": "",
-            "homepage": "http:\/\/homepage.hit.edu.cn\/jintianguo",
+            "homepage": "http://homepage.hit.edu.cn/jintianguo",
             "facebook": null,
-            "linkedin": "https:\/\/www.linkedin.com\/in\/%E5%A4%A9%E5%9B%BD-%E9%87%91-46619393",
+            "linkedin": "https://www.linkedin.com/in/%E5%A4%A9%E5%9B%BD-%E9%87%91-46619393",
             "employer": "Harbin Institute of Technology",
             "position": "Associate Professor",
             "startDate": "September 2014",
@@ -1191,7 +1190,7 @@
             "endYear": "2015"
         },
         {
-            "avatar": "data\/images\/LexinZhou-2018-01-28-03-01-53.jpg",
+            "avatar": "data/images/LexinZhou-2018-01-28-03-01-53.jpg",
             "type": "scholar",
             "year": "",
             "school": "University of Massachusetts Dartmouth",
@@ -1211,7 +1210,7 @@
             "startYear": "2015",
             "endMonth": "November",
             "endYear": "2016",
-            "bio": "<div class=\"Section0\">\n<p class=\"MsoNormal\" style=\"margin-left: 231.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 18pt;\">Lexin Zhou<\/span><\/strong><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 3.2000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-right: 12.0000pt; margin-left: 70.4000pt; text-indent: -36.8000pt; line-height: 154%;\"><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Associate Professor, School of Management, Guizhou University, Xueshi Rd, Huaxi, Guiyang City, Guizhou, China, 550025, +86-851-3862086(TEL) +86-851-3623248(FAX) lexin537@yeah.net<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 1.2000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: Times; font-size: 14pt;\">EUCATION\/TRAINING<\/span><\/strong><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 7.4500pt; mso-line-height-rule: exactly;\"><span style=\"position: absolute; z-index: -1; left: 0px; margin-left: 0.0000px; margin-top: 4.4000px; width: 736.0000px; height: 1.0000px;\"><img src=\"file:\/\/\/C:\\Users\\aa\\AppData\\Local\\Temp\\ksohtml\\wps69F9.tmp.png\" width=\"736\" height=\"1\" \/><\/span><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 11.5000pt;\">\u25cf <\/span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">PH.D., Management Science and Engineering, Wuhan University, China,<\/span> <span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 11.5000pt;\">Sept, 2007-July,2010<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 1.5500pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 21.4000pt; mso-line-height-alt: 0pt;\"><em><span style=\"font-family: Times; font-size: 12pt;\">Areas of Specialization<\/span><\/em><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">:<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 1.1000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 42.4000pt; mso-line-height-alt: 0pt;\"><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Auction Theory, Decision theory, Principal-agent theory, Logistics trading,<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 1.8000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 21.4000pt; mso-line-height-alt: 0pt;\"><em><span style=\"font-family: Times; font-size: 12pt;\">Written Dissertation:<\/span><\/em><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 1.6000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 42.4000pt; mso-line-height-alt: 0pt;\"><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">The Application Research of Auction Theory on Logistics Transactions<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 5.9500pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 11.5000pt;\">\u25cf <\/span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">M.A., Management Science and Engineering, Wuhan University, China<\/span> <span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 11.5000pt;\">Sept, 2005- July,2007<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 6.5000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 22.4000pt; mso-line-height-alt: 0pt;\"><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Thesis: &ldquo;Irish Nationalism and Selected Poetry of W. B. Yeats&rdquo;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 0.8500pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 11.5000pt;\">\u25cf <\/span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">B.S., Mathematics, Harbin Institute of Technology, China<\/span> <span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 11.5000pt;\">Sept, 1998- July, 2002<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 2.5000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 11.5000pt;\">\u25cf <\/span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">English Language Training<\/span> <span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 11.5000pt;\">Sept, 2012-Jan, 2013<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 1.8000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 22.4000pt; mso-line-height-alt: 0pt;\"><em><span style=\"font-family: Times; font-size: 12pt;\">Training Department for Candidates Going Abroad,<\/span><\/em><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 0.9000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 22.4000pt; mso-line-height-alt: 0pt;\"><em><span style=\"font-family: Times; font-size: 12pt;\">Sichuan International Studies University, Chongqing, China<\/span><\/em><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 10.6500pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: Times; font-size: 14pt;\">EMPLOYMENT<\/span><\/strong><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\">&nbsp;<\/p>\n<p class=\"MsoNormal\" style=\"line-height: 2.7500pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">\u25cf <\/span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Associate Professor, School of management of Guizhou University<\/span> <span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 11.5000pt;\">Sept, 2010-<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 2.7500pt; mso-line-height-rule: exactly;\">&nbsp;<\/p>\n<p class=\"MsoNormal\" style=\"line-height: 2.7500pt; mso-line-height-rule: exactly;\">&nbsp;<\/p>\n<p class=\"MsoNormal\" style=\"line-height: 2.7500pt; mso-line-height-rule: exactly;\"><span style=\"font-family: Times; font-size: 12pt;\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 2.7500pt; mso-line-height-rule: exactly;\"><span style=\"text-align: justify; text-indent: -5.95pt; font-family: 'Times New Roman'; font-size: 12pt;\">\u25cf&nbsp;<\/span><span style=\"text-align: justify; text-indent: -5.95pt; font-family: Times; font-size: 12pt;\">Deputy director, The department of cooperation of Guizhou University, Sept, 2013-<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; text-indent: -5.9500pt; text-align: justify; text-justify: inter-ideograph; line-height: 112%;\" align=\"justify\">&nbsp;<\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: Times; font-size: 14pt;\">RESEARCH FIELD\/ TEACHING COURSES<\/span><\/strong><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 7.4500pt; mso-line-height-rule: exactly;\"><span style=\"position: absolute; z-index: -1; left: 0px; margin-left: 0.0000px; margin-top: 4.4000px; width: 736.0000px; height: 1.0000px;\"><img src=\"file:\/\/\/C:\\Users\\aa\\AppData\\Local\\Temp\\ksohtml\\wps6A0B.tmp.png\" width=\"736\" height=\"1\" \/><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">&nbsp;<\/span><\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 10.4000pt; text-indent: -10.4000pt; text-align: justify; text-justify: inter-ideograph; mso-line-height-alt: 0pt; mso-list: l0 level1 lfo1;\" align=\"justify\"><!-- [if !supportLists]--><span style=\"font-family: Times; font-size: 12.0000pt;\">\u25cf&nbsp;<\/span><!--[endif]--><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Field of research: Decision and game theory; Logistics<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 1.7500pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 10.4000pt; text-indent: -10.4000pt; text-align: justify; text-justify: inter-ideograph; mso-line-height-alt: 0pt; mso-list: l0 level1 lfo1;\" align=\"justify\"><!-- [if !supportLists]--><span style=\"font-family: Times; font-size: 12.0000pt;\">\u25cf&nbsp;<\/span><!--[endif]--><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Undergraduate course: Higher Mathematics; Econometrics;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 1.8000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 10.4000pt; text-indent: -10.4000pt; text-align: justify; text-justify: inter-ideograph; mso-line-height-alt: 0pt; mso-list: l0 level1 lfo1;\" align=\"justify\"><!-- [if !supportLists]--><span style=\"font-family: Times; font-size: 12.0000pt;\">\u25cf&nbsp;<\/span><!--[endif]--><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Postgraduate course: Modeling and Simulation of Logistics; Strategic Management (MBA);<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 9.5000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: Times; font-size: 14pt;\">PUBLICATIONS:<\/span><\/strong><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 9.1500pt; mso-line-height-rule: exactly;\"><span style=\"position: absolute; z-index: -1; left: 0px; margin-left: 0.0000px; margin-top: 4.4000px; width: 736.0000px; height: 1.0000px;\"><img src=\"file:\/\/\/C:\\Users\\aa\\AppData\\Local\\Temp\\ksohtml\\wps6A0C.tmp.png\" width=\"736\" height=\"1\" \/><\/span><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: Times; font-size: 12pt;\">Journal Articles:<\/span><\/strong><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 10.9000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; text-indent: -6.4000pt; text-align: justify; text-justify: inter-ideograph; line-height: 117%; mso-list: l1 level1 lfo2;\" align=\"justify\"><!-- [if !supportLists]--><span style=\"font-family: Times; font-size: 12.0000pt;\">\u25cf&nbsp;<\/span><!--[endif]--><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">&ldquo;Procurement of Cold-Chain Logistics Based on the First-Score Sealed Bidding&rdquo;, <\/span><strong><span style=\"font-family: Times; font-size: 12pt;\">Le-xin ZHOU<\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: \u5b8b\u4f53; font-size: 12.0000pt;\">\uff0c<\/span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">WANG Xian-jia<\/span><span style=\"mso-spacerun: 'yes'; font-family: \u5b8b\u4f53; font-size: 12.0000pt;\">\uff0c<\/span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">LV Fan, Journal of Industrial Engineering and Engineering Management, Vol. 26<\/span><span style=\"mso-spacerun: 'yes'; font-family: \u5b8b\u4f53; font-size: 12.0000pt;\">\uff0c<\/span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">No. 1,2012.1(in Chinese)<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 0.0500pt; mso-line-height-rule: exactly;\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">&nbsp;<\/span><\/strong><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; text-indent: -6.4000pt; text-align: justify; text-justify: inter-ideograph; line-height: 112%; mso-list: l1 level1 lfo2;\" align=\"justify\"><!-- [if !supportLists]--><span style=\"font-family: Times; font-size: 12.0000pt;\">\u25cf&nbsp;<\/span><!--[endif]--><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">&ldquo;On the Online Trade System of Logistic Purchase Based on the Auction Theory&rdquo;, <\/span><strong><span style=\"font-family: Times; font-size: 12pt;\">Lexin Zhou<\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">, Wu Jun , NO.7,2011, Cumulatively,NO.215, Reformation and Strategy. (in Chinese)<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 7.4000pt; text-indent: -6.7500pt; text-align: justify; text-justify: inter-ideograph; line-height: 125%; mso-list: l1 level2 lfo2;\" align=\"justify\"><!-- [if !supportLists]--><span style=\"font-family: Times; font-size: 12.0000pt;\">\u25cf&nbsp;<\/span><!--[endif]--><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">&ldquo;The bidding mechanism of dedicated capital investment and operations in regional logistics center&rdquo;, <\/span><strong><span style=\"font-family: Times; font-size: 12pt;\">Lexin<\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">&nbsp;<\/span><strong><span style=\"font-family: Times; font-size: 12pt;\">Zhou<\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">, Wang Xianjia, Liu Hongfang,Systems Engineering theory and Practice, Vol.31,No.8,Aug, 2011. (in<\/span><span style=\"font-size: 12pt;\"><span style=\"font-family: 'Times New Roman';\"><strong>&nbsp;<\/strong><\/span><\/span><span style=\"font-family: Times; font-size: 12pt;\">Chinese)<\/span><\/p>\n<\/div>\n<p class=\"MsoNormal\" style=\"line-height: 6.5000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; text-indent: -6.3000pt; text-align: justify; text-justify: inter-ideograph; line-height: 112%;\" align=\"justify\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">\u25cf <\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">&ldquo;Research on Logistics Transaction Based on Mult-i attribute Second-score Auction Model: Simulation<\/span><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">&nbsp;<\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Experiment from Market of Fresh Agricultural Product&rdquo;, <\/span><strong><span style=\"font-family: Times; font-size: 12pt;\">Le-xin Zhou<\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">&nbsp;, Wang Xianjia, T echnolo gy Economics, Vo l1 28, No1 5, May , 2009, (in Chinese)<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 0.0500pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; text-indent: -6.4000pt; text-align: justify; text-justify: inter-ideograph; line-height: 109%; mso-list: l2 level1 lfo3;\" align=\"justify\"><!-- [if !supportLists]--><span style=\"font-family: Times; font-size: 12.0000pt;\">\u25cf&nbsp;<\/span><!--[endif]--><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">&ldquo;Analysis on Our Country<\/span><span style=\"mso-spacerun: 'yes'; font-family: \u5b8b\u4f53; font-size: 12.0000pt;\">&rsquo;<\/span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Industry Cluster Based on Social Capital Theory&rdquo;, <\/span><strong><span style=\"font-family: Times; font-size: 12pt;\">Lexin Zhou<\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">, Li kui, Pioneering with Science &amp; Technology Monthly, NO.9,2006.5, (in Chinese)<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 0.0500pt; mso-line-height-rule: exactly;\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">&nbsp;<\/span><\/strong><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 10.4000pt; text-indent: -10.4000pt; text-align: justify; text-justify: inter-ideograph; mso-line-height-alt: 0pt; mso-list: l2 level1 lfo3;\" align=\"justify\"><!-- [if !supportLists]--><span style=\"font-family: Times; font-size: 12.0000pt;\">\u25cf&nbsp;<\/span><!--[endif]--><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">&ldquo;A Normative Analysis of Optimizing Rural Public Goods Supply System in China&rdquo;, LI Jian-jun<\/span><span style=\"mso-spacerun: 'yes'; font-family: \u5b8b\u4f53; font-size: 12.0000pt;\">\uff0c<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 2.2000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: Times; font-size: 11.5pt;\">Le-xin ZHOU<\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 11.5000pt;\">, Journal of Hunan Agricultural University (Social Sciences), Vol<\/span><span style=\"mso-spacerun: 'yes'; font-family: \u5b8b\u4f53; font-size: 11.5000pt;\"><span style=\"font-family: \u5b8b\u4f53;\">\uff0e<\/span><\/span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 11.5000pt;\">9No<\/span><span style=\"mso-spacerun: 'yes'; font-family: \u5b8b\u4f53; font-size: 11.5000pt;\"><span style=\"font-family: \u5b8b\u4f53;\">\uff0e<\/span><\/span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 11.5000pt;\">2, Apr<\/span><span style=\"mso-spacerun: 'yes'; font-family: \u5b8b\u4f53; font-size: 11.5000pt;\"><span style=\"font-family: \u5b8b\u4f53;\">\uff0e<\/span><\/span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 11.5000pt;\">2008 (in Chinese)<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 4.3000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: Times; font-size: 12pt;\">Conference Articles<\/span><\/strong><strong><span style=\"font-family: \u5b8b\u4f53; font-size: 12pt;\">\uff1a<\/span><\/strong><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 9.0000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; text-indent: -6.3000pt; text-align: justify; text-justify: inter-ideograph; line-height: 118%;\" align=\"justify\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">\u25cf <\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Logistics trading model design based on first-score multi-attribute auction-----simulation from market of fresh<\/span><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">&nbsp;<\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">agricultural products. The First world congress on global optimization in engineering science. <\/span><strong><span style=\"font-family: Times; font-size: 12pt;\">Lexin Zhou<\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">&nbsp;*,Wang xian-jia<\/span><span style=\"mso-spacerun: 'yes'; font-family: \u5b8b\u4f53; font-size: 12.0000pt;\">\uff0c<\/span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Huang bin-bin.The First World Congress on Global Optimization in Engineering &amp; Science,1-5 June , pp.154-161<\/span><span style=\"mso-spacerun: 'yes'; font-family: \u5b8b\u4f53; font-size: 12.0000pt;\">\uff0c<\/span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">ChangSha,2009; (in English)<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 0.1500pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; text-indent: -6.3000pt; text-align: justify; text-justify: inter-ideograph; line-height: 112%;\" align=\"justify\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">\u25cf <\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">&ldquo;One multi-attribute logistics exchange model based on reverse e-auction: Simulation from market of fresh<\/span><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">&nbsp;<\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">agricultural products.&rdquo; <\/span><strong><span style=\"font-family: Times; font-size: 12pt;\">Lexin Zhou<\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">*,Wang xian-jia<\/span><span style=\"mso-spacerun: 'yes'; font-family: \u5b8b\u4f53; font-size: 12.0000pt;\">\uff0c<\/span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Huang bin-bin. 2008 International Conference on Wireless Communications, Networking and Mobile Computing, WiCOM 2008, (in English)<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 1.2500pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: Times; font-size: 12pt;\">Work Articles:<\/span><\/strong><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 6.5000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">\u25cf <\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">The Bilateral ,Combination and Multi-attribute Auction Mechanism of Regional Logistics Center <\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Work<\/span><strong><span style=\"font-family: Times; font-size: 12pt;\">s:<\/span><\/strong><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 6.5000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-right: 39.0000pt; margin-left: 6.4000pt; text-indent: -6.4000pt; text-align: justify; text-justify: inter-ideograph; line-height: 113%; mso-list: l3 level1 lfo4;\" align=\"justify\"><!-- [if !supportLists]--><span style=\"font-family: Times; font-size: 12.0000pt;\">\u25cf&nbsp;<\/span><!--[endif]--><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">The Bilateral ,Combination and Multi-attribute Auction Mechanism of Regional Logistics Center (Work Article)<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 0.1000pt; mso-line-height-rule: exactly;\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">&nbsp;<\/span><\/strong><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; text-indent: -6.4000pt; text-align: justify; text-justify: inter-ideograph; line-height: 112%; mso-list: l3 level1 lfo4;\" align=\"justify\"><!-- [if !supportLists]--><span style=\"font-family: Times; font-size: 12.0000pt;\">\u25cf&nbsp;<\/span><!--[endif]--><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">The innovative research of logistics procurement transaction mode based on new advances in auction theory (Work Article)<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; text-indent: -6.4000pt; text-align: justify; text-justify: inter-ideograph; line-height: 112%; mso-list: l3 level1 lfo4;\" align=\"justify\"><!-- [if !supportLists]--><span style=\"font-family: Times; font-size: 12.0000pt;\">\u25cf&nbsp;<\/span><!--[endif]--><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">The bid collusion mechanism of different value bidder for the right of Operators of public logistics resources (Work Article)<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 0.0500pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">\u25cf <\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">The Multi-unit ,Bilateral, Homogeneous Auction Mechanism of Logistics<\/span> <span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Procurement (Work Article)<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 2.7500pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">\u25cf <\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">The Multi-unit ,Bilateral, Homogeneous Auction Mechanism of Logistics<\/span> <span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Procurement (Work Article)<\/span><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 1.8000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: Times; font-size: 14pt;\">PROJECTS:<\/span><\/strong><\/p>\n<p class=\"MsoNormal\" style=\"line-height: 10.4000pt; mso-line-height-rule: exactly;\"><span style=\"position: absolute; z-index: -1; left: 0px; margin-left: 0.0000px; margin-top: 4.0667px; width: 736.0000px; height: 1.0000px;\"><img src=\"file:\/\/\/C:\\Users\\aa\\AppData\\Local\\Temp\\ksohtml\\wps6A1D.tmp.png\" width=\"736\" height=\"1\" \/><\/span><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 4.4000pt; text-indent: -4.5000pt; text-align: justify; text-justify: inter-ideograph; line-height: 119%;\" align=\"justify\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">\u25cf<\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">National Natural Science Foundation of China(National Natural Science Foundation of<\/span><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">&nbsp;<\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">China(71071119\/G0105) : The Research of Bilateral Many-to-Many Regional Logistics Procurement Online Auction Models,Algorithms and Simulation Based on VCG mechanism - for Example in the Southwest Area of the Logistics Market.&nbsp;<\/span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 11.5000pt;\">Jan, 2015-Dec, 2018 Project Director<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; text-indent: -6.3000pt; line-height: 112%;\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">\u25cf <\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Guizhou Province Natural Science Foundation (Qian J.2124): The Research of Sequential Auction Mechanism<\/span><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">&nbsp;<\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Design and Collusion Avoiding.&nbsp;<\/span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 11.5000pt;\">Oct, 2010-Sept, 2013 Project Director<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; text-indent: -6.3000pt; line-height: 112%;\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">\u25cf <\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Guizhou University Talents Project (2010033):The Bilateral Multi-objective Auction Mechanism Design and<\/span><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">&nbsp;<\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Efficiency Analysis under Asymmetric Information.&nbsp;<\/span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 11.5000pt;\">Jan, 2011-Dec, 2012 Project Director<\/span><\/p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; text-indent: -6.3000pt; line-height: 112%;\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">\u25cf <\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">National Natural Science Foundation of China(71071119\/G010,) :Related, heterogeneous items bilateral,<\/span><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">&nbsp;<\/span><\/strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">multi-objective, combinatorial auction mechanism design and efficiency analysis under asymmetric information.&nbsp;<\/span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Jan, 2011-Dec, 2013,<\/span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Project Participant<\/span><\/p>"
+            "bio": "<div class=\"Section0\">\n<p class=\"MsoNormal\" style=\"margin-left: 231.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 18pt;\">Lexin Zhou</span></strong></p>\n<p class=\"MsoNormal\" style=\"line-height: 3.2000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-right: 12.0000pt; margin-left: 70.4000pt; text-indent: -36.8000pt; line-height: 154%;\"><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Associate Professor, School of Management, Guizhou University, Xueshi Rd, Huaxi, Guiyang City, Guizhou, China, 550025, +86-851-3862086(TEL) +86-851-3623248(FAX) lexin537@yeah.net</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 1.2000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: Times; font-size: 14pt;\">EUCATION/TRAINING</span></strong></p>\n<p class=\"MsoNormal\" style=\"line-height: 7.4500pt; mso-line-height-rule: exactly;\"><span style=\"position: absolute; z-index: -1; left: 0px; margin-left: 0.0000px; margin-top: 4.4000px; width: 736.0000px; height: 1.0000px;\"><img src=\"file:///C:\\Users\\aa\\AppData\\Local\\Temp\\ksohtml\\wps69F9.tmp.png\" width=\"736\" height=\"1\" /></span><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 11.5000pt;\">● </span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">PH.D., Management Science and Engineering, Wuhan University, China,</span> <span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 11.5000pt;\">Sept, 2007-July,2010</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 1.5500pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 21.4000pt; mso-line-height-alt: 0pt;\"><em><span style=\"font-family: Times; font-size: 12pt;\">Areas of Specialization</span></em><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">:</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 1.1000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 42.4000pt; mso-line-height-alt: 0pt;\"><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Auction Theory, Decision theory, Principal-agent theory, Logistics trading,</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 1.8000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 21.4000pt; mso-line-height-alt: 0pt;\"><em><span style=\"font-family: Times; font-size: 12pt;\">Written Dissertation:</span></em></p>\n<p class=\"MsoNormal\" style=\"line-height: 1.6000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 42.4000pt; mso-line-height-alt: 0pt;\"><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">The Application Research of Auction Theory on Logistics Transactions</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 5.9500pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 11.5000pt;\">● </span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">M.A., Management Science and Engineering, Wuhan University, China</span> <span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 11.5000pt;\">Sept, 2005- July,2007</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 6.5000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 22.4000pt; mso-line-height-alt: 0pt;\"><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Thesis: &ldquo;Irish Nationalism and Selected Poetry of W. B. Yeats&rdquo;</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 0.8500pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 11.5000pt;\">● </span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">B.S., Mathematics, Harbin Institute of Technology, China</span> <span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 11.5000pt;\">Sept, 1998- July, 2002</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 2.5000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 11.5000pt;\">● </span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">English Language Training</span> <span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 11.5000pt;\">Sept, 2012-Jan, 2013</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 1.8000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 22.4000pt; mso-line-height-alt: 0pt;\"><em><span style=\"font-family: Times; font-size: 12pt;\">Training Department for Candidates Going Abroad,</span></em></p>\n<p class=\"MsoNormal\" style=\"line-height: 0.9000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 22.4000pt; mso-line-height-alt: 0pt;\"><em><span style=\"font-family: Times; font-size: 12pt;\">Sichuan International Studies University, Chongqing, China</span></em></p>\n<p class=\"MsoNormal\" style=\"line-height: 10.6500pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: Times; font-size: 14pt;\">EMPLOYMENT</span></strong></p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\">&nbsp;</p>\n<p class=\"MsoNormal\" style=\"line-height: 2.7500pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">● </span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Associate Professor, School of management of Guizhou University</span> <span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 11.5000pt;\">Sept, 2010-</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 2.7500pt; mso-line-height-rule: exactly;\">&nbsp;</p>\n<p class=\"MsoNormal\" style=\"line-height: 2.7500pt; mso-line-height-rule: exactly;\">&nbsp;</p>\n<p class=\"MsoNormal\" style=\"line-height: 2.7500pt; mso-line-height-rule: exactly;\"><span style=\"font-family: Times; font-size: 12pt;\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 2.7500pt; mso-line-height-rule: exactly;\"><span style=\"text-align: justify; text-indent: -5.95pt; font-family: 'Times New Roman'; font-size: 12pt;\">●&nbsp;</span><span style=\"text-align: justify; text-indent: -5.95pt; font-family: Times; font-size: 12pt;\">Deputy director, The department of cooperation of Guizhou University, Sept, 2013-</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; text-indent: -5.9500pt; text-align: justify; text-justify: inter-ideograph; line-height: 112%;\" align=\"justify\">&nbsp;</p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: Times; font-size: 14pt;\">RESEARCH FIELD/ TEACHING COURSES</span></strong></p>\n<p class=\"MsoNormal\" style=\"line-height: 7.4500pt; mso-line-height-rule: exactly;\"><span style=\"position: absolute; z-index: -1; left: 0px; margin-left: 0.0000px; margin-top: 4.4000px; width: 736.0000px; height: 1.0000px;\"><img src=\"file:///C:\\Users\\aa\\AppData\\Local\\Temp\\ksohtml\\wps6A0B.tmp.png\" width=\"736\" height=\"1\" /><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">&nbsp;</span></span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 10.4000pt; text-indent: -10.4000pt; text-align: justify; text-justify: inter-ideograph; mso-line-height-alt: 0pt; mso-list: l0 level1 lfo1;\" align=\"justify\"><!-- [if !supportLists]--><span style=\"font-family: Times; font-size: 12.0000pt;\">●&nbsp;</span><!--[endif]--><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Field of research: Decision and game theory; Logistics</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 1.7500pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 10.4000pt; text-indent: -10.4000pt; text-align: justify; text-justify: inter-ideograph; mso-line-height-alt: 0pt; mso-list: l0 level1 lfo1;\" align=\"justify\"><!-- [if !supportLists]--><span style=\"font-family: Times; font-size: 12.0000pt;\">●&nbsp;</span><!--[endif]--><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Undergraduate course: Higher Mathematics; Econometrics;</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 1.8000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 10.4000pt; text-indent: -10.4000pt; text-align: justify; text-justify: inter-ideograph; mso-line-height-alt: 0pt; mso-list: l0 level1 lfo1;\" align=\"justify\"><!-- [if !supportLists]--><span style=\"font-family: Times; font-size: 12.0000pt;\">●&nbsp;</span><!--[endif]--><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Postgraduate course: Modeling and Simulation of Logistics; Strategic Management (MBA);</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 9.5000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: Times; font-size: 14pt;\">PUBLICATIONS:</span></strong></p>\n<p class=\"MsoNormal\" style=\"line-height: 9.1500pt; mso-line-height-rule: exactly;\"><span style=\"position: absolute; z-index: -1; left: 0px; margin-left: 0.0000px; margin-top: 4.4000px; width: 736.0000px; height: 1.0000px;\"><img src=\"file:///C:\\Users\\aa\\AppData\\Local\\Temp\\ksohtml\\wps6A0C.tmp.png\" width=\"736\" height=\"1\" /></span><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: Times; font-size: 12pt;\">Journal Articles:</span></strong></p>\n<p class=\"MsoNormal\" style=\"line-height: 10.9000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman'; font-size: 12.0000pt;\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; text-indent: -6.4000pt; text-align: justify; text-justify: inter-ideograph; line-height: 117%; mso-list: l1 level1 lfo2;\" align=\"justify\"><!-- [if !supportLists]--><span style=\"font-family: Times; font-size: 12.0000pt;\">●&nbsp;</span><!--[endif]--><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">&ldquo;Procurement of Cold-Chain Logistics Based on the First-Score Sealed Bidding&rdquo;, </span><strong><span style=\"font-family: Times; font-size: 12pt;\">Le-xin ZHOU</span></strong><span style=\"mso-spacerun: 'yes'; font-family: 宋体; font-size: 12.0000pt;\">，</span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">WANG Xian-jia</span><span style=\"mso-spacerun: 'yes'; font-family: 宋体; font-size: 12.0000pt;\">，</span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">LV Fan, Journal of Industrial Engineering and Engineering Management, Vol. 26</span><span style=\"mso-spacerun: 'yes'; font-family: 宋体; font-size: 12.0000pt;\">，</span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">No. 1,2012.1(in Chinese)</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 0.0500pt; mso-line-height-rule: exactly;\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">&nbsp;</span></strong></p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; text-indent: -6.4000pt; text-align: justify; text-justify: inter-ideograph; line-height: 112%; mso-list: l1 level1 lfo2;\" align=\"justify\"><!-- [if !supportLists]--><span style=\"font-family: Times; font-size: 12.0000pt;\">●&nbsp;</span><!--[endif]--><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">&ldquo;On the Online Trade System of Logistic Purchase Based on the Auction Theory&rdquo;, </span><strong><span style=\"font-family: Times; font-size: 12pt;\">Lexin Zhou</span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">, Wu Jun , NO.7,2011, Cumulatively,NO.215, Reformation and Strategy. (in Chinese)</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 7.4000pt; text-indent: -6.7500pt; text-align: justify; text-justify: inter-ideograph; line-height: 125%; mso-list: l1 level2 lfo2;\" align=\"justify\"><!-- [if !supportLists]--><span style=\"font-family: Times; font-size: 12.0000pt;\">●&nbsp;</span><!--[endif]--><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">&ldquo;The bidding mechanism of dedicated capital investment and operations in regional logistics center&rdquo;, </span><strong><span style=\"font-family: Times; font-size: 12pt;\">Lexin</span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">&nbsp;</span><strong><span style=\"font-family: Times; font-size: 12pt;\">Zhou</span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">, Wang Xianjia, Liu Hongfang,Systems Engineering theory and Practice, Vol.31,No.8,Aug, 2011. (in</span><span style=\"font-size: 12pt;\"><span style=\"font-family: 'Times New Roman';\"><strong>&nbsp;</strong></span></span><span style=\"font-family: Times; font-size: 12pt;\">Chinese)</span></p>\n</div>\n<p class=\"MsoNormal\" style=\"line-height: 6.5000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; text-indent: -6.3000pt; text-align: justify; text-justify: inter-ideograph; line-height: 112%;\" align=\"justify\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">● </span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">&ldquo;Research on Logistics Transaction Based on Mult-i attribute Second-score Auction Model: Simulation</span><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">&nbsp;</span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Experiment from Market of Fresh Agricultural Product&rdquo;, </span><strong><span style=\"font-family: Times; font-size: 12pt;\">Le-xin Zhou</span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">&nbsp;, Wang Xianjia, T echnolo gy Economics, Vo l1 28, No1 5, May , 2009, (in Chinese)</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 0.0500pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; text-indent: -6.4000pt; text-align: justify; text-justify: inter-ideograph; line-height: 109%; mso-list: l2 level1 lfo3;\" align=\"justify\"><!-- [if !supportLists]--><span style=\"font-family: Times; font-size: 12.0000pt;\">●&nbsp;</span><!--[endif]--><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">&ldquo;Analysis on Our Country</span><span style=\"mso-spacerun: 'yes'; font-family: 宋体; font-size: 12.0000pt;\">&rsquo;</span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Industry Cluster Based on Social Capital Theory&rdquo;, </span><strong><span style=\"font-family: Times; font-size: 12pt;\">Lexin Zhou</span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">, Li kui, Pioneering with Science &amp; Technology Monthly, NO.9,2006.5, (in Chinese)</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 0.0500pt; mso-line-height-rule: exactly;\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">&nbsp;</span></strong></p>\n<p class=\"MsoNormal\" style=\"margin-left: 10.4000pt; text-indent: -10.4000pt; text-align: justify; text-justify: inter-ideograph; mso-line-height-alt: 0pt; mso-list: l2 level1 lfo3;\" align=\"justify\"><!-- [if !supportLists]--><span style=\"font-family: Times; font-size: 12.0000pt;\">●&nbsp;</span><!--[endif]--><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">&ldquo;A Normative Analysis of Optimizing Rural Public Goods Supply System in China&rdquo;, LI Jian-jun</span><span style=\"mso-spacerun: 'yes'; font-family: 宋体; font-size: 12.0000pt;\">，</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 2.2000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: Times; font-size: 11.5pt;\">Le-xin ZHOU</span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 11.5000pt;\">, Journal of Hunan Agricultural University (Social Sciences), Vol</span><span style=\"mso-spacerun: 'yes'; font-family: 宋体; font-size: 11.5000pt;\"><span style=\"font-family: 宋体;\">．</span></span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 11.5000pt;\">9No</span><span style=\"mso-spacerun: 'yes'; font-family: 宋体; font-size: 11.5000pt;\"><span style=\"font-family: 宋体;\">．</span></span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 11.5000pt;\">2, Apr</span><span style=\"mso-spacerun: 'yes'; font-family: 宋体; font-size: 11.5000pt;\"><span style=\"font-family: 宋体;\">．</span></span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 11.5000pt;\">2008 (in Chinese)</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 4.3000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: Times; font-size: 12pt;\">Conference Articles</span></strong><strong><span style=\"font-family: 宋体; font-size: 12pt;\">：</span></strong></p>\n<p class=\"MsoNormal\" style=\"line-height: 9.0000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; text-indent: -6.3000pt; text-align: justify; text-justify: inter-ideograph; line-height: 118%;\" align=\"justify\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">● </span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Logistics trading model design based on first-score multi-attribute auction-----simulation from market of fresh</span><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">&nbsp;</span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">agricultural products. The First world congress on global optimization in engineering science. </span><strong><span style=\"font-family: Times; font-size: 12pt;\">Lexin Zhou</span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">&nbsp;*,Wang xian-jia</span><span style=\"mso-spacerun: 'yes'; font-family: 宋体; font-size: 12.0000pt;\">，</span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Huang bin-bin.The First World Congress on Global Optimization in Engineering &amp; Science,1-5 June , pp.154-161</span><span style=\"mso-spacerun: 'yes'; font-family: 宋体; font-size: 12.0000pt;\">，</span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">ChangSha,2009; (in English)</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 0.1500pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; text-indent: -6.3000pt; text-align: justify; text-justify: inter-ideograph; line-height: 112%;\" align=\"justify\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">● </span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">&ldquo;One multi-attribute logistics exchange model based on reverse e-auction: Simulation from market of fresh</span><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">&nbsp;</span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">agricultural products.&rdquo; </span><strong><span style=\"font-family: Times; font-size: 12pt;\">Lexin Zhou</span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">*,Wang xian-jia</span><span style=\"mso-spacerun: 'yes'; font-family: 宋体; font-size: 12.0000pt;\">，</span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Huang bin-bin. 2008 International Conference on Wireless Communications, Networking and Mobile Computing, WiCOM 2008, (in English)</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 1.2500pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: Times; font-size: 12pt;\">Work Articles:</span></strong></p>\n<p class=\"MsoNormal\" style=\"line-height: 6.5000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">● </span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">The Bilateral ,Combination and Multi-attribute Auction Mechanism of Regional Logistics Center </span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Work</span><strong><span style=\"font-family: Times; font-size: 12pt;\">s:</span></strong></p>\n<p class=\"MsoNormal\" style=\"line-height: 6.5000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-right: 39.0000pt; margin-left: 6.4000pt; text-indent: -6.4000pt; text-align: justify; text-justify: inter-ideograph; line-height: 113%; mso-list: l3 level1 lfo4;\" align=\"justify\"><!-- [if !supportLists]--><span style=\"font-family: Times; font-size: 12.0000pt;\">●&nbsp;</span><!--[endif]--><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">The Bilateral ,Combination and Multi-attribute Auction Mechanism of Regional Logistics Center (Work Article)</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 0.1000pt; mso-line-height-rule: exactly;\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">&nbsp;</span></strong></p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; text-indent: -6.4000pt; text-align: justify; text-justify: inter-ideograph; line-height: 112%; mso-list: l3 level1 lfo4;\" align=\"justify\"><!-- [if !supportLists]--><span style=\"font-family: Times; font-size: 12.0000pt;\">●&nbsp;</span><!--[endif]--><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">The innovative research of logistics procurement transaction mode based on new advances in auction theory (Work Article)</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; text-indent: -6.4000pt; text-align: justify; text-justify: inter-ideograph; line-height: 112%; mso-list: l3 level1 lfo4;\" align=\"justify\"><!-- [if !supportLists]--><span style=\"font-family: Times; font-size: 12.0000pt;\">●&nbsp;</span><!--[endif]--><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">The bid collusion mechanism of different value bidder for the right of Operators of public logistics resources (Work Article)</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 0.0500pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">● </span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">The Multi-unit ,Bilateral, Homogeneous Auction Mechanism of Logistics</span> <span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Procurement (Work Article)</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 2.7500pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">● </span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">The Multi-unit ,Bilateral, Homogeneous Auction Mechanism of Logistics</span> <span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Procurement (Work Article)</span></p>\n<p class=\"MsoNormal\" style=\"line-height: 1.8000pt; mso-line-height-rule: exactly;\"><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 0.4000pt; mso-line-height-alt: 0pt;\"><strong><span style=\"font-family: Times; font-size: 14pt;\">PROJECTS:</span></strong></p>\n<p class=\"MsoNormal\" style=\"line-height: 10.4000pt; mso-line-height-rule: exactly;\"><span style=\"position: absolute; z-index: -1; left: 0px; margin-left: 0.0000px; margin-top: 4.0667px; width: 736.0000px; height: 1.0000px;\"><img src=\"file:///C:\\Users\\aa\\AppData\\Local\\Temp\\ksohtml\\wps6A1D.tmp.png\" width=\"736\" height=\"1\" /></span><span style=\"mso-spacerun: 'yes'; font-family: 'Times New Roman';\">&nbsp;</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 4.4000pt; text-indent: -4.5000pt; text-align: justify; text-justify: inter-ideograph; line-height: 119%;\" align=\"justify\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">●</span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">National Natural Science Foundation of China(National Natural Science Foundation of</span><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">&nbsp;</span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">China(71071119/G0105) : The Research of Bilateral Many-to-Many Regional Logistics Procurement Online Auction Models,Algorithms and Simulation Based on VCG mechanism - for Example in the Southwest Area of the Logistics Market.&nbsp;</span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 11.5000pt;\">Jan, 2015-Dec, 2018 Project Director</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; text-indent: -6.3000pt; line-height: 112%;\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">● </span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Guizhou Province Natural Science Foundation (Qian J.2124): The Research of Sequential Auction Mechanism</span><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">&nbsp;</span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Design and Collusion Avoiding.&nbsp;</span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 11.5000pt;\">Oct, 2010-Sept, 2013 Project Director</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; text-indent: -6.3000pt; line-height: 112%;\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">● </span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Guizhou University Talents Project (2010033):The Bilateral Multi-objective Auction Mechanism Design and</span><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">&nbsp;</span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Efficiency Analysis under Asymmetric Information.&nbsp;</span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 11.5000pt;\">Jan, 2011-Dec, 2012 Project Director</span></p>\n<p class=\"MsoNormal\" style=\"margin-left: 6.4000pt; text-indent: -6.3000pt; line-height: 112%;\"><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">● </span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">National Natural Science Foundation of China(71071119/G010,) :Related, heterogeneous items bilateral,</span><strong><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">&nbsp;</span></strong><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">multi-objective, combinatorial auction mechanism design and efficiency analysis under asymmetric information.&nbsp;</span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Jan, 2011-Dec, 2013,</span><span style=\"mso-spacerun: 'yes'; font-family: Times; font-size: 12.0000pt;\">Project Participant</span></p>"
         }
     ]
 }
