@@ -1,20 +1,6 @@
 {
     "graduate": [
         {
-            "avatar": "data/images/JoshuaLaPlante-2019-02-05-11-02-14.png",
-            "type": "graduate-ms",
-            "year": "2019",
-            "school": "UMass Dartmouth",
-            "email": "jlaplante1@umassd.edu",
-            "email2": "jlaplante1@umassd.edu",
-            "prefix": "",
-            "firstname": "Joshua",
-            "middlename": "",
-            "lastname": "LaPlante",
-            "bio": "<p>Hello!</p>\n<p>My name is Joshua LaPlante and I am a Senior Software Engineer at a healthcare technology company in beautiful Bedford MA.</p>\n<p>I graduated UMass Lowell in 2007 and I am currently a CIS grad student at UMass Dartmouth.</p>",
-            "id": "6V66tIYUTj"
-        },
-        {
             "avatar": "data/images/RuiMing-2019-02-06-06-02-23.png",
             "type": "graduate-ms",
             "year": "2019",
@@ -1157,6 +1143,22 @@
             "endDate": "",
             "homepage": null,
             "bio": "<p>Currently working on Master's Thesis.</p>"
+        },
+        {
+            "avatar": "data/images/JoshuaLaPlante-2019-02-05-11-02-14.png",
+            "type": "alumni",
+            "year": "2019",
+            "school": "UMass Dartmouth",
+            "email": "jlaplante1@umassd.edu",
+            "email2": "jlaplante1@umassd.edu",
+            "prefix": "",
+            "firstname": "Joshua",
+            "middlename": "",
+            "lastname": "LaPlante",
+            "bio": "<p>Hello!</p>\n<p>My name is Joshua LaPlante and I am a Senior Software Engineer at a healthcare technology company in beautiful Bedford MA.</p>\n<p>I graduated UMass Lowell in 2007 and I am currently a CIS grad student at UMass Dartmouth.</p>",
+            "id": "6V66tIYUTj",
+            "startDate": "",
+            "endDate": ""
         }
     ],
     "scholar": [
