@@ -342,8 +342,8 @@ var cselBackend = function ($http, $q, $mdDialog) {
         return ghRequest('PUT', path, body);
       }).then(null, function (err) {
         if (err.status === 409 || err.status === 422) {
-          if (attempt < 4) {
-            return $q(function (resolve) { setTimeout(resolve, 500 * attempt); }).then(putWithFreshSha);
+          if (attempt < 5) {
+            return $q(function (resolve) { setTimeout(resolve, 800 * attempt); }).then(putWithFreshSha);
           }
           var conflict = new Error('GitHub: ' + path + ' changed on GitHub while saving. Please try again.');
           conflict.status = err.status;
