@@ -33,26 +33,6 @@
             "endDate": ""
         },
         {
-            "avatar": "data/images/YucongCao-2018-01-06-01-01-49.jpg",
-            "type": "graduate-ms",
-            "year": "2019",
-            "school": "UMass Dartmouth",
-            "prefix": "",
-            "firstname": "Yucong",
-            "lastname": "Cao",
-            "email": "ycao@umassd.edu",
-            "fullname": "Yucong Cao",
-            "id": "8MAUQEqqUM",
-            "file": "",
-            "country": "",
-            "state": "",
-            "startDate": "",
-            "endDate": "",
-            "bio": "<p><span style=\"background-color: #ffffff; color: #000000;\"><span style=\"color: rgba(0, 0, 0, 0.87); font-family: Lato, sans-serif;\">Received a B.S. from Nanjing University of posts and telecommunications&nbsp;in 2012. (</span></span><span style=\"background-color: #ffffff; color: #000000;\"><span style=\"color: rgba(0, 0, 0, 0.87); font-family: Lato, sans-serif;\">曹宇聪)</span></span></p>\n<p><span style=\"background-color: #ffffff; color: #000000;\"><span style=\"color: rgba(0, 0, 0, 0.87); font-family: Lato, sans-serif;\">Currently working on Master's Thesis.</span></span></p>",
-            "email2": "leon_caoyc@hotmail.com",
-            "linkedin": "https://www.linkedin.com/in/yucong-cao-1aa41b168/"
-        },
-        {
             "avatar": "data/images/MinhHaiHa-2018-01-19-04-01-00.jpg",
             "type": "graduate-ms",
             "firstname": "Minh Hai",
@@ -1158,6 +1138,25 @@
             "state": "",
             "startDate": "",
             "endDate": ""
+        },
+        {
+            "avatar": "data/images/YucongCao-2018-01-06-01-01-49.jpg",
+            "type": "alumni",
+            "year": "2019",
+            "school": "UMass Dartmouth",
+            "prefix": "",
+            "firstname": "Yucong",
+            "lastname": "Cao",
+            "email": "ycao@umassd.edu",
+            "fullname": "Yucong Cao",
+            "id": "8MAUQEqqUM",
+            "country": "",
+            "state": "",
+            "startDate": "",
+            "endDate": "",
+            "bio": "<p><span style=\"background-color: #ffffff; color: #000000;\"><span style=\"color: rgba(0, 0, 0, 0.87); font-family: Lato, sans-serif;\">Received a B.S. from Nanjing University of posts and telecommunications&nbsp;in 2012. (</span></span><span style=\"background-color: #ffffff; color: #000000;\"><span style=\"color: rgba(0, 0, 0, 0.87); font-family: Lato, sans-serif;\">曹宇聪)</span></span></p>\n<p><span style=\"background-color: #ffffff; color: #000000;\"><span style=\"color: rgba(0, 0, 0, 0.87); font-family: Lato, sans-serif;\">Currently working on Master's Thesis.</span></span></p>",
+            "email2": "leon_caoyc@hotmail.com",
+            "linkedin": "https://www.linkedin.com/in/yucong-cao-1aa41b168/"
         }
     ],
     "scholar": [
