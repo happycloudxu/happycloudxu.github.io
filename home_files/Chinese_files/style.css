@@ -1,0 +1,304 @@
+FORM {
+	MARGIN: 0em
+}
+H2 {
+	FONT-SIZE: 140%
+}
+H3 {
+	FONT-SIZE: 113%
+}
+H4 {
+	FONT-SIZE: 105%
+}
+.searchitem {
+	MARGIN-TOP: 0.5em; MARGIN-BOTTOM: 0.5em
+}
+.searchoptions {
+	PADDING-RIGHT: 0em; PADDING-LEFT: 0em; PADDING-BOTTOM: 0.3em; MARGIN: 0.3em 0em 0.2em; PADDING-TOP: 0em; BORDER-BOTTOM: #a0a0a0 1px dashed
+}
+#sidebararea {
+	WIDTH: 1%
+}
+#sidebarfooterarea {
+	PADDING-RIGHT: 0.5em; PADDING-LEFT: 0.5em; PADDING-BOTTOM: 0.5em; PADDING-TOP: 0.5em
+}
+#menubar {
+	BORDER-RIGHT: #808080 1px solid; PADDING-RIGHT: 0.3em; PADDING-LEFT: 0.3em; PADDING-BOTTOM: 0.4em; MARGIN: 0em; WIDTH: 9.8em; PADDING-TOP: 0.4em; BORDER-BOTTOM: #808080 1px solid; BACKGROUND-COLOR: #ffffff
+}
+#menubar .underline {
+	BORDER-BOTTOM: #d0d0d0 1px dashed
+}
+#menubar TD {
+	FONT-SIZE: 76%; PADDING-BOTTOM: 0.3em; VERTICAL-ALIGN: top; PADDING-TOP: 0.3em; BACKGROUND-COLOR: #ffffff
+}
+#contentarea {
+	PADDING-RIGHT: 0.5em; PADDING-LEFT: 0.5em; PADDING-BOTTOM: 0.5em; WIDTH: 99%; PADDING-TOP: 0.5em
+}
+#contentfooterarea {
+	PADDING-RIGHT: 0.5em; PADDING-LEFT: 0.5em; PADDING-BOTTOM: 0.5em; PADDING-TOP: 0.5em
+}
+#bottomarea {
+	PADDING-RIGHT: 0.3em; BORDER-TOP: #e0e0e8 1px solid; PADDING-LEFT: 0.3em; FONT-SIZE: 94%; PADDING-BOTTOM: 0.5em; PADDING-TOP: 0.5em; BORDER-BOTTOM: #e0e0e8 1px solid; BACKGROUND-COLOR: #ffffff
+}
+#footerarea {
+	PADDING-RIGHT: 0.3em; PADDING-LEFT: 0.3em; PADDING-BOTTOM: 0.3em; PADDING-TOP: 0.3em
+}
+BODY {
+	FONT-FAMILY: "Arial Unicode MS", "TITUS Cyberbit Basic", "Bitstream Cyberbit", Arial, Sans-Serif
+}
+P {
+	FONT-FAMILY: "Arial Unicode MS", "TITUS Cyberbit Basic", "Bitstream Cyberbit", Arial, Sans-Serif
+}
+H1 {
+	FONT-FAMILY: "Arial Unicode MS", "TITUS Cyberbit Basic", "Bitstream Cyberbit", Arial, Sans-Serif
+}
+H2 {
+	FONT-FAMILY: "Arial Unicode MS", "TITUS Cyberbit Basic", "Bitstream Cyberbit", Arial, Sans-Serif
+}
+H3 {
+	FONT-FAMILY: "Arial Unicode MS", "TITUS Cyberbit Basic", "Bitstream Cyberbit", Arial, Sans-Serif
+}
+H4 {
+	FONT-FAMILY: "Arial Unicode MS", "TITUS Cyberbit Basic", "Bitstream Cyberbit", Arial, Sans-Serif
+}
+H5 {
+	FONT-FAMILY: "Arial Unicode MS", "TITUS Cyberbit Basic", "Bitstream Cyberbit", Arial, Sans-Serif
+}
+H6 {
+	FONT-FAMILY: "Arial Unicode MS", "TITUS Cyberbit Basic", "Bitstream Cyberbit", Arial, Sans-Serif
+}
+A {
+	FONT-FAMILY: "Arial Unicode MS", "TITUS Cyberbit Basic", "Bitstream Cyberbit", Arial, Sans-Serif
+}
+INPUT {
+	FONT-FAMILY: "Arial Unicode MS", "TITUS Cyberbit Basic", "Bitstream Cyberbit", Arial, Sans-Serif
+}
+TABLE {
+	FONT-FAMILY: "Arial Unicode MS", "TITUS Cyberbit Basic", "Bitstream Cyberbit", Arial, Sans-Serif
+}
+TH {
+	FONT-FAMILY: "Arial Unicode MS", "TITUS Cyberbit Basic", "Bitstream Cyberbit", Arial, Sans-Serif
+}
+TD {
+	FONT-FAMILY: "Arial Unicode MS", "TITUS Cyberbit Basic", "Bitstream Cyberbit", Arial, Sans-Serif
+}
+TEXTAREA {
+	FONT-FAMILY: "Arial Unicode MS", "TITUS Cyberbit Basic", "Bitstream Cyberbit", Arial, Sans-Serif
+}
+SELECT {
+	FONT-FAMILY: "Arial Unicode MS", "TITUS Cyberbit Basic", "Bitstream Cyberbit", Arial, Sans-Serif
+}
+DIV {
+	FONT-FAMILY: "Arial Unicode MS", "TITUS Cyberbit Basic", "Bitstream Cyberbit", Arial, Sans-Serif
+}
+SPAN {
+	FONT-FAMILY: "Arial Unicode MS", "TITUS Cyberbit Basic", "Bitstream Cyberbit", Arial, Sans-Serif
+}
+TH {
+	TEXT-ALIGN: center
+}
+BODY {
+	BACKGROUND-IMAGE: url(../img/background.gif); MARGIN: 4px
+}
+.nomarginpadding {
+	PADDING-RIGHT: 0px; PADDING-LEFT: 0px; PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-TOP: 0px
+}
+HR {
+	BORDER-TOP: #a0a0a0 1px solid; BORDER-RIGHT-STYLE: none; BORDER-LEFT-STYLE: none; BORDER-BOTTOM-STYLE: none
+}
+UNKNOWN {
+	BORDER-RIGHT: #a0a0a0 1px solid; BORDER-TOP: #a0a0a0 1px solid; BORDER-LEFT: #a0a0a0 1px solid; BORDER-BOTTOM: #a0a0a0 1px solid; BACKGROUND-COLOR: #ffffff
+}
+TEXTAREA {
+	BACKGROUND-COLOR: #ffffff
+}
+UNKNOWN {
+	BORDER-RIGHT: #8080ff 1px solid; BORDER-TOP: #8080ff 1px solid; BORDER-LEFT: #8080ff 1px solid; BORDER-BOTTOM: #8080ff 1px solid
+}
+UNKNOWN {
+	PADDING-RIGHT: 0.3em; PADDING-LEFT: 0.3em; BACKGROUND-COLOR: #e0e0e8
+}
+UNKNOWN {
+	BACKGROUND-COLOR: #bfbfff
+}
+UNKNOWN {
+	BACKGROUND-COLOR: #bfbfff
+}
+INPUT {
+	FONT-SIZE: small
+}
+SELECT {
+	FONT-SIZE: small
+}
+TEXTAREA {
+	FONT-SIZE: small
+}
+.nonprintable {
+	
+}
+.nonprintablecell {
+	
+}
+
+@media Print    
+{
+.nonprintable {
+	DISPLAY: none
+}
+.nonprintablecell {
+	PADDING-RIGHT: 0px; PADDING-LEFT: 0px; FONT-SIZE: 1px; PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-TOP: 0px; BORDER-RIGHT-STYLE: none; BORDER-LEFT-STYLE: none; BORDER-COLLAPSE: collapse
+}
+    }
+.nowrap {
+	WHITE-SPACE: nowrap
+}
+TABLE.results {
+	BORDER-RIGHT: #a0a0a0 1px solid; BORDER-TOP: #a0a0a0 1px solid; MARGIN: 1px; BORDER-LEFT: #a0a0a0 1px solid; BORDER-BOTTOM: #a0a0a0 1px solid; BORDER-COLLAPSE: collapse
+}
+TABLE.results TD {
+	BORDER-RIGHT: #a0a0a0 1px solid; PADDING-RIGHT: 2pt; BORDER-TOP: #a0a0a0 1px solid; PADDING-LEFT: 2pt; PADDING-BOTTOM: 1pt; MARGIN: 0px; BORDER-LEFT: #a0a0a0 1px solid; PADDING-TOP: 1pt; BORDER-BOTTOM: #a0a0a0 1px solid; BACKGROUND-COLOR: #ffffff; page-break-inside: avoid
+}
+TABLE.results TH {
+	BORDER-RIGHT: #808080 1px solid; PADDING-RIGHT: 2pt; BORDER-TOP: #808080 1px solid; PADDING-LEFT: 2pt; PADDING-BOTTOM: 1pt; MARGIN: 0px; BORDER-LEFT: #808080 1px solid; COLOR: #ffffff; PADDING-TOP: 1pt; BORDER-BOTTOM: #808080 1px solid; BACKGROUND-COLOR: #4060d0; TEXT-ALIGN: center; page-break-inside: avoid
+}
+TABLE.results .options {
+	WHITE-SPACE: nowrap; TEXT-ALIGN: right
+}
+TABLE.results .otxttop {
+	VERTICAL-ALIGN: top; BACKGROUND-COLOR: #e0e0ff; BORDER-BOTTOM-STYLE: none
+}
+TABLE.results .otxtbot {
+	VERTICAL-ALIGN: top; BORDER-TOP-STYLE: none; BACKGROUND-COLOR: #e0e0ff
+}
+TABLE.results .otxtmid {
+	VERTICAL-ALIGN: top; BORDER-TOP-STYLE: none; BACKGROUND-COLOR: #e0e0ff; BORDER-BOTTOM-STYLE: none
+}
+TABLE.results .highlight {
+	VERTICAL-ALIGN: top; BACKGROUND-COLOR: #e0e0ff
+}
+A:link {
+	COLOR: #0020e0; TEXT-DECORATION: none
+}
+A:visited {
+	COLOR: #0020e0; TEXT-DECORATION: none
+}
+A:hover {
+	COLOR: #000000; BACKGROUND-COLOR: #bfbfff; TEXT-DECORATION: none
+}
+.ebay A:hover {
+	BACKGROUND-COLOR: #ffffff; TEXT-DECORATION: underline
+}
+.description {
+	FONT-SIZE: 90%
+}
+.hinttext {
+	FONT-SIZE: 82%; FONT-STYLE: italic
+}
+.rad {
+	FONT-SIZE: 140%; WHITE-SPACE: nowrap
+}
+.zoomchar {
+	FONT-SIZE: 275px
+}
+.detailchineseword {
+	FONT-SIZE: 100px
+}
+.detailchinesetwochar {
+	FONT-SIZE: 150px
+}
+.detailchinesechar {
+	FONT-SIZE: 200px
+}
+.char {
+	FONT-SIZE: 175%
+}
+.word {
+	FONT-SIZE: 120%
+}
+.box {
+	BORDER-RIGHT: #000000 1px solid; PADDING-RIGHT: 1pt; BORDER-TOP: #000000 1px solid; PADDING-LEFT: 1pt; PADDING-BOTTOM: 0pt; MARGIN: 3pt; BORDER-LEFT: #000000 1px solid; PADDING-TOP: 0pt; BORDER-BOTTOM: #000000 1px solid; BACKGROUND-COLOR: #ffffff
+}
+.iconbox {
+	BORDER-RIGHT: #000000 1px solid; PADDING-RIGHT: 1pt; BORDER-TOP: #000000 1px solid; PADDING-LEFT: 1pt; FONT-SIZE: smaller; PADDING-BOTTOM: 0pt; MARGIN: 0pt; BORDER-LEFT: #000000 1px solid; PADDING-TOP: 0pt; BORDER-BOTTOM: #000000 1px solid; BACKGROUND-COLOR: #ffffff
+}
+.panel {
+	BORDER-RIGHT: #a0a0a0 1px solid; PADDING-RIGHT: 3pt; BORDER-TOP: #a0a0a0 1px solid; PADDING-LEFT: 3pt; PADDING-BOTTOM: 3pt; MARGIN: 3pt; BORDER-LEFT: #a0a0a0 1px solid; PADDING-TOP: 3pt; BORDER-BOTTOM: #a0a0a0 1px solid; BACKGROUND-COLOR: #ffffff
+}
+.border {
+	BORDER-RIGHT: #a0a0a0 1px solid; BORDER-TOP: #a0a0a0 1px solid; BORDER-LEFT: #a0a0a0 1px solid; BORDER-BOTTOM: #a0a0a0 1px solid
+}
+.smallrightfloatbox {
+	BORDER-RIGHT: #000000 1px solid; BORDER-TOP: #000000 1px solid; FONT-SIZE: 10px; FLOAT: right; MARGIN: 3pt; BORDER-LEFT: #000000 1px solid; BORDER-BOTTOM: #000000 1px solid; BACKGROUND-COLOR: #ffffff; TEXT-ALIGN: left
+}
+.bigrightfloatbox {
+	BORDER-RIGHT: #a0a0a0 1px solid; PADDING-RIGHT: 3pt; BORDER-TOP: #a0a0a0 1px solid; PADDING-LEFT: 3pt; FONT-WEIGHT: bolder; FONT-SIZE: 200%; FLOAT: right; PADDING-BOTTOM: 3pt; MARGIN: 3pt; BORDER-LEFT: #a0a0a0 1px solid; COLOR: #888888; PADDING-TOP: 3pt; BORDER-BOTTOM: #a0a0a0 1px solid; BACKGROUND-COLOR: #ffffff
+}
+.smallfoottext {
+	FONT-SIZE: 70%
+}
+.helplink {
+	FONT-SIZE: 8pt; VERTICAL-ALIGN: super; CURSOR: help
+}
+.flashcardchar {
+	FONT-SIZE: 750%; LINE-HEIGHT: 115%
+}
+.flashcardchar:hover {
+	BACKGROUND: none transparent scroll repeat 0% 0%
+}
+.invisible {
+	VISIBILITY: hidden
+}
+.visible {
+	VISIBILITY: visible
+}
+.mainmenu {
+	FONT-WEIGHT: bolder; FONT-SIZE: 256%; MARGIN: 3pt; COLOR: #888888
+}
+.mainmenuodd {
+	BACKGROUND-COLOR: #d0d0f2
+}
+.mainmenueven {
+	BACKGROUND-COLOR: #e0e0ff
+}
+.mainmenuborder {
+	BACKGROUND-COLOR: gray
+}
+.news {
+	FONT-SIZE: smaller
+}
+.error {
+	COLOR: #ff0000; FONT-STYLE: italic
+}
+.message {
+	FONT-STYLE: italic
+}
+.popchin {
+	FONT-SIZE: 120%; WHITE-SPACE: nowrap
+}
+.popmand {
+	FONT-WEIGHT: bolder; FONT-SIZE: smaller; WHITE-SPACE: nowrap
+}
+.popeng {
+	FONT-SIZE: smaller
+}
+TABLE.ann {
+	page-break-inside: avoid; max-width: 15em
+}
+TABLE.ann TD {
+	PADDING-RIGHT: 0.5em; PADDING-LEFT: 0.5em; page-break-inside: avoid; max-width: 15em
+}
+.annchin {
+	FONT-SIZE: 120%; WHITE-SPACE: nowrap
+}
+.annmand {
+	FONT-SIZE: smaller; WHITE-SPACE: nowrap; TEXT-ALIGN: center
+}
+.anneng {
+	BORDER-TOP: #a0a0a0 1px solid; FONT-SIZE: smaller; max-width: 15em
+}
+.optiontext {
+	FONT-SIZE: smaller
+}
+#popup {
+	BORDER-RIGHT: #000000 1px solid; PADDING-RIGHT: 0.2em; BORDER-TOP: #000000 1px solid; PADDING-LEFT: 0.2em; Z-INDEX: 1000; VISIBILITY: hidden; PADDING-BOTTOM: 0.2em; BORDER-LEFT: #000000 1px solid; PADDING-TOP: 0.2em; BORDER-BOTTOM: #000000 1px solid; POSITION: absolute; BACKGROUND-COLOR: #f0f0f0
+}
