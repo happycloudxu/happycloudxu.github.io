@@ -1,0 +1,8 @@
+rm csel.ico
+rm index.html
+rm robots.txt
+rm -rf ./docs
+rm -rf ./styles
+rm -rf ./images
+rm -rf ./php
+rm -rf ./scripts

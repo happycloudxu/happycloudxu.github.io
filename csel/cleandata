@@ -1,0 +1,4 @@
+rm ./data/*
+rm ./data/backup/*
+rm ./data/images/*
+rm ./data/users/*

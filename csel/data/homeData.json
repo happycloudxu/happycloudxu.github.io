@@ -1,0 +1,66 @@
+{
+    "home": {
+        "mainPara": "The Concurrent Software Engineering Laboratory (CSEL) performs research activities in modeling, design, development, and analysis of concurrent software systems, including parallel and distributed computing systems. This includes research in distributed software engineering, formal methods, cloud computing, cybersecurity, blockchain technology, parallel and distributed deep learning, e-commerce and online auctions, and multi-agent systems.",
+        "subParas": [
+            {
+                "point": "The research work in distributed software engineering covers many topics related to requirements specification and analysis, architecture design, verification and validation. Areas of focus include design and analysis methods for distributed object systems, parallel algorithms, multi-agent software, performance metrics for concurrency models, and techniques and tools for testing of concurrent software systems."
+            },
+            {
+                "point": "One area of emphasis is the theory and applications of <a href='http://www.informatik.uni-hamburg.de/TGI/PetriNets/' target='CSEL'>Petri Nets</a>, a formal graph model for concurrency and coordination by using various forms of Petri nets and automata. Part of the research in verification seeks new approaches to improve the effectiveness of automated system verification using temporal logic and model checking algorithms."
+            },
+            {
+                "point": "Study of privacy and software reliability in cloud computing, cybersecurity in the cloud, and model-based composition of cloud services is part of a broader interest in cloud computing research. Another interest is mobile cloud computing, which integrates mobile computing, edge and cloud services to provide resources and services on an intelligent basis."
+            },
+            {
+                "point": "Current research in blockchain technology emphasizes cloud-based blockchains for big data storage, scalable hierarchical consortium blockchains, and timely publishing and concurrent retrieval of block records."
+            },
+            {
+                "point": "Research in parallel and distributed deep learning includes the development of parallel algorithms for deep learning, model checking for distributed machine learning, and text mining using deep neural networks."
+            },
+            {
+                "point": "Research related to multi-agent systems focuses on <a href='http://www.cis.umassd.edu/~hxu/Papers/UIC/PhD/Thesis.html' target='CSEL'>model-based agent development</a> and agent-oriented software engineering. Some specific research issues in this area include formal specification and prototyping of multi-agent systems; model-based development of agent-oriented software, including design and implementation of software agents; and real-world applications of agent technology."
+            }
+        ]
+    },
+    "contactInfo": {
+        "director": "Dr. Haiping Xu",
+        "department": "Computer & Information Sciences",
+        "staff": [
+            {
+                "title": "Lab Manager",
+                "name": "Joshua Carberry",
+                "email": "jcarberry@umassd.edu"
+            },
+            {
+                "title": "Technician",
+                "name": "Paul Naylor",
+                "email": "pnaylor@umassd.edu"
+            },
+            {
+                "title": "Former Lab Managers",
+                "name": "<br/>Alvin Thamrin (2019 ~ 2022)<br/>Richard de Groof (2017 ~ 2019)<br/>John F. Rahme (2013 ~ 2017)<br/>Arturo Li (2011 ~ 2013)",
+                "email": ""
+            }
+        ],
+        "campusMaps": [
+            {
+                "href": "images/campusmap.jpg",
+                "name": "1"
+            },
+            {
+                "href": "images/campusmap.pdf",
+                "name": "2"
+            },
+            {
+                "href": "images/campusmap-1.pdf",
+                "name": "3"
+            }
+        ],
+        "location": {
+            "room": "101C Textile Building",
+            "street": "285 Old Westport Rd.",
+            "university": "University of Massachusetts Dartmouth",
+            "phone": "(508) 910-6285"
+        }
+    }
+}
