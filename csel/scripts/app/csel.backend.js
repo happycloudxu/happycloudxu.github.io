@@ -273,6 +273,10 @@ var cselBackend = function ($http, $q, $mdDialog) {
     var headers = { 'Accept': 'application/vnd.github+json' };
     var token = getToken();
     if (token) headers['Authorization'] = 'token ' + token;
+    if (method === 'GET') {
+      // GitHub's API responses are cacheable for ~60s; a stale sha makes the next PUT fail.
+      params = angular.extend({}, params, { t: Date.now() });
+    }
     return $http({
       method: method,
       url: apiUrl(path),
@@ -329,19 +333,26 @@ var cselBackend = function ($http, $q, $mdDialog) {
   function writeText(path, textOrBase64, message, isBase64) {
     requireToken();
     var base64 = isBase64 ? textOrBase64 : utf8ToBase64(textOrBase64);
+    var attempt = 0;
     function putWithFreshSha() {
+      attempt++;
       return getFile(path, true).then(function (cur) {
         var body = { message: message, content: base64, branch: BRANCH };
         if (cur.exists && cur.sha) body.sha = cur.sha;
         return ghRequest('PUT', path, body);
+      }).then(null, function (err) {
+        if (err.status === 409 || err.status === 422) {
+          if (attempt < 4) {
+            return $q(function (resolve) { setTimeout(resolve, 500 * attempt); }).then(putWithFreshSha);
+          }
+          var conflict = new Error('GitHub: ' + path + ' changed on GitHub while saving. Please try again.');
+          conflict.status = err.status;
+          throw conflict;
+        }
+        throw err;
       });
     }
-    return putWithFreshSha().then(null, function (err) {
-      if (err.status === 409 || err.status === 422) {
-        return putWithFreshSha();
-      }
-      throw err;
-    });
+    return putWithFreshSha();
   }
 
   function writeJson(path, obj, message) {
