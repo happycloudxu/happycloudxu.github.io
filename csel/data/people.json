@@ -48,27 +48,6 @@
             "state": "",
             "startDate": "",
             "endDate": ""
-        },
-        {
-            "avatar": "data/images/MinhHaiHa-2018-01-19-04-01-00.jpg",
-            "type": "graduate-ms",
-            "firstname": "Minh Hai",
-            "lastname": "Ha",
-            "email": "mha@umassd.edu",
-            "id": "qqvFGEIy14",
-            "fullname": "Minh Hai Ha",
-            "school": "UMass Dartmouth",
-            "facebook": "",
-            "linkedin": "https://www.linkedin.com/in/haiminhha/",
-            "middlename": "",
-            "year": "2019",
-            "email2": "hai@gmail.com",
-            "country": "",
-            "state": "",
-            "startDate": "",
-            "endDate": "",
-            "homepage": null,
-            "bio": "<p>Currently working on Master's Thesis.</p>"
         }
     ],
     "alumni": [
@@ -1157,6 +1136,27 @@
             "bio": "<p><span style=\"background-color: #ffffff; color: #000000;\"><span style=\"color: rgba(0, 0, 0, 0.87); font-family: Lato, sans-serif;\">Received a B.S. from Nanjing University of posts and telecommunications&nbsp;in 2012. (</span></span><span style=\"background-color: #ffffff; color: #000000;\"><span style=\"color: rgba(0, 0, 0, 0.87); font-family: Lato, sans-serif;\">曹宇聪)</span></span></p>\n<p><span style=\"background-color: #ffffff; color: #000000;\"><span style=\"color: rgba(0, 0, 0, 0.87); font-family: Lato, sans-serif;\">Currently working on Master's Thesis.</span></span></p>",
             "email2": "leon_caoyc@hotmail.com",
             "linkedin": "https://www.linkedin.com/in/yucong-cao-1aa41b168/"
+        },
+        {
+            "avatar": "data/images/MinhHaiHa-2018-01-19-04-01-00.jpg",
+            "type": "alumni",
+            "firstname": "Minh Hai",
+            "lastname": "Ha",
+            "email": "mha@umassd.edu",
+            "id": "qqvFGEIy14",
+            "fullname": "Minh Hai Ha",
+            "school": "UMass Dartmouth",
+            "facebook": "",
+            "linkedin": "https://www.linkedin.com/in/haiminhha/",
+            "middlename": "",
+            "year": "2019",
+            "email2": "hai@gmail.com",
+            "country": "",
+            "state": "",
+            "startDate": "",
+            "endDate": "",
+            "homepage": null,
+            "bio": "<p>Currently working on Master's Thesis.</p>"
         }
     ],
     "scholar": [
