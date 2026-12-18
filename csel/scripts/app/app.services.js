@@ -1,189 +1,81 @@
 'use strict';
 
-var appServices = function ($rootScope, $http) {
+var appServices = function ($rootScope, $http, $q, CselBackend) {
+  function getJson(file) {
+    return $http.get($rootScope.baseURL + 'data/' + file + '?t=' + Date.now())
+      .then(function (response) {
+        return response.data;
+      }, function (response) {
+        return response.data;
+      });
+  }
+
   return {
     getHomeData: function () {
-      return $http.get($rootScope.baseURL + 'data/homeData.json')
-        .then(function (response) {
-          return response.data;
-        }, function (response) {
-          return response.data;
-        });
+      return getJson('homeData.json');
     },
     getPeopleData: function () {
-      return $http.get($rootScope.baseURL + 'data/people.json')
-        .then(function (response) {
-          return response.data;
-        }, function (response) {
-          return response.data;
-        });
+      return getJson('people.json');
     },
     getResearchData: function () {
-      return $http.get($rootScope.baseURL + 'data/researchData.json')
-        .then(function (response) {
-          return response.data;
-        }, function (response) {
-          return response.data;
-        });
+      return getJson('researchData.json');
     },
     getGrantAcData: function () {
-      return $http.get($rootScope.baseURL + 'data/grantActivities.json')
-        .then(function (response) {
-          return response.data;
-        }, function (response) {
-          return response.data;
-        });
+      return getJson('grantActivities.json');
     },
     getPubData: function () {
-      return $http.get($rootScope.baseURL + 'data/publicationData.json')
-        .then(function (response) {
-          return response.data;
-        }, function (response) {
-          return response.data;
-        });
+      return getJson('publicationData.json');
+    },
+    getToken: function () {
+      return CselBackend.getToken();
+    },
+    setToken: function (token) {
+      return CselBackend.setToken(token);
+    },
+    clearToken: function () {
+      return CselBackend.clearToken();
     },
     deleteUser: function (userId, type) {
-      return $http.post($rootScope.baseURL + 'php/deleteUser.php', {
-        'userId': userId,
-        'type': type
-      })
-        .then(function (response) {
-          return response.data;
-        }, function (response) {
-          return response.data;
-        });
+      return CselBackend.deleteUser(userId, type);
     },
     getSearchUser: function (searchInput) {
-      return $http.post($rootScope.baseURL + 'php/searchUser.php', {
-        'search': searchInput
-      })
-        .then(function (response) {
-          return response.data;
-        }, function (response) {
-          return response.data;
-        });
+      return CselBackend.searchUser(searchInput);
     },
     login: function (username, password) {
-      return $http.post($rootScope.baseURL + 'php/login.php', {
-        'username': username,
-        'password': password
-      })
-        .then(function (response) {
-          return response.data;
-        }, function (response) {
-          return response.data;
-        });
+      return CselBackend.login(username, password);
     },
     register: function (formData) {
-      return $http.post($rootScope.baseURL + 'php/register.php', {
-        'data': formData
-      })
-        .then(function (response) {
-          return response.data;
-        }, function (response) {
-          return response.data;
-        });
+      return CselBackend.register(formData);
     },
     updatePass: function (credentials) {
-      return $http.post($rootScope.baseURL + 'php/updatePass.php', {
-        'account': credentials
-      })
-        .then(function (response) {
-          return response.data;
-        }, function (response) {
-          return response.data;
-        });
+      return CselBackend.updatePass(credentials);
     },
     resetPass: function (email) {
-      return $http.post($rootScope.baseURL + 'php/resetPass.php', {
-        'email': email
-      })
-        .then(function (response) {
-          return response.data;
-        }, function (response) {
-          return response.data;
-        });
+      return $q.when({ updated: false, error: 'Password reset by email is not available on the static site.' });
     },
     updateStudent: function (studentData) {
-      return $http.post($rootScope.baseURL + 'php/updateStudent.php', {
-        'data': studentData
-      })
-        .then(function (response) {
-          return response.data;
-        }, function (response) {
-          return response.data;
-        });
+      return CselBackend.updateStudent(studentData);
     },
     updateSocial: function (studentData) {
-      return $http.post($rootScope.baseURL + 'php/updateSocial.php', {
-        'userId': studentData.id,
-        'homepage': studentData.homepage,
-        'facebook': studentData.facebook,
-        'linkedin': studentData.linkedin
-      })
-        .then(function (response) {
-          return response.data;
-        }, function (response) {
-          return response.data;
-        });
+      return CselBackend.updateSocial(studentData);
     },
     updateData: function (file, data) {
-      return $http.post($rootScope.baseURL + 'php/updateData.php', {
-        'file': file,
-        'data': data
-      })
-        .then(function (response) {
-          return response.data;
-        }, function (response) {
-          return response.data;
-        });
+      return CselBackend.updateData(file, data);
     },
     backupData: function (file) {
-      return $http.post($rootScope.baseURL + 'php/backupData.php', {
-        'file': file
-      })
-        .then(function (response) {
-          return response.data;
-        }, function (response) {
-          return response.data;
-        });
+      return CselBackend.backupData(file);
     },
     revertData: function (file) {
-      return $http.post($rootScope.baseURL + 'php/revertData.php', {
-        'file': file
-      })
-        .then(function (response) {
-          return response.data;
-        }, function (response) {
-          return response.data;
-        });
+      return CselBackend.revertData(file);
+    },
+    changeAvatar: function (file, userId, type, onProgress) {
+      return CselBackend.changeAvatar(file, userId, type, onProgress);
     },
     sendEmail: function (account, email, selected) {
-      return $http.post($rootScope.baseURL + 'php/sendEmail.php', {
-        'account': account,
-        'receivingEmail': email.receivingEmail,
-        'selected': selected,
-        'from': email.from,
-        'cc': email.cc,
-        'test': email.test,
-        'subject': email.subject,
-        'body': email.body
-      })
-        .then(function (response) {
-          return response.data;
-        }, function (response) {
-          return response.data;
-        });
+      return CselBackend.sendEmail(account, email, selected);
     },
     downloadData: function (account) {
-      return $http.post($rootScope.baseURL + 'php/downloadData.php', {
-        'account': account
-      })
-        .then(function (response) {
-          return response.data;
-        }, function (response) {
-          return response.data;
-        });
+      return CselBackend.downloadData(account);
     }
   }
 };
@@ -192,4 +84,6 @@ angular.module('csel')
   .factory('AppServices', [
     '$rootScope',
     '$http',
+    '$q',
+    'CselBackend',
     appServices]);

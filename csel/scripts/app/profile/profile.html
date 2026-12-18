@@ -37,6 +37,11 @@
         <label>Password</label>
         <input ng-model="credentials.password" required type="password">
       </md-input-container>
+      <md-input-container class="md-block">
+        <label>GitHub Token (required)</label>
+        <input ng-model="credentials.token" required type="password" autocomplete="off">
+        <div class="hint">Fine-grained personal access token for happycloudxu/happycloudxu.github.io with Contents read/write. Kept only in this browser tab.</div>
+      </md-input-container>
       <md-button class="md-raised md-primary" type="submit" ng-disabled="forms.loginForm.$invalid">Login</md-button>
       <md-button class="md-warn" ng-if="msg.error">{{msg.error}}</md-button>
     </form>
@@ -428,6 +433,8 @@
           <md-tab label="Download Data" md-on-select="resetMsg()" ng-if="$root.isAdmin">
             <md-content class="md-padding form-wrapper" style="text-align:center;">
               <md-button class="md-raised md-primary" ng-click="download()">Download Data</md-button>
+              <div ng-if="msg.downloadFile" class="success-msg">Downloaded {{msg.downloadFile}}</div>
+              <div ng-if="msg.downloadError" class="error-msg">{{msg.downloadError}}</div>
             </md-content>
           </md-tab>
           <md-tab label="Help" md-on-select="resetMsg()" ng-if="!$root.isAdmin">

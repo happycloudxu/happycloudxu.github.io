@@ -120,6 +120,7 @@ angular
         // reset sessionStorage
         sessionStorage.removeItem('csel-common');
         sessionStorage.removeItem('csel-account');
+        sessionStorage.removeItem('csel-token');
         if ($location.path() == '/profile') {
           $location.path('/');
         }

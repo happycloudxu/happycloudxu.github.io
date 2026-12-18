@@ -120,6 +120,12 @@ var profileCtrl = function (AppServices, $rootScope, $scope, $http, Upload, $mdD
     $scope.formdata.searchInput = '';
     $scope.formdata = $scope.defaultForm;
     $scope.msg = {};
+    var token = ($scope.credentials.token || '').trim();
+    if (!token) {
+      $scope.msg.error = 'GitHub token is required. See the hint below the field.';
+      return;
+    }
+    AppServices.setToken(token);
     AppServices.login($scope.credentials.username, $scope.credentials.password)
       .then(function (result) {
         if (result.found) {
@@ -137,9 +143,11 @@ var profileCtrl = function (AppServices, $rootScope, $scope, $http, Upload, $mdD
           $scope.totalUsers = $scope.users.graduate.concat($scope.users.alumni, $scope.users.scholar);
           sessionStorage.setItem('csel-account', JSON.stringify(result.account));
           sessionStorage.setItem('csel-common', JSON.stringify(result.common));
+          sessionStorage.setItem('csel-token', token);
         } else {
           $rootScope.loggedIn = false;
-          $scope.msg.error = "Incorrect username or password!";
+          AppServices.clearToken();
+          $scope.msg.error = (result.error) ? result.error : "Incorrect username or password!";
         }
       });
   };
@@ -209,7 +217,7 @@ var profileCtrl = function (AppServices, $rootScope, $scope, $http, Upload, $mdD
     }
     AppServices.register($scope.formdata)
       .then(function (result) {
-        if (Object.keys(result).length > 0) {
+        if (result && result.id) {
           // update current users list
           if (result.type == 'graduate-ms' || result.type == 'graduate-phd') {
             $scope.users.graduate.push(result);
@@ -229,7 +237,7 @@ var profileCtrl = function (AppServices, $rootScope, $scope, $http, Upload, $mdD
           $scope.msg.successRegister = 'Registered Successfully';
         } else {
           $scope.msg = {};
-          $scope.msg.errorRegister = 'Email already exists!';
+          $scope.msg.errorRegister = (result && result.error) ? result.error : 'Email already exists!';
         }
       })
       .finally(function (data) {
@@ -245,26 +253,19 @@ var profileCtrl = function (AppServices, $rootScope, $scope, $http, Upload, $mdD
 
   $scope.upload = function (file) {
     $scope.msg = {};
-    Upload.upload({
-      url: $rootScope.baseURL + 'php/changeAvatar.php',
-      data: { file: file, 'userId': $scope.formdata.id, 'type': $scope.formdata.type }
+    $scope.msg.uploadProgress = 1;
+    AppServices.changeAvatar(file, $scope.formdata.id, $scope.formdata.type, function (progressPercentage) {
+      $scope.msg.uploadFail = '';
+      $scope.msg.uploadProgress = progressPercentage;
     })
       .then(function (resp) {
-        if (resp.data.uploaded) {
-          console.log('Success ' + resp.config.data.file.name + ' uploaded.');
+        if (resp && resp.uploaded) {
           $scope.formdata.file = '';
-          $scope.formdata.avatar = resp.data.user.avatar;
+          $scope.formdata.avatar = resp.user.avatar;
         } else {
           $scope.msg.uploadProgress = '';
-          $scope.msg.uploadFail = 'Upload Failed. Please try another.'
+          $scope.msg.uploadFail = (resp && resp.error) ? resp.error : 'Upload Failed. Please try another.';
         }
-      }, function (resp) {
-        console.log('Error status: ' + resp.status);
-      }, function (evt) {
-        var progressPercentage = parseInt(100.0 * evt.loaded / evt.total);
-        $scope.msg.uploadFail = '';
-        $scope.msg.uploadProgress = progressPercentage;
-        console.log('progress: ' + progressPercentage + '% ' + evt.config.data.file.name);
       });
   };
 
@@ -395,7 +396,7 @@ var profileCtrl = function (AppServices, $rootScope, $scope, $http, Upload, $mdD
     $rootScope.isEdit = false;
     // reset formdata
     $scope.formdata = $scope.defaultForm;
-    $scope.credentials.username = {};
+    $scope.credentials = {};
     $scope.common = {};
     $scope.users = {};
     $scope.totalUsers = [];
@@ -405,6 +406,8 @@ var profileCtrl = function (AppServices, $rootScope, $scope, $http, Upload, $mdD
     // reset sessionStorage
     sessionStorage.removeItem('csel-account');
     sessionStorage.removeItem('csel-common');
+    sessionStorage.removeItem('csel-token');
+    AppServices.clearToken();
   };
 
   $scope.sendTestEmailForm = function (email) {
@@ -416,7 +419,9 @@ var profileCtrl = function (AppServices, $rootScope, $scope, $http, Upload, $mdD
             $scope.email.receivingEmail = $rootScope.account.email = (resp.email) ? resp.email : 'hxu@umassd.edu';
             sessionStorage.setItem('csel-account', JSON.stringify($rootScope.account));
             $scope.msg = {};
-            $scope.msg.successSentEmail = 'Email Sent';
+            $scope.msg.successSentEmail = 'Email draft opened in your mail app';
+          } else {
+            $scope.msg.errorNoEmail = resp && resp.error ? resp.error : 'Could not prepare email';
           }
         })
         .finally(function (resp) {
@@ -445,7 +450,10 @@ var profileCtrl = function (AppServices, $rootScope, $scope, $http, Upload, $mdD
                 $scope.email.receivingEmail = $rootScope.account.email = (resp.email) ? resp.email : 'hxu@umassd.edu';
                 sessionStorage.setItem('csel-account', JSON.stringify($rootScope.account));
                 $scope.msg = {};
-                $scope.msg.successSentEmail = 'Email Sent';
+                $scope.msg.successSentEmail = 'Email draft opened in your mail app';
+              } else {
+                $scope.msg = {};
+                $scope.msg.errorNoEmail = resp && resp.error ? resp.error : 'Could not prepare email';
               }
             })
             .finally(function (resp) {
@@ -462,11 +470,13 @@ var profileCtrl = function (AppServices, $rootScope, $scope, $http, Upload, $mdD
 
   $scope.download = function () {
     $scope.loading = true;
+    $scope.msg = {};
     AppServices.downloadData($rootScope.account)
       .then(function (resp) {
-        if (resp.download) {
+        if (resp && resp.download) {
           $scope.msg.downloadFile = resp.file;
-          window.location = $rootScope.baseURL + resp.file;
+        } else if (resp && resp.error) {
+          $scope.msg.downloadError = resp.error;
         }
       })
       .finally(function (resp) {

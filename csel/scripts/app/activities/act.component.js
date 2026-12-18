@@ -56,6 +56,8 @@ var actCtrl = function (AppServices, $scope, $mdDialog) {
             .finally(function (data) {
               $scope.loading = false;
             });
+        } else {
+          $scope.loading = false;
         }
       });
   };
@@ -85,6 +87,8 @@ var actCtrl = function (AppServices, $scope, $mdDialog) {
                   );
                   $scope.loading = false;
                 });
+            } else {
+              $scope.loading = false;
             }
           });
       }, function () { });
