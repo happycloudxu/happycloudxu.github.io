@@ -832,10 +832,19 @@ var cselBackend = function ($http, $q, $mdDialog) {
     });
   }
 
+  function readData(file) {
+    return $q.when().then(function () {
+      requireToken();
+      if (!/^[A-Za-z0-9_-]+$/.test(file)) throw new Error('Invalid file name');
+      return readJson(DATA_DIR + '/' + file + '.json');
+    });
+  }
+
   return {
     getToken: getToken,
     setToken: setToken,
     clearToken: clearToken,
+    readData: readData,
     login: login,
     register: register,
     updatePass: updatePass,

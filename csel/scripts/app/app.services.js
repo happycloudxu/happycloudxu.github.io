@@ -1,13 +1,23 @@
 'use strict';
 
 var appServices = function ($rootScope, $http, $q, CselBackend) {
-  function getJson(file) {
+  function getStaticJson(file) {
     return $http.get($rootScope.baseURL + 'data/' + file + '?t=' + Date.now())
       .then(function (response) {
         return response.data;
       }, function (response) {
         return response.data;
       });
+  }
+
+  function getJson(file) {
+    // Logged-in editors read straight from the GitHub API so a just-saved change is
+    // visible immediately instead of waiting for the Pages CDN to pick it up.
+    if (CselBackend.getToken()) {
+      return CselBackend.readData(file.replace(/\.json$/, ''))
+        .then(null, function () { return getStaticJson(file); });
+    }
+    return getStaticJson(file);
   }
 
   return {
