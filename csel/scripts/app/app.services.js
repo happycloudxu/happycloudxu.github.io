@@ -3,7 +3,7 @@
 var appServices = function ($rootScope, $http) {
   return {
     getHomeData: function () {
-      return $http.post($rootScope.baseURL + 'data/homeData.json')
+      return $http.get($rootScope.baseURL + 'data/homeData.json')
         .then(function (response) {
           return response.data;
         }, function (response) {
@@ -11,7 +11,7 @@ var appServices = function ($rootScope, $http) {
         });
     },
     getPeopleData: function () {
-      return $http.post($rootScope.baseURL + 'data/people.json')
+      return $http.get($rootScope.baseURL + 'data/people.json')
         .then(function (response) {
           return response.data;
         }, function (response) {
@@ -19,7 +19,7 @@ var appServices = function ($rootScope, $http) {
         });
     },
     getResearchData: function () {
-      return $http.post($rootScope.baseURL + 'data/researchData.json')
+      return $http.get($rootScope.baseURL + 'data/researchData.json')
         .then(function (response) {
           return response.data;
         }, function (response) {
@@ -27,7 +27,7 @@ var appServices = function ($rootScope, $http) {
         });
     },
     getGrantAcData: function () {
-      return $http.post($rootScope.baseURL + 'data/grantActivities.json')
+      return $http.get($rootScope.baseURL + 'data/grantActivities.json')
         .then(function (response) {
           return response.data;
         }, function (response) {
@@ -35,7 +35,7 @@ var appServices = function ($rootScope, $http) {
         });
     },
     getPubData: function () {
-      return $http.post($rootScope.baseURL + 'data/publicationData.json')
+      return $http.get($rootScope.baseURL + 'data/publicationData.json')
         .then(function (response) {
           return response.data;
         }, function (response) {

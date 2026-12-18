@@ -83,7 +83,7 @@ angular
     '$window',
     function ($rootScope, $location, $scope, $compile, $window) {
 
-      $rootScope.baseURL = 'http://www.cis.umassd.edu/~hxu/csel/';
+      $rootScope.baseURL = './';
 
       // check logged-in state
       if (sessionStorage.getItem('csel-account') && sessionStorage.getItem('csel-account') != '') {
