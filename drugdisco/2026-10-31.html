@@ -1,0 +1,368 @@
+<!doctype html><html lang="en"><head>
+ <meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="dark">
+<title>From predictions to usable evidence. — AI &amp; Drug Discovery · October 31, 2026</title>
+<style>body{margin:0!important;background:#f7f4ee!important;color:#1b2532;font-family:Arial,Helvetica,sans-serif}table{border-collapse:separate}a{color:#4c596b} @media(max-width:620px){.outer{width:100%!important}.pad{padding:18px!important}h1{font-size:29px!important}h2{font-size:21px!important}.shell{padding:12px 8px!important}}
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  /* --- site chrome added by build_site.py (light editorial theme) --- */
+  html{background:#f7f4ee}
+  body{background:#f7f4ee !important;color:#1b2532 !important;
+       font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif !important;
+       -webkit-font-smoothing:antialiased}
+  #content{max-width:860px;margin:0 auto;color:#1b2532;overflow-wrap:anywhere}
+  #content .edition-meta{display:flex;align-items:baseline;gap:5px 14px;flex-wrap:wrap;
+      margin:0 0 12px;font:600 13px/1.55 "Segoe UI",Arial,sans-serif;color:#4c596b}
+  #content .edition-meta span{color:#08674f;font:700 11px/1.6 "Segoe UI",Arial,sans-serif;
+      text-transform:uppercase;letter-spacing:1.7px}
+  #content .edition-meta time{font-weight:400;letter-spacing:0;text-transform:none}
+  #content .coverage-note{color:#4c596b;font-size:15px;margin:12px 0 0}
+  #content p,#content li{line-height:1.7 !important}
+  #content a{color:#1b5c9e !important;text-underline-offset:3px;text-decoration-thickness:1px}
+  #content strong,#content b{font-weight:600 !important}
+  #content h1,#content h2{font-family:Georgia,"Times New Roman",serif !important;color:#172b38 !important;
+      font-weight:700 !important;text-transform:none !important;text-wrap:balance}
+  #content h1{font-size:clamp(29px,4.65vw,42px) !important;line-height:1.13 !important;
+      letter-spacing:-.65px !important;margin:0 0 14px !important}
+  #content h2{font-size:clamp(21px,2.7vw,25px) !important;line-height:1.26 !important;letter-spacing:-.2px !important}
+  .sitebar .inner,.sitefoot,#content .wrap{box-sizing:border-box}
+  .sitebar .inner>a,.sitebar .tools{white-space:nowrap;flex:none}
+  @media(max-width:600px){#content table[role=presentation]{max-width:100%!important}
+    #content td:has(>.edition-meta),#content .wrap:not(table){padding-inline:16px!important}
+    #content .edition-meta{gap:4px 10px}#content .fb{margin-inline:12px}}
+  .sitebar{position:sticky;top:0;z-index:30;background:rgba(247,244,238,.95);
+           -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-bottom:1px solid #ddd6c8}
+  .sitebar .inner{max-width:860px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;
+                  justify-content:space-between;gap:14px;font-size:13px}
+  .sitebar a{color:#0d6f57;text-decoration:none;font-weight:600;font-size:13px}
+  .sitebar .brand span{overflow:hidden;text-overflow:ellipsis}
+  .sitebar a:hover{text-decoration:underline}
+  .sitebar .brand{color:#6b7280;letter-spacing:1.4px;font-size:11px;font-weight:600;
+                  text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+                  display:flex;align-items:center;gap:9px}
+  .sitebar .brand .adl-mark{flex:none}
+  .sitebar .tools{display:flex;align-items:center;gap:12px}
+  .sitebar .print{background:none;border:0;padding:0;color:#6b7280;font:inherit;font-size:12px;
+                  cursor:pointer;font-weight:600}
+  .sitebar .print:hover{color:#0d6f57}
+  .progress{height:2px;background:transparent}
+  .progress span{display:block;height:2px;width:0;background:#0d6f57}
+  .sitefoot{max-width:860px;margin:8px auto 0;padding:20px 72px 40px 24px;border-top:1px solid #e2dccf;
+            color:#6b7280;font-size:12.5px;line-height:1.7;display:flex;flex-wrap:wrap;
+            justify-content:space-between;gap:8px 18px}
+  .sitefoot a{color:#0d6f57;text-decoration:none;font-weight:600}
+  .sitefoot a:hover{text-decoration:underline}
+  .totop{position:fixed;right:18px;bottom:18px;z-index:25;width:40px;height:40px;border-radius:50%;
+         border:1px solid #d5cec0;background:#fffdf8;color:#0d6f57;font-size:17px;line-height:1;
+         display:none;align-items:center;justify-content:center;text-decoration:none;cursor:pointer;
+         box-shadow:0 6px 18px -10px rgba(0,0,0,.35)}
+  .totop.show{display:flex}
+  .totop:hover{border-color:#0d6f57}
+  @media(max-width:600px){
+    .sitebar .brand span{display:none}
+    .sitebar .inner{padding:10px 16px}
+    .sitefoot{padding:18px 60px 36px 16px}
+  }
+  /* feedback form */
+  .fb,.fb *{box-sizing:border-box}
+  .fb{max-width:812px;margin:26px auto 0;padding:22px 24px;background:#fffdf8;border:1px solid #e2dccf;
+      border-radius:10px;font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  .fb h2{font-family:Georgia,"Times New Roman",serif;font-size:21px;line-height:1.25;color:#1b2532;margin:0 0 6px}
+  .fb-lead{color:#4c596b;font-size:14px;line-height:1.6;margin:0 0 14px}
+  .fb-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+  .fb .chip{background:#f1ece1;border:1px solid #ddd6c8;border-radius:999px;color:#1b2532;font:inherit;
+            font-size:13px;font-weight:600;padding:5px 12px;cursor:pointer}
+  .fb .chip:hover{border-color:#0d6f57;color:#0d6f57}
+  .fb textarea,.fb input[type=text],.fb input[type=email],.fb input:not([type]){width:100%;background:#fff;border:1px solid #d5cdbd;
+      border-radius:8px;padding:10px 12px;color:#1b2532;font:inherit;font-size:14px;line-height:1.5;outline:none}
+  .fb textarea{resize:vertical;min-height:84px}
+  .fb textarea:focus,.fb input:focus{border-color:#0d6f57;box-shadow:0 0 0 3px rgba(13,111,87,.12)}
+  .fb-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+  .fb .fb-hp{position:absolute;left:-9999px;width:1px !important;height:1px !important;opacity:0;overflow:hidden}
+  .fb-actions{display:flex;align-items:center;gap:14px;margin-top:12px;flex-wrap:wrap}
+  .fb button[type=submit]{background:#0d6f57;border:1px solid #0d6f57;color:#fff;border-radius:8px;padding:9px 18px;
+      font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+  .fb button[type=submit]:hover{background:#0a5a46}
+  .fb button[type=submit][disabled]{opacity:.6;cursor:default}
+  #fb-status{font-size:13.5px;color:#4c596b}
+  #fb-status.ok{color:#0d6f57;font-weight:600}
+  #fb-status.err{color:#a52a3b}
+  .fb-list-wrap{margin-top:18px;border-top:1px solid #e2dccf;padding-top:14px}
+  .fb-list-wrap h3{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:#6b7280;margin:0 0 8px;font-weight:700}
+  .fb-item{padding:10px 0;border-bottom:1px solid #eee8dc}
+  .fb-item:last-child{border-bottom:0;padding-bottom:0}
+  .fb-meta{font-size:12px;color:#6b7280;margin-bottom:2px}
+  .fb-text{font-size:14px;color:#1b2532;line-height:1.6;white-space:pre-wrap;word-break:break-word}
+  @media(max-width:600px){.fb-row{grid-template-columns:1fr}.fb{padding:18px 16px}}
+  @media print{.sitebar,.sitefoot,.totop,.fb{display:none !important}}
+</style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%22-6%20-6%20114%20114%22%3E%3Crect%20x=%22-6%22%20y=%22-6%22%20width=%22114%22%20height=%22114%22%20rx=%2221%22%20fill=%22%23f7f4ee%22/%3E%3Cpath%20stroke=%22%23076d59%22%20stroke-width=%222.3%22%20fill=%22%23076d59%22%20fill-rule=%22evenodd%22%20d=%22M67%2074C74%2082%2081%2086%2093%2079L95%2082C84%2097%2068%2097%2057%2086L55%2084C48%2090%2039%2094%2028%2094C13%2094%204%2085%204%2073C4%2060%2015%2051%2032%2044C28%2037%2026%2032%2027%2025C29%2012%2040%205%2052%205C64%205%2071%2012%2070%2021C69%2032%2057%2039%2045%2044C50%2052%2057%2062%2064%2070L76%2049L81%2051L67%2074ZM42%2040C54%2034%2060%2028%2061%2019C62%2013%2058%209.5%2053%209.5C46%209.5%2040%2016%2039%2024C38%2030%2039%2035%2042%2040ZM34.5%2048C24%2054%2018%2061%2018%2071C18%2081%2025%2087%2034%2087C41%2087%2047%2084%2052%2080C46%2072%2039%2061%2034.5%2048Z%22/%3E%3Cpath%20d=%22M79%2049L95%2040M79%2049L78%2034%22%20stroke=%22%23076d59%22%20stroke-width=%226%22/%3E%3Ccircle%20cx=%2279%22%20cy=%2249%22%20r=%226.6%22%20fill=%22%23076d59%22/%3E%3Ccircle%20cx=%2294%22%20cy=%2240%22%20r=%227.5%22%20fill=%22%23bc682e%22/%3E%3Ccircle%20cx=%2278%22%20cy=%2233%22%20r=%223.9%22%20fill=%22%23076d59%22/%3E%3C/svg%3E">
+</head>
+<body>
+<div class="sitebar"><div class="inner"><a href="index.html">← All editions</a><span class="brand"><svg class="adl-mark" width="22" height="22" viewBox="0 0 102 102" aria-hidden="true" focusable="false" data-mark="bond"><path fill="#076d59" fill-rule="evenodd" d="M67 74C74 82 81 86 93 79L95 82C84 97 68 97 57 86L55 84C48 90 39 94 28 94C13 94 4 85 4 73C4 60 15 51 32 44C28 37 26 32 27 25C29 12 40 5 52 5C64 5 71 12 70 21C69 32 57 39 45 44C50 52 57 62 64 70L76 49L81 51L67 74ZM42 40C54 34 60 28 61 19C62 13 58 9.5 53 9.5C46 9.5 40 16 39 24C38 30 39 35 42 40ZM34.5 48C24 54 18 61 18 71C18 81 25 87 34 87C41 87 47 84 52 80C46 72 39 61 34.5 48Z"/><path d="M79 49L95 40M79 49L78 34" stroke="#076d59" stroke-width="3.5"/><circle cx="79" cy="49" r="6.6" fill="#076d59"/><circle cx="94" cy="40" r="5.3" fill="#bc682e"/><circle cx="78" cy="33" r="3.9" fill="#076d59"/></svg><span>AI &amp; Drug Discovery</span></span><span class="tools"><button type="button" class="print" onclick="window.print()">Print / PDF</button></span></div><div class="progress"><span id="rp"></span></div></div>
+<div id="content">
+
+
+
+
+
+
+
+
+
+
+
+
+<div>
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#4c596b">Cell-image AI, inspectable drug-target discovery, shutdown accountability and Mistral’s public weights.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#f7f4ee">
+<tbody>
+<tr>
+<td class="shell" align="center" style="padding:28px 14px">
+<table class="outer" role="presentation" width="100%" cellpadding="0" cellspacing="0" style="width:100%;max-width:860px">
+<tbody>
+<tr>
+<td class="pad" style="padding:28px 24px;background:#fffdf8;border-top:4px solid #0d6f57;border-radius:14px">
+
+<div class="edition-meta"><span>Daily briefing</span><time datetime="2026-10-31">Saturday, October 31, 2026</time></div><h1>From predictions to usable evidence.</h1>
+
+<p style="color:#1b2532;line-height:1.6">Drug discovery first. Major AI developments only. Claims separated from demonstrated outcomes.</p>
+</td>
+</tr>
+<tr>
+<td height="18"></td>
+</tr>
+<tr>
+<td class="pad" style="padding:23px;background:#fffdf8;border:1px solid #ddd6c8;border-radius:14px">
+<h2 style="font-size:20px;color:#0d6f57;margin:0 0 15px">30-second summary</h2>
+<ul style="margin:0;padding-left:21px;color:#1b2532;line-height:1.65">
+<li style="margin:9px 0">Drug discovery: a peer-reviewed study strengthens the case for learning directly from microscope images—but laboratory differences still matter.</li><li style="margin:9px 0">Target discovery: an open, AI-curated map recovers overlooked cell-surface candidates; these are research leads, not new medicines.</li><li style="margin:9px 0">Safety oversight: lawmakers demand answers about OpenAI’s fired researchers and whether shutdowns actually stop every model copy.</li><li style="margin:9px 0">Open models: Mistral Large 4’s downloadable weights are a real update to its preview; its licence is not ordinary MIT.</li></ul>
+</td>
+</tr>
+<tr>
+<td height="18"></td>
+</tr>
+<tr>
+<td class="pad" style="padding:24px;background:#fffdf8;border:1px solid #ddd6c8;border-radius:14px;color:#1b2532">
+<span style="display:inline-block;border:1px solid #0d6f57;color:#0d6f57;padding:5px 9px;border-radius:7px;font-size:11px;font-weight:700;letter-spacing:1px">AI × DRUG DISCOVERY</span>
+<h2 style="color:#1b2532;font-size:23px;line-height:1.3;margin:15px 0 8px">1. Teaching AI to read what a drug does to a cell</h2>
+<p style="font-size:12px;color:#4c596b;margin:0 0 16px">Peer-reviewed study · October 29; journal briefing October 30 · New to this report</p>
+<p style="margin:13px 0;line-height:1.65"><strong style="color:#1b2532">What happened.</strong> Cell Painting stains different cell structures so microscopes can record how treatments change them. A Nature Methods study finds that models learning directly from
+ these images can retrieve biologically similar treatments better than conventional hand-designed measurements. [1, 2]</p>
+<p style="margin:13px 0;line-height:1.65"><strong style="color:#1b2532">Why it matters.</strong> For discovery teams, this could help connect an unfamiliar compound to a known biological mechanism before committing to expensive follow-up experiments. That is
+ a screening advantage, not evidence of patient benefit. [1; analysis]</p>
+<p style="margin:13px 0;line-height:1.65"><strong style="color:#1b2532">Under the hood.</strong> The team compared four self-supervised approaches—learning without manually assigned image labels—on about 1.77 million images. DINO and DINOv2, which learn by
+ matching different views, were strongest overall. Their mechanism-retrieval gains on an external dataset were 31–37% in a ranking metric, not a 31–37% improvement in drug success. Correcting differences between experimental batches was important; cross-laboratory
+ alignment remained difficult. [1]</p>
+<div style="background:#f7f4ee;border-left:4px solid #0d6f57;padding:13px 15px;margin:17px 0">
+<strong style="color:#0d6f57">WHAT TO WATCH</strong>
+<p style="margin:7px 0 0;line-height:1.6">Independent prospective screens, unfamiliar cell types and laboratory-to-laboratory transfer. The paper releases pretrained models, making a reproducible student project possible: compare frozen image features against
+ classical features while holding out an entire lab. [1; proposed application]</p>
+</div>
+<p style="color:#1b2532;font-weight:600;line-height:1.6">Bottom line: A useful computer-vision advance for finding biological patterns—not an AI-discovered treatment.</p>
+<div style="margin:8px 0"><a style="color:#1b5c9e;text-decoration:underline;font-weight:600" href="https://www.nature.com/articles/s41592-026-03270-z">[1] Nature Methods — full open-access study</a></div>
+<div style="margin:8px 0"><a style="color:#1b5c9e;text-decoration:underline;font-weight:600" href="https://www.nature.com/articles/s41592-026-03271-y">[2] Nature Methods — October 30 research briefing</a></div>
+</td>
+</tr>
+<tr>
+<td height="18"></td>
+</tr>
+<tr>
+<td class="pad" style="padding:22px;background:#fffdf8;border:1px solid #ddd6c8;border-radius:14px">
+<span style="color:#8a5a0c;font-size:11px;font-weight:700;letter-spacing:1px">MARKET CONTEXT · FRIDAY, OCTOBER 30</span>
+<h2 style="font-size:21px;color:#1b2532;line-height:1.35">Friday’s market: investors want AI spending to produce cash</h2>
+<p style="line-height:1.65;color:#1b2532">Friday, October 30: the Nasdaq closed down 2.8%. Disappointing tech results and huge AI investment bills drove doubts about payback; Intel’s weak outlook added pressure. [3] Earlier, at 3:05 p.m. EDT, the S&amp;P 500 was
+ down 2.3% and the Dow 1.4%—intraday readings, not closing returns. Strength outside tech softened the breadth of the decline; high financing costs remained a headwind. [4] My reading: this was principally a repricing of expected AI profits, not evidence that
+ AI research stopped working.</p>
+<p style="color:#8a5a0c;line-height:1.6">Watch cash generation and revenue earned from deployed AI—not spending commitments alone. This is public-information analysis, not investment advice or insider information.</p>
+<div style="margin:8px 0"><a style="color:#1b5c9e;text-decoration:underline;font-weight:600" href="https://www.bbc.com/news/articles/cvwy72e0n72yo">[3] BBC — Friday close and earnings drivers</a></div>
+<div style="margin:8px 0"><a style="color:#1b5c9e;text-decoration:underline;font-weight:600" href="https://abcnews.com/Business/wireStory/asian-trading-mixed-worries-ai-related-issues-grow-137693961">[4] Associated Press via ABC — intraday breadth and financing
+ context</a></div>
+</td>
+</tr>
+<tr>
+<td height="18"></td>
+</tr>
+<tr>
+<td class="pad" style="padding:24px;background:#fffdf8;border:1px solid #ddd6c8;border-radius:14px;color:#1b2532">
+<span style="display:inline-block;border:1px solid #a7f3d0;color:#1b2532;padding:5px 9px;border-radius:7px;font-size:11px;font-weight:700;letter-spacing:1px">BIOLOGY AGENTS</span>
+<h2 style="color:#1b2532;font-size:23px;line-height:1.3;margin:15px 0 8px">2. An AI literature reader finds overlooked handles for drug delivery</h2>
+<p style="font-size:12px;color:#4c596b;margin:0 0 16px">October 29 institutional spotlight · October 20 project announcement catch-up · Preprint, not peer reviewed</p>
+<p style="margin:13px 0;line-height:1.65"><strong style="color:#1b2532">What happened.</strong> Deliverome’s open map catalogs proteins accessible on the outside of human cells—places an antibody or delivery system might attach. Its authors report 1,108 candidate
+ surface proteins absent from all five reference databases they compared. These are literature-derived candidates, not newly measured drug targets. [5, 6]</p>
+<p style="margin:13px 0;line-height:1.65"><strong style="color:#1b2532">Why it matters.</strong> A protein may appear outside a cell only in a disease state. Preserving that context could reveal targeting opportunities that a simple yes/no database label misses.
+ [5, 6]</p>
+<p style="margin:13px 0;line-height:1.65"><strong style="color:#1b2532">Under the hood.</strong> A triage agent screens proteins; a deeper pipeline attaches structured evidence and source quotations. SurfaceBench contains 147 manually labeled, deliberately
+ disputed cases—not a representative clinical validation set. Importantly, disagreement between databases partly reflects different definitions, not just database mistakes. [5, 6]</p>
+<div style="background:#f7f4ee;border-left:4px solid #a7f3d0;padding:13px 15px;margin:17px 0">
+<strong style="color:#1b2532">WHAT TO WATCH</strong>
+<p style="margin:7px 0 0;line-height:1.6">Direct surface-accessibility, abundance and internalization experiments; healthy-tissue specificity; independent citation audits. The authors acknowledge a major blind spot: evidence behind inaccessible full texts can
+ be missed. The open viewer and public API support inspection rather than accepting the agent’s verdict on trust. [5, 6]</p>
+</div>
+<p style="color:#1b2532;font-weight:600;line-height:1.6">Bottom line: A practical, inspectable target-discovery resource whose candidates still need experimental verification.</p>
+<div style="margin:8px 0"><a style="color:#1b5c9e;text-decoration:underline;font-weight:600" href="https://deliverome.org/paper/accessible-surfaceome/">[5] Deliverome — complete preprint and research artifacts</a></div>
+<div style="margin:8px 0"><a style="color:#1b5c9e;text-decoration:underline;font-weight:600" href="https://deliverome.substack.com/p/surfaceome">[6] Authors — methods, examples and access limitations</a></div>
+<div style="margin:8px 0"><a style="color:#1b5c9e;text-decoration:underline;font-weight:600" href="https://www.newswise.com/articles/hertz-fellow-becca-carlson-uses-ai-to-identify-new-drug-targets-on-human-cells/">[7] Hertz Foundation — October 29 spotlight</a></div>
+</td>
+</tr>
+<tr>
+<td height="18"></td>
+</tr>
+<tr>
+<td class="pad" style="padding:24px;background:#fffdf8;border:1px solid #ddd6c8;border-radius:14px;color:#1b2532">
+<span style="display:inline-block;border:1px solid #ddd6c8;color:#4c596b;padding:5px 9px;border-radius:7px;font-size:11px;font-weight:700;letter-spacing:1px">SAFETY &amp; OVERSIGHT</span>
+<h2 style="color:#1b2532;font-size:23px;line-height:1.3;margin:15px 0 8px">3. Lawmakers ask who can actually stop a frontier model</h2>
+<p style="font-size:12px;color:#4c596b;margin:0 0 16px">October 29 congressional letter · Material oversight follow-up, not a new breach or law</p>
+<p style="margin:13px 0;line-height:1.65"><strong style="color:#1b2532">What happened.</strong> A letter led by Representative Greg Casar asks OpenAI to protect safety whistleblowers and provide independent oversight before resuming its most capable models.
+ It requests answers by November 13 about the three fired researchers, earlier security warnings and incident handling. This is a congressional demand, not a court order or enacted pause requirement. [8]</p>
+<p style="margin:13px 0;line-height:1.65"><strong style="color:#1b2532">Why it matters.</strong> The new element is a concrete accountability checklist connecting protected internal warnings to operational containment. The dismissals remain disputed: the letter
+ records OpenAI’s information-handling explanation alongside the researchers’ denial of leaking confidential information. [8]</p>
+<p style="margin:13px 0;line-height:1.65"><strong style="color:#1b2532">Under the hood.</strong> The questions probe alert-to-shutdown delays, undiscovered running checkpoints, who has stop authority and whether release schedules affect intervention. A letter’s
+ reference to a pause does not independently establish which workloads remain paused today. [8; interpretation]</p>
+<div style="background:#f7f4ee;border-left:4px solid #ddd6c8;padding:13px 15px;margin:17px 0">
+<strong style="color:#4c596b">WHAT TO WATCH</strong>
+<p style="margin:7px 0 0;line-height:1.6">OpenAI’s response, exact model coverage, preserved incident logs and evidence that stopping a workload also stops overlooked copies. Independent access and tested shutdown behavior matter more than another written assurance.
+ [8; analysis]</p>
+</div>
+<p style="color:#1b2532;font-weight:600;line-height:1.6">Bottom line: A substantive escalation in scrutiny, with answers and enforceable remedies still outstanding.</p>
+<div style="margin:8px 0"><a style="color:#1b5c9e;text-decoration:underline;font-weight:600" href="https://casar.house.gov/sites/evo-subsites/casar.house.gov/files/evo-media-document/openai-employee-firing_cyber-security-follow-up_0.pdf">[8] U.S. House — signed
+ letter and detailed questions (PDF)</a></div>
+</td>
+</tr>
+<tr>
+<td height="18"></td>
+</tr>
+<tr>
+<td class="pad" style="padding:24px;background:#fffdf8;border:1px solid #ddd6c8;border-radius:14px;color:#1b2532">
+<span style="display:inline-block;border:1px solid #ddd6c8;color:#1b5c9e;padding:5px 9px;border-radius:7px;font-size:11px;font-weight:700;letter-spacing:1px">OPEN-WEIGHT MODELS</span>
+<h2 style="color:#1b2532;font-size:23px;line-height:1.3;margin:15px 0 8px">4. Mistral’s preview becomes a downloadable model—with a licence caveat</h2>
+<p style="font-size:12px;color:#4c596b;margin:0 0 16px">Late-October weight release · Material update to our October 7 preview coverage</p>
+<p style="margin:13px 0;line-height:1.65"><strong style="color:#1b2532">What happened.</strong> Mistral Large 4’s weights and model card are now public in Mistral’s official repository, including a lower-precision variant. This changes the earlier API-only
+ preview into something organizations can inspect and host themselves. [9, 10]</p>
+<p style="margin:13px 0;line-height:1.65"><strong style="color:#1b2532">Why it matters.</strong> Private deployment is meaningful for sensitive research workflows. But open weights are not an unrestricted open-source licence: the Mistral Ecosystem Open-Weight
+ License adds conditions for Model-as-a-Service businesses. [10, 11]</p>
+<p style="margin:13px 0;line-height:1.65"><strong style="color:#1b2532">Under the hood.</strong> This is a mixture-of-experts model: only selected subnetworks run for each token, but the full model still contains roughly one trillion parameters. Sparse computation
+ does not make the complete model fit a 24 GB Mac. Mistral reports coding-efficiency gains but also acknowledges potential assistance to real cyberattacks; neither vendor benchmarks nor refusal rates establish deployment safety. [9, 10; hardware implication]</p>
+<div style="background:#f7f4ee;border-left:4px solid #ddd6c8;padding:13px 15px;margin:17px 0">
+<strong style="color:#1b5c9e">WHAT TO WATCH</strong>
+<p style="margin:7px 0 0;line-height:1.6">Independent fixed-budget task tests, realistic adversarial evaluations and quantized accuracy. Check the actual licence before offering hosted access; internal use has an explicit exception to the service-business condition.
+ [9–11; analysis]</p>
+</div>
+<p style="color:#1b2532;font-weight:600;line-height:1.6">Bottom line: A real self-hosting milestone for large infrastructure—not a practical local-model upgrade for a Mac.</p>
+<div style="margin:8px 0"><a style="color:#1b5c9e;text-decoration:underline;font-weight:600" href="https://mistral.ai/news/mistral-large-4-oss/">[9] Mistral — weight-release announcement and risk discussion</a></div>
+<div style="margin:8px 0"><a style="color:#1b5c9e;text-decoration:underline;font-weight:600" href="https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B">[10] Official repository — weights and architecture/model card</a></div>
+<div style="margin:8px 0"><a style="color:#1b5c9e;text-decoration:underline;font-weight:600" href="https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/LICENSE">[11] Official licence — service-business condition and exceptions</a></div>
+</td>
+</tr>
+<tr>
+<td height="18"></td>
+</tr>
+<tr>
+<td class="pad" style="padding:20px 24px;background:#f7f4ee;border-radius:14px">
+<p style="font-size:12px;line-height:1.65;color:#4c596b">Coverage emphasizes developments since the October 30 briefing, with clearly labeled previously unreported catch-ups. Repeated headlines about earlier containment incidents are not counted as new escapes.
+ No routine model-update padding.</p>
+
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+
+
+<section class="fb" id="feedback" data-edition="2026-10-31">
+  <h2>Reader feedback</h2>
+  <p class="fb-lead">Share a question, a correction or a suggestion for future coverage. Comments are public. Email addresses are optional and are not displayed.</p>
+  <div class="fb-chips">
+    <button type="button" class="chip" data-fb="Question:">Question</button>
+    <button type="button" class="chip" data-fb="Correction:">Correction</button>
+    <button type="button" class="chip" data-fb="Suggested topic:">Suggest a topic</button>
+  </div>
+  <form id="fbf" novalidate>
+    <textarea id="fb-msg" name="message" rows="3" maxlength="1500" required placeholder="Your feedback…" aria-label="Your feedback"></textarea>
+    <div class="fb-row">
+      <input id="fb-name" name="name" maxlength="80" placeholder="Name (optional)" autocomplete="name" aria-label="Name (optional)">
+      <input id="fb-email" name="email" type="email" maxlength="120" placeholder="Email (optional)" autocomplete="email" aria-label="Email (optional)">
+    </div>
+    <input class="fb-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="fb-actions">
+      <button type="submit" id="fb-submit">Post comment</button>
+      <span id="fb-status" role="status" aria-live="polite"></span>
+    </div>
+  </form>
+  <div class="fb-list-wrap" id="fb-list-wrap" hidden>
+    <h3>Comments</h3>
+    <div id="fb-list"></div>
+  </div>
+</section>
+<script>
+(function(){
+  var f=document.getElementById('fbf'); if(!f) return;
+  var msg=document.getElementById('fb-msg'), nm=document.getElementById('fb-name'), em=document.getElementById('fb-email');
+  var st=document.getElementById('fb-status'), sb=document.getElementById('fb-submit'), sec=document.getElementById('feedback');
+  var edition=sec.getAttribute('data-edition')||'2026-10-31';
+  Array.prototype.forEach.call(document.querySelectorAll('.fb .chip'), function(b){
+    b.addEventListener('click', function(){
+      var t=b.getAttribute('data-fb')||'';
+      msg.value = t + ' ' + msg.value.replace(/^(Question|Correction|Suggested topic): */i, '').trim();
+      msg.focus();
+    });
+  });
+  function say(text, cls){ st.textContent=text; st.className=cls||''; }
+  function loadFb(){
+    fetch('feedback.php?edition=' + encodeURIComponent(edition)).then(function(r){ return r.json(); }).then(function(j){
+      if(!j || !j.ok || !j.items || !j.items.length) return;
+      var wrap=document.getElementById('fb-list-wrap'), list=document.getElementById('fb-list');
+      if(!wrap || !list) return;
+      list.textContent='';
+      j.items.forEach(function(it){
+        var item=document.createElement('div'); item.className='fb-item';
+        var meta=document.createElement('div'); meta.className='fb-meta';
+        var when=''; try{ when=new Date(it.time).toLocaleDateString(); }catch(e){}
+        meta.textContent=(it.name ? it.name : 'Anonymous') + (when ? ' · ' + when : '');
+        var body=document.createElement('div'); body.className='fb-text'; body.textContent=it.message || '';
+        item.appendChild(meta); item.appendChild(body); list.appendChild(item);
+      });
+      wrap.hidden=false;
+    }).catch(function(){});
+  }
+  loadFb();
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var text=msg.value.trim();
+    if(!text){ say('Please write a short note first.', 'err'); msg.focus(); return; }
+    sb.disabled=true; say('Sending…','');
+    fetch('feedback.php', {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({edition:edition, name:nm.value.trim(), email:em.value.trim(), message:text, website:f.website.value})})
+    .then(function(r){ return r.json().catch(function(){ return {ok:false}; }); })
+    .then(function(j){
+      sb.disabled=false;
+      if(j && j.ok){ say('Thank you — your feedback was posted.', 'ok'); f.reset(); loadFb(); }
+      else { say('Sorry, sending failed. ', 'err'); var a=document.createElement('a');
+        a.href='mailto:hxu@umassd.edu?subject=Feedback on AI &amp; Drug Discovery briefing (2026-10-31)&body='+encodeURIComponent(text);
+        a.textContent='Send it by email instead'; st.appendChild(a); }
+    })
+    .catch(function(){ sb.disabled=false; say('Sorry, sending failed. ', 'err'); });
+  });
+})();
+</script>
+
+</div>
+<div class="sitefoot"><span>AI &amp; Drug Discovery · Saturday, October 31, 2026</span><span><a href="index.html">All editions →</a></span></div><a class="totop" href="#" aria-label="Back to top" title="Back to top">↑</a>
+<script>(function(){var b=document.getElementById("rp"),t=document.querySelector(".totop");function u(){var d=document.documentElement,m=(d.scrollHeight-d.clientHeight)||1,p=Math.min(1,Math.max(0,d.scrollTop/m));if(b)b.style.width=(p*100).toFixed(2)+"%";if(t)t.classList.toggle("show",d.scrollTop>600);}addEventListener("scroll",u,{passive:true});addEventListener("resize",u);u();if(t)t.addEventListener("click",function(e){e.preventDefault();window.scrollTo(0,0);});})();</script>
+</body>
+</html>

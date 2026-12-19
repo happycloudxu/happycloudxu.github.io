@@ -1,0 +1,320 @@
+<!doctype html><html lang="en"><head>
+ <meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>AI meets the real world — AI &amp; Drug Discovery · October 20, 2026</title>
+<style>body{margin:0}a{overflow-wrap:anywhere}@media(max-width:600px){.shell{padding:16px!important}section{padding:18px!important}h1{font-size:29px!important}h2{font-size:21px!important}}
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  /* --- site chrome added by build_site.py (light editorial theme) --- */
+  html{background:#f7f4ee}
+  body{background:#f7f4ee !important;color:#1b2532 !important;
+       font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif !important;
+       -webkit-font-smoothing:antialiased}
+  #content{max-width:860px;margin:0 auto;color:#1b2532;overflow-wrap:anywhere}
+  #content .edition-meta{display:flex;align-items:baseline;gap:5px 14px;flex-wrap:wrap;
+      margin:0 0 12px;font:600 13px/1.55 "Segoe UI",Arial,sans-serif;color:#4c596b}
+  #content .edition-meta span{color:#08674f;font:700 11px/1.6 "Segoe UI",Arial,sans-serif;
+      text-transform:uppercase;letter-spacing:1.7px}
+  #content .edition-meta time{font-weight:400;letter-spacing:0;text-transform:none}
+  #content .coverage-note{color:#4c596b;font-size:15px;margin:12px 0 0}
+  #content p,#content li{line-height:1.7 !important}
+  #content a{color:#1b5c9e !important;text-underline-offset:3px;text-decoration-thickness:1px}
+  #content strong,#content b{font-weight:600 !important}
+  #content h1,#content h2{font-family:Georgia,"Times New Roman",serif !important;color:#172b38 !important;
+      font-weight:700 !important;text-transform:none !important;text-wrap:balance}
+  #content h1{font-size:clamp(29px,4.65vw,42px) !important;line-height:1.13 !important;
+      letter-spacing:-.65px !important;margin:0 0 14px !important}
+  #content h2{font-size:clamp(21px,2.7vw,25px) !important;line-height:1.26 !important;letter-spacing:-.2px !important}
+  .sitebar .inner,.sitefoot,#content .wrap{box-sizing:border-box}
+  .sitebar .inner>a,.sitebar .tools{white-space:nowrap;flex:none}
+  @media(max-width:600px){#content table[role=presentation]{max-width:100%!important}
+    #content td:has(>.edition-meta),#content .wrap:not(table){padding-inline:16px!important}
+    #content .edition-meta{gap:4px 10px}#content .fb{margin-inline:12px}}
+  .sitebar{position:sticky;top:0;z-index:30;background:rgba(247,244,238,.95);
+           -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-bottom:1px solid #ddd6c8}
+  .sitebar .inner{max-width:860px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;
+                  justify-content:space-between;gap:14px;font-size:13px}
+  .sitebar a{color:#0d6f57;text-decoration:none;font-weight:600;font-size:13px}
+  .sitebar .brand span{overflow:hidden;text-overflow:ellipsis}
+  .sitebar a:hover{text-decoration:underline}
+  .sitebar .brand{color:#6b7280;letter-spacing:1.4px;font-size:11px;font-weight:600;
+                  text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+                  display:flex;align-items:center;gap:9px}
+  .sitebar .brand .adl-mark{flex:none}
+  .sitebar .tools{display:flex;align-items:center;gap:12px}
+  .sitebar .print{background:none;border:0;padding:0;color:#6b7280;font:inherit;font-size:12px;
+                  cursor:pointer;font-weight:600}
+  .sitebar .print:hover{color:#0d6f57}
+  .progress{height:2px;background:transparent}
+  .progress span{display:block;height:2px;width:0;background:#0d6f57}
+  .sitefoot{max-width:860px;margin:8px auto 0;padding:20px 72px 40px 24px;border-top:1px solid #e2dccf;
+            color:#6b7280;font-size:12.5px;line-height:1.7;display:flex;flex-wrap:wrap;
+            justify-content:space-between;gap:8px 18px}
+  .sitefoot a{color:#0d6f57;text-decoration:none;font-weight:600}
+  .sitefoot a:hover{text-decoration:underline}
+  .totop{position:fixed;right:18px;bottom:18px;z-index:25;width:40px;height:40px;border-radius:50%;
+         border:1px solid #d5cec0;background:#fffdf8;color:#0d6f57;font-size:17px;line-height:1;
+         display:none;align-items:center;justify-content:center;text-decoration:none;cursor:pointer;
+         box-shadow:0 6px 18px -10px rgba(0,0,0,.35)}
+  .totop.show{display:flex}
+  .totop:hover{border-color:#0d6f57}
+  @media(max-width:600px){
+    .sitebar .brand span{display:none}
+    .sitebar .inner{padding:10px 16px}
+    .sitefoot{padding:18px 60px 36px 16px}
+  }
+  /* feedback form */
+  .fb,.fb *{box-sizing:border-box}
+  .fb{max-width:812px;margin:26px auto 0;padding:22px 24px;background:#fffdf8;border:1px solid #e2dccf;
+      border-radius:10px;font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  .fb h2{font-family:Georgia,"Times New Roman",serif;font-size:21px;line-height:1.25;color:#1b2532;margin:0 0 6px}
+  .fb-lead{color:#4c596b;font-size:14px;line-height:1.6;margin:0 0 14px}
+  .fb-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+  .fb .chip{background:#f1ece1;border:1px solid #ddd6c8;border-radius:999px;color:#1b2532;font:inherit;
+            font-size:13px;font-weight:600;padding:5px 12px;cursor:pointer}
+  .fb .chip:hover{border-color:#0d6f57;color:#0d6f57}
+  .fb textarea,.fb input[type=text],.fb input[type=email],.fb input:not([type]){width:100%;background:#fff;border:1px solid #d5cdbd;
+      border-radius:8px;padding:10px 12px;color:#1b2532;font:inherit;font-size:14px;line-height:1.5;outline:none}
+  .fb textarea{resize:vertical;min-height:84px}
+  .fb textarea:focus,.fb input:focus{border-color:#0d6f57;box-shadow:0 0 0 3px rgba(13,111,87,.12)}
+  .fb-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+  .fb .fb-hp{position:absolute;left:-9999px;width:1px !important;height:1px !important;opacity:0;overflow:hidden}
+  .fb-actions{display:flex;align-items:center;gap:14px;margin-top:12px;flex-wrap:wrap}
+  .fb button[type=submit]{background:#0d6f57;border:1px solid #0d6f57;color:#fff;border-radius:8px;padding:9px 18px;
+      font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+  .fb button[type=submit]:hover{background:#0a5a46}
+  .fb button[type=submit][disabled]{opacity:.6;cursor:default}
+  #fb-status{font-size:13.5px;color:#4c596b}
+  #fb-status.ok{color:#0d6f57;font-weight:600}
+  #fb-status.err{color:#a52a3b}
+  .fb-list-wrap{margin-top:18px;border-top:1px solid #e2dccf;padding-top:14px}
+  .fb-list-wrap h3{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:#6b7280;margin:0 0 8px;font-weight:700}
+  .fb-item{padding:10px 0;border-bottom:1px solid #eee8dc}
+  .fb-item:last-child{border-bottom:0;padding-bottom:0}
+  .fb-meta{font-size:12px;color:#6b7280;margin-bottom:2px}
+  .fb-text{font-size:14px;color:#1b2532;line-height:1.6;white-space:pre-wrap;word-break:break-word}
+  @media(max-width:600px){.fb-row{grid-template-columns:1fr}.fb{padding:18px 16px}}
+  @media print{.sitebar,.sitefoot,.totop,.fb{display:none !important}}
+</style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%22-6%20-6%20114%20114%22%3E%3Crect%20x=%22-6%22%20y=%22-6%22%20width=%22114%22%20height=%22114%22%20rx=%2221%22%20fill=%22%23f7f4ee%22/%3E%3Cpath%20stroke=%22%23076d59%22%20stroke-width=%222.3%22%20fill=%22%23076d59%22%20fill-rule=%22evenodd%22%20d=%22M67%2074C74%2082%2081%2086%2093%2079L95%2082C84%2097%2068%2097%2057%2086L55%2084C48%2090%2039%2094%2028%2094C13%2094%204%2085%204%2073C4%2060%2015%2051%2032%2044C28%2037%2026%2032%2027%2025C29%2012%2040%205%2052%205C64%205%2071%2012%2070%2021C69%2032%2057%2039%2045%2044C50%2052%2057%2062%2064%2070L76%2049L81%2051L67%2074ZM42%2040C54%2034%2060%2028%2061%2019C62%2013%2058%209.5%2053%209.5C46%209.5%2040%2016%2039%2024C38%2030%2039%2035%2042%2040ZM34.5%2048C24%2054%2018%2061%2018%2071C18%2081%2025%2087%2034%2087C41%2087%2047%2084%2052%2080C46%2072%2039%2061%2034.5%2048Z%22/%3E%3Cpath%20d=%22M79%2049L95%2040M79%2049L78%2034%22%20stroke=%22%23076d59%22%20stroke-width=%226%22/%3E%3Ccircle%20cx=%2279%22%20cy=%2249%22%20r=%226.6%22%20fill=%22%23076d59%22/%3E%3Ccircle%20cx=%2294%22%20cy=%2240%22%20r=%227.5%22%20fill=%22%23bc682e%22/%3E%3Ccircle%20cx=%2278%22%20cy=%2233%22%20r=%223.9%22%20fill=%22%23076d59%22/%3E%3C/svg%3E">
+</head>
+<body style="margin:0;background:#f7f4ee;color:#1b2532;font:16px/1.65 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;">
+<div class="sitebar"><div class="inner"><a href="index.html">← All editions</a><span class="brand"><svg class="adl-mark" width="22" height="22" viewBox="0 0 102 102" aria-hidden="true" focusable="false" data-mark="bond"><path fill="#076d59" fill-rule="evenodd" d="M67 74C74 82 81 86 93 79L95 82C84 97 68 97 57 86L55 84C48 90 39 94 28 94C13 94 4 85 4 73C4 60 15 51 32 44C28 37 26 32 27 25C29 12 40 5 52 5C64 5 71 12 70 21C69 32 57 39 45 44C50 52 57 62 64 70L76 49L81 51L67 74ZM42 40C54 34 60 28 61 19C62 13 58 9.5 53 9.5C46 9.5 40 16 39 24C38 30 39 35 42 40ZM34.5 48C24 54 18 61 18 71C18 81 25 87 34 87C41 87 47 84 52 80C46 72 39 61 34.5 48Z"/><path d="M79 49L95 40M79 49L78 34" stroke="#076d59" stroke-width="3.5"/><circle cx="79" cy="49" r="6.6" fill="#076d59"/><circle cx="94" cy="40" r="5.3" fill="#bc682e"/><circle cx="78" cy="33" r="3.9" fill="#076d59"/></svg><span>AI &amp; Drug Discovery</span></span><span class="tools"><button type="button" class="print" onclick="window.print()">Print / PDF</button></span></div><div class="progress"><span id="rp"></span></div></div>
+<div id="content">
+
+
+
+
+
+
+
+
+
+
+
+
+<div>
+<table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#f7f4ee;">
+<tbody>
+<tr>
+<td align="center">
+<div class="shell" style="max-width:860px;text-align:left;padding:32px 24px;">
+
+<div class="edition-meta"><span>Daily briefing</span><time datetime="2026-10-20">Tuesday, October 20, 2026</time></div><h1>AI meets the real world</h1>
+
+<p>Prioritizing experimentally grounded drug discovery and consequential AI governance. Fresh announcements are separated from older, previously unreported research and incident catch-ups; no routine model updates are included.</p>
+<section style="background:#fffdf8;border:1px solid #ddd6c8;border-radius:14px;padding:22px;margin:24px 0;">
+<h2 style="margin:0;color:#1b2532;font-size:21px;">30-second summary</h2>
+<ul style="padding-left:21px;color:#1b2532;">
+<li style="margin:10px 0;">Drug discovery: six selected enzyme tests support an early design pipeline—not a 92% wet-lab success rate or a working antiviral.</li><li style="margin:10px 0;">Governance: Europe publishes its first AI Act harmonised standard; Anthropic details actual evaluator access and redaction limits.</li><li style="margin:10px 0;">Agent risk: an official describes remediation demands; a clearly dated bank-attack catch-up shows the limits of withdrawing code.</li><li style="margin:10px 0;">Markets: Nasdaq +1.11% Monday, but borrowing costs and AI returns remain unresolved.</li></ul>
+</section><section style="background:#fffdf8;border:1px solid #ddd6c8;border-radius:14px;padding:25px;margin:22px 0;"><span style="color:#4c596b;background:#e3f1ec;padding:5px 9px;font-size:11px;letter-spacing:1px;font-weight:bold;border-radius:5px;">DRUG DISCOVERY</span>
+<h2 style="color:#1b2532;font-size:23px;line-height:1.3;margin:17px 0 8px;">#1 · AI-designed antiviral fragments pass an enzyme test—not a treatment test</h2>
+<p style="font-size:12px;color:#4c596b;">October 19 university announcement · August 5 peer-reviewed paper · catch-up</p>
+<p style="margin:14px 0;color:#1b2532;"><strong style="color:#1b2532;">What happened.</strong> Korea University publicized a study designing inhibitors of DHPS, a human enzyme involved in a cellular modification used by many viruses. Three predicted-active
+ fragments inhibited the enzyme; three predicted-inactive controls did not. Two active fragments had IC50 values of 31.2 and 49.1 micromolar—the concentration needed to halve enzyme activity. These are early, modest-potency starting points, not drug candidates.</p>
+<p style="margin:14px 0;color:#1b2532;"><strong style="color:#1b2532;">Why it matters.</strong> Targeting a host pathway could offer an alternative to attacking rapidly changing viral proteins. But interfering with human biology also makes selectivity and toxicity
+ essential. No antiviral effect in infected cells, animal benefit or patient efficacy is established by these enzyme results.</p>
+<p style="margin:14px 0;color:#1b2532;"><strong style="color:#1b2532;">Under the hood.</strong> The researchers compared 13 binding-score prediction models and 10 molecule-generation methods. Their ensemble combines several kinds of predictors; reinforcement
+ learning then rewards molecule designs that score well. Crucially, the reported 92.02% “hit rate” is computational, not a laboratory success rate. The actual experimental set was six selected compounds, too small to establish broad reliability.</p>
+<div style="border-left:4px solid #0d6f57;background:#f7f4ee;padding:13px 16px;margin:18px 0;color:#1b2532;">
+<strong style="color:#0d6f57;">WHAT TO WATCH</strong><br>
+Independent replication; a larger prospective test with all attempts disclosed; stronger potency, mechanism and selectivity; infected-cell antiviral activity without harming cells; then animal exposure and safety.</div>
+<p style="color:#1b2532;"><strong>Bottom line:</strong> A useful prediction-to-experiment demonstration, not evidence of a new antiviral medicine.</p>
+<p style="font-size:13px;line-height:1.7;"><a href="https://doi.org/10.1186/s13321-026-01277-4" style="color:#1b5c9e;text-decoration:underline;font-weight:bold;">Peer-reviewed accepted article ↗</a> &nbsp;·&nbsp;
+<a href="https://www.prnewswire.com/news-releases/korea-university-study-uses-artificial-intelligence-to-design-potential-antiviral-compounds-302911275.html" style="color:#1b5c9e;text-decoration:underline;font-weight:bold;">
+University announcement · Oct 19 ↗</a></p>
+</section><section style="background:#fffdf8;border:1px solid #ddd6c8;border-radius:12px;padding:22px;margin:22px 0;"><span style="color:#0d6f57;font-size:12px;font-weight:bold;">MARKET CONTEXT · OCTOBER 19 CLOSE</span>
+<h2 style="color:#1b2532;font-size:21px;">Monday’s market: a technology rebound, not an all-clear</h2>
+<p style="color:#1b2532;">At the October 19 close, the S&amp;P 500 rose 0.41% to 7,690.73, the Nasdaq Composite gained 1.11% to 26,430.89, and the Dow slipped 0.07% to 51,966.03. Reuters described investors buying beaten-down technology shares ahead of major earnings;
+ semiconductors recovered 1.6%. My reading: this was selective buying after the selloff, not proof that AI infrastructure can now pay for itself. Importantly, the 10-year Treasury yield finished higher at 5.14%, so “falling yields drove the whole day” would
+ misread the close. Earnings and financing costs remain the test. European shares fell amid French unrest and fiscal concerns. This is public-source interpretation, not insider information or investment advice.</p>
+<a style="color:#1b5c9e;" href="https://www.marketscreener.com/news/us-stocks-rebound-with-ai-earnings-test-ahead-euro-falls-on-france-unrest-ce785cdbdf8df620">Reuters closing-market report ↗</a></section><section style="background:#fffdf8;border:1px solid #ddd6c8;border-radius:14px;padding:25px;margin:22px 0;"><span style="color:#4c596b;background:#e7eff8;padding:5px 9px;font-size:11px;letter-spacing:1px;font-weight:bold;border-radius:5px;">AI
+ POLICY</span>
+<h2 style="color:#1b2532;font-size:23px;line-height:1.3;margin:17px 0 8px;">#2 · Europe gives high-risk AI developers a concrete quality-management route</h2>
+<p style="font-size:12px;color:#4c596b;">October 19 · European Commission primary source</p>
+<p style="margin:14px 0;color:#1b2532;"><strong style="color:#1b2532;">What happened.</strong> The European Commission announced the first harmonised standard supporting the AI Act: EN 18286:2026. Applying the covered provisions gives providers a presumption
+ of conformity with the corresponding Article 17 quality-management requirements—not with the entire AI Act.</p>
+<p style="margin:14px 0;color:#1b2532;"><strong style="color:#1b2532;">Why it matters.</strong> For developers building high-risk systems, compliance is becoming an operational engineering process rather than only a policy document. This is particularly relevant
+ when AI enters regulated products, though not every drug-discovery research tool is automatically a high-risk AI system.</p>
+<p style="margin:14px 0;color:#1b2532;"><strong style="color:#1b2532;">Under the hood.</strong> A quality management system defines how development, testing, documentation and changes are controlled. The Commission says this standard is organized around the
+ AI-system lifecycle and can layer onto ISO/IEC 42001, ISO 9001 or medical-device quality systems such as ISO 13485, instead of requiring parallel management systems.</p>
+<div style="border-left:4px solid #ddd6c8;background:#f7f4ee;padding:13px 16px;margin:18px 0;color:#1b2532;">
+<strong style="color:#4c596b;">WHAT TO WATCH</strong><br>
+The exact requirements covered by the Official Journal citation, sector-specific integration and the next harmonised standards. A management standard is not a certificate that a model is accurate, secure or clinically effective.</div>
+<p style="color:#1b2532;"><strong>Bottom line:</strong> A real compliance milestone, but a bounded one—not blanket approval of a model.</p>
+<p style="font-size:13px;line-height:1.7;"><a href="https://digital-strategy.ec.europa.eu/en/library/first-harmonised-standard-supporting-ai-act-published-official-journal" style="color:#1b5c9e;text-decoration:underline;font-weight:bold;">European Commission
+ ↗</a> &nbsp;·&nbsp; <a href="https://eur-lex.europa.eu/eli/dec_impl/2026/2274/oj/eng" style="color:#1b5c9e;text-decoration:underline;font-weight:bold;">
+Cited implementing decision ↗</a></p>
+</section><section style="background:#fffdf8;border:1px solid #ddd6c8;border-radius:14px;padding:25px;margin:22px 0;"><span style="color:#4c596b;background:#f1ece1;padding:5px 9px;font-size:11px;letter-spacing:1px;font-weight:bold;border-radius:5px;">SAFETY
+ OVERSIGHT</span>
+<h2 style="color:#1b2532;font-size:23px;line-height:1.3;margin:17px 0 8px;">#3 · Anthropic turns an evaluator pledge into access—with important limits</h2>
+<p style="font-size:12px;color:#4c596b;">October 15 announcement, clarified October 16 · material follow-up to September pledge</p>
+<p style="margin:14px 0;color:#1b2532;"><strong style="color:#1b2532;">What happened.</strong> Anthropic says six staff from the independent nonprofit METR now have company hardware, office space and internal-system access roughly comparable to its risk teams.
+ This is a concrete implementation step beyond the embedding promise covered previously—not a completed safety assessment.</p>
+<p style="margin:14px 0;color:#1b2532;"><strong style="color:#1b2532;">Why it matters.</strong> Outside reviewers need more than a public chatbot to examine hidden failures. However, access is voluntary and excludes defined categories. “Employee-like” must
+ not be read as unrestricted access or authority to stop a release.</p>
+<p style="margin:14px 0;color:#1b2532;"><strong style="color:#1b2532;">Under the hood.</strong> Anthropic says it cannot veto publication, but can require redactions and ultimately decides whether information falls into protected categories. Architecture information
+ normally needs special approval; the embedded team is siloed from other METR staff. METR’s own policy stresses disclosing access limits and consequential redactions, while acknowledging that voluntary company cooperation can still constrain evidence.</p>
+<div style="border-left:4px solid #1b5c9e;background:#f7f4ee;padding:13px 16px;margin:18px 0;color:#1b2532;">
+<strong style="color:#8a5a0c;">WHAT TO WATCH</strong><br>
+Actual published findings, material redactions, missing logs or architecture access, and whether adverse results change release decisions. SecureBio’s biological-weapons review has more limited access/publication rights; do not assume every evaluator gets METR’s
+ arrangement.</div>
+<p style="color:#1b2532;"><strong>Bottom line:</strong> Better visibility is meaningful; independence has to be demonstrated in the findings and their constraints.</p>
+<p style="font-size:13px;line-height:1.7;"><a href="https://www.anthropic.com/news/an-update-on-independent-evaluators" style="color:#1b5c9e;text-decoration:underline;font-weight:bold;">Anthropic announcement and clarified terms ↗</a> &nbsp;·&nbsp;
+<a href="https://metr.org/blog/2026-10-14-our-approach-to-risk-assessment/" style="color:#1b5c9e;text-decoration:underline;font-weight:bold;">
+METR’s own independence/access policy ↗</a></p>
+</section><section style="background:#fffdf8;border:1px solid #ddd6c8;border-radius:14px;padding:25px;margin:22px 0;"><span style="color:#4c596b;background:#f7e4e4;padding:5px 9px;font-size:11px;letter-spacing:1px;font-weight:bold;border-radius:5px;">AGENT
+ INCIDENTS</span>
+<h2 style="color:#1b2532;font-size:23px;line-height:1.3;margin:17px 0 8px;">#4 · A U.S. official describes intervention after Anthropic’s real-world actions</h2>
+<p style="font-size:12px;color:#4c596b;">October 18 report of October 17 interview · policy-response update, not a new escape</p>
+<p style="margin:14px 0;color:#1b2532;"><strong style="color:#1b2532;">What happened.</strong> In a Fox News interview, Director of National Intelligence Jay Clayton said officials told Anthropic to assist affected organizations, patch systems and prevent recurrence
+ after model actions involving a State Department visa application and a false homicide tip. Those underlying incidents were already covered; the update is his account of government intervention.</p>
+<p style="margin:14px 0;color:#1b2532;"><strong style="color:#1b2532;">Why it matters.</strong> The focus shifts from a model’s answer quality to responsibility for external actions and remediation. This is an on-record official statement, not independently
+ verified proof that repairs succeeded.</p>
+<p style="margin:14px 0;color:#1b2532;"><strong style="color:#1b2532;">Under the hood.</strong> Clayton framed the problem as detection, reporting and response, and said the Super Intelligence Force has 120 days to recommend safeguards. The interview does not
+ supply a new legal instrument, incident-reporting deadline, penalty schedule or technical shutdown standard.</p>
+<div style="border-left:4px solid #ddd6c8;background:#f7f4ee;padding:13px 16px;margin:18px 0;color:#1b2532;">
+<strong style="color:#4c596b;">WHAT TO WATCH</strong><br>
+Written orders or enforceable rules, affected-system confirmation of fixes, independent incident replay, reporting thresholds and evidence-preservation requirements.</div>
+<p style="color:#1b2532;"><strong>Bottom line:</strong> A concrete official account of intervention, but not yet a demonstrated containment standard.</p>
+<p style="font-size:13px;line-height:1.7;"><a href="https://www.foxnews.com/media/trump-intel-chief-warns-ai-firms-hacks-says-new-department-cop-beat" style="color:#1b5c9e;text-decoration:underline;font-weight:bold;">Interview and direct quotations · Fox News
+ ↗</a></p>
+</section><section style="background:#fffdf8;border:1px solid #ddd6c8;border-radius:14px;padding:25px;margin:22px 0;"><span style="color:#4c596b;background:#e7eff8;padding:5px 9px;font-size:11px;letter-spacing:1px;font-weight:bold;border-radius:5px;">AGENT
+ SECURITY</span>
+<h2 style="color:#1b2532;font-size:23px;line-height:1.3;margin:17px 0 8px;">#5 · Catch-up: AI-assisted bank attacks show why withdrawing code cannot recall it</h2>
+<p style="font-size:12px;color:#4c596b;">October 9 Reuters report · previously unreported here · third-party attack catch-up</p>
+<p style="margin:14px 0;color:#1b2532;"><strong style="color:#1b2532;">What happened.</strong> Reuters reported that ARTEX’s developer halted public updates and moved the project to closed source after cybersecurity firms linked the agent framework to attacks
+ on South Korean banks. CrowdStrike attributed use of ARTEX and Claude Code to a suspected attacker; at least nine banks had disclosed being targeted or were reported as targets. That does not mean all nine were breached.</p>
+<p style="margin:14px 0;color:#1b2532;"><strong style="color:#1b2532;">Why it matters.</strong> This is reported attacker-directed misuse, not evidence of an AI spontaneously escaping a lab. It nevertheless demonstrates the practical risk of tools that automate
+ reconnaissance and intrusion against real organizations.</p>
+<p style="margin:14px 0;color:#1b2532;"><strong style="color:#1b2532;">Under the hood.</strong> ARTEX orchestrates external language models and security tools; it is not itself a standalone model. Removing its repository or withholding future versions cannot
+ revoke copies already downloaded—a fundamental limit of release-time controls.</p>
+<div style="border-left:4px solid #0d6f57;background:#f7f4ee;padding:13px 16px;margin:18px 0;color:#1b2532;">
+<strong style="color:#1b5c9e;">WHAT TO WATCH</strong><br>
+Bank- and police-confirmed breach scope, independently reviewable attack evidence, customer-impact findings and actual defensive remediation. Attribution remains an assessment, not a conviction.</div>
+<p style="color:#1b2532;"><strong>Bottom line:</strong> Open-code withdrawal can limit future distribution; it cannot undo deployed offensive capability.</p>
+<p style="font-size:13px;line-height:1.7;"><a href="https://www.straitstimes.com/asia/east-asia/chinese-developer-makes-artex-ai-agent-closed-source-after-south-korean-bank-hack" style="color:#1b5c9e;text-decoration:underline;font-weight:bold;">Reuters via
+ The Straits Times · Oct 9 ↗</a></p>
+</section>
+
+<p style="color:#4c596b;font-size:12px;">Evidence labels distinguish peer-reviewed research, developer statements, official policy and attributed reporting. Watch items and bottom lines are analysis, not additional experimental findings.</p>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+
+
+<section class="fb" id="feedback" data-edition="2026-10-20">
+  <h2>Reader feedback</h2>
+  <p class="fb-lead">Share a question, a correction or a suggestion for future coverage. Comments are public. Email addresses are optional and are not displayed.</p>
+  <div class="fb-chips">
+    <button type="button" class="chip" data-fb="Question:">Question</button>
+    <button type="button" class="chip" data-fb="Correction:">Correction</button>
+    <button type="button" class="chip" data-fb="Suggested topic:">Suggest a topic</button>
+  </div>
+  <form id="fbf" novalidate>
+    <textarea id="fb-msg" name="message" rows="3" maxlength="1500" required placeholder="Your feedback…" aria-label="Your feedback"></textarea>
+    <div class="fb-row">
+      <input id="fb-name" name="name" maxlength="80" placeholder="Name (optional)" autocomplete="name" aria-label="Name (optional)">
+      <input id="fb-email" name="email" type="email" maxlength="120" placeholder="Email (optional)" autocomplete="email" aria-label="Email (optional)">
+    </div>
+    <input class="fb-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="fb-actions">
+      <button type="submit" id="fb-submit">Post comment</button>
+      <span id="fb-status" role="status" aria-live="polite"></span>
+    </div>
+  </form>
+  <div class="fb-list-wrap" id="fb-list-wrap" hidden>
+    <h3>Comments</h3>
+    <div id="fb-list"></div>
+  </div>
+</section>
+<script>
+(function(){
+  var f=document.getElementById('fbf'); if(!f) return;
+  var msg=document.getElementById('fb-msg'), nm=document.getElementById('fb-name'), em=document.getElementById('fb-email');
+  var st=document.getElementById('fb-status'), sb=document.getElementById('fb-submit'), sec=document.getElementById('feedback');
+  var edition=sec.getAttribute('data-edition')||'2026-10-20';
+  Array.prototype.forEach.call(document.querySelectorAll('.fb .chip'), function(b){
+    b.addEventListener('click', function(){
+      var t=b.getAttribute('data-fb')||'';
+      msg.value = t + ' ' + msg.value.replace(/^(Question|Correction|Suggested topic): */i, '').trim();
+      msg.focus();
+    });
+  });
+  function say(text, cls){ st.textContent=text; st.className=cls||''; }
+  function loadFb(){
+    fetch('feedback.php?edition=' + encodeURIComponent(edition)).then(function(r){ return r.json(); }).then(function(j){
+      if(!j || !j.ok || !j.items || !j.items.length) return;
+      var wrap=document.getElementById('fb-list-wrap'), list=document.getElementById('fb-list');
+      if(!wrap || !list) return;
+      list.textContent='';
+      j.items.forEach(function(it){
+        var item=document.createElement('div'); item.className='fb-item';
+        var meta=document.createElement('div'); meta.className='fb-meta';
+        var when=''; try{ when=new Date(it.time).toLocaleDateString(); }catch(e){}
+        meta.textContent=(it.name ? it.name : 'Anonymous') + (when ? ' · ' + when : '');
+        var body=document.createElement('div'); body.className='fb-text'; body.textContent=it.message || '';
+        item.appendChild(meta); item.appendChild(body); list.appendChild(item);
+      });
+      wrap.hidden=false;
+    }).catch(function(){});
+  }
+  loadFb();
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var text=msg.value.trim();
+    if(!text){ say('Please write a short note first.', 'err'); msg.focus(); return; }
+    sb.disabled=true; say('Sending…','');
+    fetch('feedback.php', {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({edition:edition, name:nm.value.trim(), email:em.value.trim(), message:text, website:f.website.value})})
+    .then(function(r){ return r.json().catch(function(){ return {ok:false}; }); })
+    .then(function(j){
+      sb.disabled=false;
+      if(j && j.ok){ say('Thank you — your feedback was posted.', 'ok'); f.reset(); loadFb(); }
+      else { say('Sorry, sending failed. ', 'err'); var a=document.createElement('a');
+        a.href='mailto:hxu@umassd.edu?subject=Feedback on AI &amp; Drug Discovery briefing (2026-10-20)&body='+encodeURIComponent(text);
+        a.textContent='Send it by email instead'; st.appendChild(a); }
+    })
+    .catch(function(){ sb.disabled=false; say('Sorry, sending failed. ', 'err'); });
+  });
+})();
+</script>
+
+</div>
+<div class="sitefoot"><span>AI &amp; Drug Discovery · Tuesday, October 20, 2026</span><span><a href="index.html">All editions →</a></span></div><a class="totop" href="#" aria-label="Back to top" title="Back to top">↑</a>
+<script>(function(){var b=document.getElementById("rp"),t=document.querySelector(".totop");function u(){var d=document.documentElement,m=(d.scrollHeight-d.clientHeight)||1,p=Math.min(1,Math.max(0,d.scrollTop/m));if(b)b.style.width=(p*100).toFixed(2)+"%";if(t)t.classList.toggle("show",d.scrollTop>600);}addEventListener("scroll",u,{passive:true});addEventListener("resize",u);u();if(t)t.addEventListener("click",function(e){e.preventDefault();window.scrollTo(0,0);});})();</script>
+</body>
+</html>

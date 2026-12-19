@@ -1,0 +1,393 @@
+<!doctype html><html lang="en"><head>
+ <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="dark">
+<title>From protein design to real-world accountability — AI &amp; Drug Discovery · October 14, 2026</title>
+<style>body{margin:0;padding:0;background:#f7f4ee;color:#1b2532;font-family:Arial,Helvetica,sans-serif}p{margin:12px 0}a{overflow-wrap:anywhere} @media(max-width:620px){.outer{padding:12px!important}.card{padding:20px!important}h1{font-size:28px!important}h2{font-size:22px!important}}
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  /* --- site chrome added by build_site.py (light editorial theme) --- */
+  html{background:#f7f4ee}
+  body{background:#f7f4ee !important;color:#1b2532 !important;
+       font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif !important;
+       -webkit-font-smoothing:antialiased}
+  #content{max-width:860px;margin:0 auto;color:#1b2532;overflow-wrap:anywhere}
+  #content .edition-meta{display:flex;align-items:baseline;gap:5px 14px;flex-wrap:wrap;
+      margin:0 0 12px;font:600 13px/1.55 "Segoe UI",Arial,sans-serif;color:#4c596b}
+  #content .edition-meta span{color:#08674f;font:700 11px/1.6 "Segoe UI",Arial,sans-serif;
+      text-transform:uppercase;letter-spacing:1.7px}
+  #content .edition-meta time{font-weight:400;letter-spacing:0;text-transform:none}
+  #content .coverage-note{color:#4c596b;font-size:15px;margin:12px 0 0}
+  #content p,#content li{line-height:1.7 !important}
+  #content a{color:#1b5c9e !important;text-underline-offset:3px;text-decoration-thickness:1px}
+  #content strong,#content b{font-weight:600 !important}
+  #content h1,#content h2{font-family:Georgia,"Times New Roman",serif !important;color:#172b38 !important;
+      font-weight:700 !important;text-transform:none !important;text-wrap:balance}
+  #content h1{font-size:clamp(29px,4.65vw,42px) !important;line-height:1.13 !important;
+      letter-spacing:-.65px !important;margin:0 0 14px !important}
+  #content h2{font-size:clamp(21px,2.7vw,25px) !important;line-height:1.26 !important;letter-spacing:-.2px !important}
+  .sitebar .inner,.sitefoot,#content .wrap{box-sizing:border-box}
+  .sitebar .inner>a,.sitebar .tools{white-space:nowrap;flex:none}
+  @media(max-width:600px){#content table[role=presentation]{max-width:100%!important}
+    #content td:has(>.edition-meta),#content .wrap:not(table){padding-inline:16px!important}
+    #content .edition-meta{gap:4px 10px}#content .fb{margin-inline:12px}}
+  .sitebar{position:sticky;top:0;z-index:30;background:rgba(247,244,238,.95);
+           -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-bottom:1px solid #ddd6c8}
+  .sitebar .inner{max-width:860px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;
+                  justify-content:space-between;gap:14px;font-size:13px}
+  .sitebar a{color:#0d6f57;text-decoration:none;font-weight:600;font-size:13px}
+  .sitebar .brand span{overflow:hidden;text-overflow:ellipsis}
+  .sitebar a:hover{text-decoration:underline}
+  .sitebar .brand{color:#6b7280;letter-spacing:1.4px;font-size:11px;font-weight:600;
+                  text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+                  display:flex;align-items:center;gap:9px}
+  .sitebar .brand .adl-mark{flex:none}
+  .sitebar .tools{display:flex;align-items:center;gap:12px}
+  .sitebar .print{background:none;border:0;padding:0;color:#6b7280;font:inherit;font-size:12px;
+                  cursor:pointer;font-weight:600}
+  .sitebar .print:hover{color:#0d6f57}
+  .progress{height:2px;background:transparent}
+  .progress span{display:block;height:2px;width:0;background:#0d6f57}
+  .sitefoot{max-width:860px;margin:8px auto 0;padding:20px 72px 40px 24px;border-top:1px solid #e2dccf;
+            color:#6b7280;font-size:12.5px;line-height:1.7;display:flex;flex-wrap:wrap;
+            justify-content:space-between;gap:8px 18px}
+  .sitefoot a{color:#0d6f57;text-decoration:none;font-weight:600}
+  .sitefoot a:hover{text-decoration:underline}
+  .totop{position:fixed;right:18px;bottom:18px;z-index:25;width:40px;height:40px;border-radius:50%;
+         border:1px solid #d5cec0;background:#fffdf8;color:#0d6f57;font-size:17px;line-height:1;
+         display:none;align-items:center;justify-content:center;text-decoration:none;cursor:pointer;
+         box-shadow:0 6px 18px -10px rgba(0,0,0,.35)}
+  .totop.show{display:flex}
+  .totop:hover{border-color:#0d6f57}
+  @media(max-width:600px){
+    .sitebar .brand span{display:none}
+    .sitebar .inner{padding:10px 16px}
+    .sitefoot{padding:18px 60px 36px 16px}
+  }
+  /* feedback form */
+  .fb,.fb *{box-sizing:border-box}
+  .fb{max-width:812px;margin:26px auto 0;padding:22px 24px;background:#fffdf8;border:1px solid #e2dccf;
+      border-radius:10px;font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  .fb h2{font-family:Georgia,"Times New Roman",serif;font-size:21px;line-height:1.25;color:#1b2532;margin:0 0 6px}
+  .fb-lead{color:#4c596b;font-size:14px;line-height:1.6;margin:0 0 14px}
+  .fb-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+  .fb .chip{background:#f1ece1;border:1px solid #ddd6c8;border-radius:999px;color:#1b2532;font:inherit;
+            font-size:13px;font-weight:600;padding:5px 12px;cursor:pointer}
+  .fb .chip:hover{border-color:#0d6f57;color:#0d6f57}
+  .fb textarea,.fb input[type=text],.fb input[type=email],.fb input:not([type]){width:100%;background:#fff;border:1px solid #d5cdbd;
+      border-radius:8px;padding:10px 12px;color:#1b2532;font:inherit;font-size:14px;line-height:1.5;outline:none}
+  .fb textarea{resize:vertical;min-height:84px}
+  .fb textarea:focus,.fb input:focus{border-color:#0d6f57;box-shadow:0 0 0 3px rgba(13,111,87,.12)}
+  .fb-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+  .fb .fb-hp{position:absolute;left:-9999px;width:1px !important;height:1px !important;opacity:0;overflow:hidden}
+  .fb-actions{display:flex;align-items:center;gap:14px;margin-top:12px;flex-wrap:wrap}
+  .fb button[type=submit]{background:#0d6f57;border:1px solid #0d6f57;color:#fff;border-radius:8px;padding:9px 18px;
+      font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+  .fb button[type=submit]:hover{background:#0a5a46}
+  .fb button[type=submit][disabled]{opacity:.6;cursor:default}
+  #fb-status{font-size:13.5px;color:#4c596b}
+  #fb-status.ok{color:#0d6f57;font-weight:600}
+  #fb-status.err{color:#a52a3b}
+  .fb-list-wrap{margin-top:18px;border-top:1px solid #e2dccf;padding-top:14px}
+  .fb-list-wrap h3{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:#6b7280;margin:0 0 8px;font-weight:700}
+  .fb-item{padding:10px 0;border-bottom:1px solid #eee8dc}
+  .fb-item:last-child{border-bottom:0;padding-bottom:0}
+  .fb-meta{font-size:12px;color:#6b7280;margin-bottom:2px}
+  .fb-text{font-size:14px;color:#1b2532;line-height:1.6;white-space:pre-wrap;word-break:break-word}
+  @media(max-width:600px){.fb-row{grid-template-columns:1fr}.fb{padding:18px 16px}}
+  @media print{.sitebar,.sitefoot,.totop,.fb{display:none !important}}
+</style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%22-6%20-6%20114%20114%22%3E%3Crect%20x=%22-6%22%20y=%22-6%22%20width=%22114%22%20height=%22114%22%20rx=%2221%22%20fill=%22%23f7f4ee%22/%3E%3Cpath%20stroke=%22%23076d59%22%20stroke-width=%222.3%22%20fill=%22%23076d59%22%20fill-rule=%22evenodd%22%20d=%22M67%2074C74%2082%2081%2086%2093%2079L95%2082C84%2097%2068%2097%2057%2086L55%2084C48%2090%2039%2094%2028%2094C13%2094%204%2085%204%2073C4%2060%2015%2051%2032%2044C28%2037%2026%2032%2027%2025C29%2012%2040%205%2052%205C64%205%2071%2012%2070%2021C69%2032%2057%2039%2045%2044C50%2052%2057%2062%2064%2070L76%2049L81%2051L67%2074ZM42%2040C54%2034%2060%2028%2061%2019C62%2013%2058%209.5%2053%209.5C46%209.5%2040%2016%2039%2024C38%2030%2039%2035%2042%2040ZM34.5%2048C24%2054%2018%2061%2018%2071C18%2081%2025%2087%2034%2087C41%2087%2047%2084%2052%2080C46%2072%2039%2061%2034.5%2048Z%22/%3E%3Cpath%20d=%22M79%2049L95%2040M79%2049L78%2034%22%20stroke=%22%23076d59%22%20stroke-width=%226%22/%3E%3Ccircle%20cx=%2279%22%20cy=%2249%22%20r=%226.6%22%20fill=%22%23076d59%22/%3E%3Ccircle%20cx=%2294%22%20cy=%2240%22%20r=%227.5%22%20fill=%22%23bc682e%22/%3E%3Ccircle%20cx=%2278%22%20cy=%2233%22%20r=%223.9%22%20fill=%22%23076d59%22/%3E%3C/svg%3E">
+</head>
+<body style="background:#f7f4ee;color:#1b2532">
+<div class="sitebar"><div class="inner"><a href="index.html">← All editions</a><span class="brand"><svg class="adl-mark" width="22" height="22" viewBox="0 0 102 102" aria-hidden="true" focusable="false" data-mark="bond"><path fill="#076d59" fill-rule="evenodd" d="M67 74C74 82 81 86 93 79L95 82C84 97 68 97 57 86L55 84C48 90 39 94 28 94C13 94 4 85 4 73C4 60 15 51 32 44C28 37 26 32 27 25C29 12 40 5 52 5C64 5 71 12 70 21C69 32 57 39 45 44C50 52 57 62 64 70L76 49L81 51L67 74ZM42 40C54 34 60 28 61 19C62 13 58 9.5 53 9.5C46 9.5 40 16 39 24C38 30 39 35 42 40ZM34.5 48C24 54 18 61 18 71C18 81 25 87 34 87C41 87 47 84 52 80C46 72 39 61 34.5 48Z"/><path d="M79 49L95 40M79 49L78 34" stroke="#076d59" stroke-width="3.5"/><circle cx="79" cy="49" r="6.6" fill="#076d59"/><circle cx="94" cy="40" r="5.3" fill="#bc682e"/><circle cx="78" cy="33" r="3.9" fill="#076d59"/></svg><span>AI &amp; Drug Discovery</span></span><span class="tools"><button type="button" class="print" onclick="window.print()">Print / PDF</button></span></div><div class="progress"><span id="rp"></span></div></div>
+<div id="content">
+
+
+
+
+
+
+
+
+
+
+
+
+<div>
+<div style="display:none;max-height:0;overflow:hidden">AI-designed metabolic medicines, wider Argon access, and subpoena-backed safety oversight.</div>
+<table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#f7f4ee">
+<tbody>
+<tr>
+<td class="outer" align="center" style="padding:28px 16px">
+<table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:860px">
+<tbody>
+<tr>
+<td style="padding:16px 6px 24px">
+
+<div class="edition-meta"><span>Daily briefing</span><time datetime="2026-10-14">Wednesday, October 14, 2026</time></div><h1>From protein design to real-world accountability</h1>
+
+<p style="font-size:13px;color:#4c596b">Since the October 13 briefing · Drug discovery first · 3 primary stories</p>
+</td>
+</tr>
+<tr>
+<td class="card" style="background:#fffdf8;border:1px solid #ddd6c8;border-radius:16px;padding:26px">
+<h2 style="color:#1b2532;margin:0 0 16px;font-size:23px">30-second summary</h2>
+<ul style="padding-left:20px;margin:0;font-size:16px;line-height:1.65">
+<li style="margin:9px 0">Drug discovery: Zealand and Generate commit to AI-designed, multi-target protein medicines for obesity. A real development partnership—not a new clinical result.</li><li style="margin:9px 0">Models and vision: Gemini 4 Argon moves from restricted early access to developer availability; Google's robotics examples remain demonstrations, not broad reliability evidence.</li><li style="margin:9px 0">Safety: SpaceXAI agrees to NYC testimony after a subpoena. The hearing is scheduled for October 16; proposed technical safeguards are not enacted rules.</li><li style="margin:9px 0">Markets: Tuesday's mild index declines reflected chip competition concerns and mixed bank earnings, against continued oil, inflation and interest-rate uncertainty.</li></ul>
+</td>
+</tr>
+<tr>
+<td height="18"></td>
+</tr>
+<tr>
+<td class="card" style="background:#fffdf8;border:1px solid #ddd6c8;border-radius:16px;padding:28px;font-size:16px;line-height:1.65">
+<span style="display:inline-block;background:#f7f4ee;border:1px solid #0d6f57;border-radius:6px;padding:4px 9px;color:#0d6f57;font-size:11px;font-weight:bold;letter-spacing:1px">AI × DRUG DISCOVERY</span>
+<p style="font-size:12px;color:#4c596b;margin:12px 0 4px">Company announcement · October 13</p>
+<h2 style="color:#1b2532;font-size:25px;line-height:1.25;margin:8px 0 20px">#1 · AI-designed obesity medicines gain a development partner—not efficacy proof</h2>
+<p><strong style="color:#1b2532">What happened</strong><br>
+Zealand Pharma and Generate Biomedicines announced two initial programs to design protein medicines for obesity and other metabolic diseases, with an option for a third. Generate receives $30 million upfront, is eligible for up to $35 million in early preclinical
+ milestones and nearly $1.2 billion in total milestone payments, plus tiered royalties. The headline billion-dollar figure is conditional—not cash paid today.
+<a href="https://www.globenewswire.com/news-release/2026/10/13/3380177/0/en/zealand-pharma-and-generate-biomedicines-enter-collaboration-and-license-agreement-to-develop-protein-therapeutics-engineered-with-ai-for-metabolic-diseases.html" style="color:#1b5c9e;text-decoration:underline">
+[1]</a> <a href="https://kfgo.com/2026/10/13/zealand-pharma-generate-strike-ai-obesity-drug-deal-worth-up-to-1-2-billion" style="color:#1b5c9e;text-decoration:underline">
+[2]</a></p>
+<p><strong style="color:#1b2532">Why it matters</strong><br>
+The substantive development is a route from AI design to drug development: Generate leads research through candidate selection; Zealand takes responsibility for clinical development, regulatory submissions and worldwide commercialization. For patients, the
+ aim is a medicine acting on several disease pathways at once, but this announcement supplies no evidence that the new programs improve weight loss, safety or convenience.
+<a href="https://www.globenewswire.com/news-release/2026/10/13/3380177/0/en/zealand-pharma-and-generate-biomedicines-enter-collaboration-and-license-agreement-to-develop-protein-therapeutics-engineered-with-ai-for-metabolic-diseases.html" style="color:#1b5c9e;text-decoration:underline">
+[1]</a> <a href="https://kfgo.com/2026/10/13/zealand-pharma-generate-strike-ai-obesity-drug-deal-worth-up-to-1-2-billion" style="color:#1b5c9e;text-decoration:underline">
+[2]</a></p>
+<p><strong style="color:#1b2532">Under the hood</strong><br>
+The companies describe a design–test–refine loop: generative AI proposes proteins, high-throughput experiments test many designs, and experimental data guide refinement. 'Multispecific' means one protein medicine is engineered to engage more than one biological
+ target. This requires balancing functions, not simply maximizing binding to one target. The announcement does not disclose program-specific targets, sequences, hit rates, comparative laboratory results or a clinical candidate.
+<a href="https://www.globenewswire.com/news-release/2026/10/13/3380177/0/en/zealand-pharma-and-generate-biomedicines-enter-collaboration-and-license-agreement-to-develop-protein-therapeutics-engineered-with-ai-for-metabolic-diseases.html" style="color:#1b5c9e;text-decoration:underline">
+[1]</a></p>
+<div style="background:#f7f4ee;border-left:4px solid #0d6f57;padding:14px 16px;margin:18px 0;color:#1b2532">
+<strong style="color:#0d6f57">WHAT TO WATCH</strong><br>
+Named targets and candidate selection; prospective laboratory results with all attempts and failures reported; evidence of the intended combined biological effect; selectivity, stability, manufacturability, animal exposure and toxicity; then trial registration
+ and human outcomes. Ask whether AI beats a conventional design team at the same experimental budget.</div>
+<p style="color:#1b2532"><strong>Bottom line:</strong> A credible translation pathway is taking shape, but a signed partnership is not validation of an AI-designed obesity treatment.</p>
+<div style="border-top:1px solid #ddd6c8;padding-top:14px;margin-top:18px;font-size:13px;line-height:1.7">
+<strong style="color:#1b2532">READ THE SOURCES</strong><br>
+<a style="color:#1b5c9e;text-decoration:underline" href="https://www.globenewswire.com/news-release/2026/10/13/3380177/0/en/zealand-pharma-and-generate-biomedicines-enter-collaboration-and-license-agreement-to-develop-protein-therapeutics-engineered-with-ai-for-metabolic-diseases.html">[1]
+ Zealand company announcement · GlobeNewswire ↗</a><br>
+<a style="color:#1b5c9e;text-decoration:underline" href="https://kfgo.com/2026/10/13/zealand-pharma-generate-strike-ai-obesity-drug-deal-worth-up-to-1-2-billion">[2] Reuters · syndicated by KFGO ↗</a></div>
+</td>
+</tr>
+<tr>
+<td height="18"></td>
+</tr>
+<tr>
+<td class="card" style="background:#fffdf8;border:1px solid #ddd6c8;border-radius:16px;padding:26px;line-height:1.65;font-size:15px">
+<span style="color:#1b5c9e;font-size:11px;font-weight:bold;letter-spacing:1px">MARKET CONTEXT · NOT INVESTMENT ADVICE</span>
+<h2 style="font-size:22px;color:#1b2532">Why stocks slipped Tuesday · October 13 close</h2>
+<p>The S&amp;P 500 fell 0.02%, the Nasdaq 0.15% and the Dow 0.35%. Reuters attributes the soft session to continued chip weakness and mixed big-bank results: reports of advances at Chinese memory maker CXMT raised competition concerns, while Broadcom's CEO warned
+ about speculative investment; some banks beat profit estimates but still disappointed investors, and JPMorgan missed. Oil-related inflation and elevated bond yields remained background risks, partly offset by expectations of strong earnings. In plain terms,
+ investors were reassessing future profit margins and how much good news was already priced in—not abandoning all AI demand. That interpretation is market analysis, not a proven causal decomposition or insider information.
+<a href="https://finance.yahoo.com/markets/stocks/articles/p-500-dow-futures-muted-112400648.html" style="color:#1b5c9e;text-decoration:underline">
+[8]</a></p>
+<div style="background:#f7f4ee;border-left:4px solid #ddd6c8;padding:14px 16px;margin:18px 0;color:#1b2532">
+<strong style="color:#1b5c9e">WHAT TO WATCH</strong><br>
+Inflation data and earnings guidance: higher inflation can sustain high borrowing costs, while company results test whether AI spending is translating into durable profits.</div>
+<div style="border-top:1px solid #ddd6c8;padding-top:14px;margin-top:18px;font-size:13px;line-height:1.7">
+<strong style="color:#1b2532">READ THE SOURCES</strong><br>
+<a style="color:#1b5c9e;text-decoration:underline" href="https://finance.yahoo.com/markets/stocks/articles/p-500-dow-futures-muted-112400648.html">[8] Reuters · closing market report via Yahoo Finance ↗</a></div>
+</td>
+</tr>
+<tr>
+<td height="18"></td>
+</tr>
+<tr>
+<td class="card" style="background:#fffdf8;border:1px solid #ddd6c8;border-radius:16px;padding:28px;font-size:16px;line-height:1.65">
+<span style="display:inline-block;background:#f7f4ee;border:1px solid #ddd6c8;border-radius:6px;padding:4px 9px;color:#1b5c9e;font-size:11px;font-weight:bold;letter-spacing:1px">MODELS · VISION · AGENTS</span>
+<p style="font-size:12px;color:#4c596b;margin:12px 0 4px">Verified access update · Vendor capability claims</p>
+<h2 style="color:#1b2532;font-size:25px;line-height:1.25;margin:8px 0 20px">#2 · Gemini 4 Argon opens to developers; the change is access, not a second model launch</h2>
+<p><strong style="color:#1b2532">What happened</strong><br>
+On October 13, Google opened Gemini 4 Argon to the paid Gemini API in AI Studio and Android Studio, with AI Ultra subscriber access in AI Studio and Antigravity. This materially updates our October 1 coverage of restricted cyber-defender access; it is not a
+ newly announced model. Google's guide lists introductory pricing through November 30 at $2 per million input tokens and $10 per million output tokens, increasing to $4/$20 on December 1.
+<a href="https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon" style="color:#1b5c9e;text-decoration:underline">
+[3]</a> <a href="https://aistudio.google.com/learn/gemini-4-argon-developer-guide" style="color:#1b5c9e;text-decoration:underline">
+[4]</a></p>
+<p><strong style="color:#1b2532">Why it matters</strong><br>
+Researchers and developers can now test the model on their own long coding and mixed-document workflows rather than rely on launch scores. For research teams, a useful test is a reproducible scientific-code migration or cross-checking figures, tables and methods—graded
+ against known answers, not polished prose. Wider access makes independent scrutiny possible; it does not establish dependable scientific judgment.
+<a href="https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon" style="color:#1b5c9e;text-decoration:underline">
+[3]</a> <a href="https://aistudio.google.com/learn/gemini-4-argon-developer-guide" style="color:#1b5c9e;text-decoration:underline">
+[4]</a> <em>(analysis)</em></p>
+<p><strong style="color:#1b2532">Under the hood</strong><br>
+Google documents a unified one-million-token context budget for input and output, adjustable reasoning levels and built-in tools. Tokens are chunks of text: a larger budget allows more material to be processed, but does not guarantee that every detail will
+ be used correctly. Its companion robotics post demonstrates camera-grounded actions and simulation practice, including a Spot robot learning to use a foot-pedal bin. These are vendor-selected examples, not an independent measure of safe robot performance across
+ unfamiliar settings. <a href="https://aistudio.google.com/learn/gemini-4-argon-developer-guide" style="color:#1b5c9e;text-decoration:underline">
+[4]</a> <a href="https://developers.googleblog.com/gemini-4-argon-for-robotics" style="color:#1b5c9e;text-decoration:underline">
+[5]</a></p>
+<div style="background:#f7f4ee;border-left:4px solid #ddd6c8;padding:14px 16px;margin:18px 0;color:#1b2532">
+<strong style="color:#1b5c9e">WHAT TO WATCH</strong><br>
+Independent fixed-budget tests of completed tasks, wall-clock time and cost; accuracy over long outputs; regressions on unfamiliar scientific material; permission boundaries and external test integrity. For robotics, demand repeated real-hardware success rates,
+ failure cases, recovery behavior and human override—not only videos. Budget for the December price change.</div>
+<p style="color:#1b2532"><strong>Bottom line:</strong> Argon is now meaningfully testable by developers; judge the wider release by correct, safely completed work rather than demonstrations or context size.</p>
+<div style="border-top:1px solid #ddd6c8;padding-top:14px;margin-top:18px;font-size:13px;line-height:1.7">
+<strong style="color:#1b2532">READ THE SOURCES</strong><br>
+<a style="color:#1b5c9e;text-decoration:underline" href="https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon">[3] Google · developer availability announcement ↗</a><br>
+<a style="color:#1b5c9e;text-decoration:underline" href="https://aistudio.google.com/learn/gemini-4-argon-developer-guide">[4] Google AI Studio · developer guide and pricing ↗</a><br>
+<a style="color:#1b5c9e;text-decoration:underline" href="https://developers.googleblog.com/gemini-4-argon-for-robotics">[5] Google Developers · robotics examples ↗</a></div>
+</td>
+</tr>
+<tr>
+<td height="18"></td>
+</tr>
+<tr>
+<td class="card" style="background:#fffdf8;border:1px solid #ddd6c8;border-radius:16px;padding:28px;font-size:16px;line-height:1.65">
+<span style="display:inline-block;background:#f7f4ee;border:1px solid #1b5c9e;border-radius:6px;padding:4px 9px;color:#8a5a0c;font-size:11px;font-weight:bold;letter-spacing:1px">SAFETY · POLICY</span>
+<p style="font-size:12px;color:#4c596b;margin:12px 0 4px">Primary government source · Material oversight update</p>
+<h2 style="color:#1b2532;font-size:25px;line-height:1.25;margin:8px 0 20px">#3 · SpaceXAI agrees to safety testimony after NYC subpoena pressure</h2>
+<p><strong style="color:#1b2532">What happened</strong><br>
+The New York City Council announced on October 13 that SpaceXAI has committed to testify before its Technology Committee on Friday, October 16 at 10 a.m. The Council says this followed its subpoena and notice that it would seek judicial enforcement after the
+ company missed the October 5 hearing. This is a concrete follow-up to the hearing covered on October 12, not a new resignation or a completed hearing.
+<a href="https://council.nyc.gov/press/2026/10/13/3295/" style="color:#1b5c9e;text-decoration:underline">
+[6]</a></p>
+<p><strong style="color:#1b2532">Why it matters</strong><br>
+The inquiry now brings the previously absent company into the same public oversight process as Anthropic, Google, Meta and OpenAI. The Council's earlier hearing included whistleblowers Jacob Coxon, Daniel Kokotajlo and Alex Turner. Compelled testimony can create
+ an accountable record, but agreeing to appear does not prove that safeguards work or that a company breached a law.
+<a href="https://council.nyc.gov/press/2026/10/13/3295/" style="color:#1b5c9e;text-decoration:underline">
+[6]</a> <em>(analysis)</em></p>
+<p><strong style="color:#1b2532">Under the hood</strong><br>
+The technical issue to track is the gap between saying an agent can be stopped and verifying that shutdown also revokes credentials, blocks network access and halts delegated work. The Council's legislative agenda includes third-party validation and human override;
+ these remain proposals, not an operating city-wide validation or kill-switch mandate. The new announcement establishes testimony plans, not technical compliance.
+<a href="https://council.nyc.gov/press/2026/10/13/3295/" style="color:#1b5c9e;text-decoration:underline">
+[6]</a> <a href="https://council.nyc.gov/press/2026/09/25/3252/" style="color:#1b5c9e;text-decoration:underline">
+[7]</a> <em>(analysis)</em></p>
+<div style="background:#f7f4ee;border-left:4px solid #1b5c9e;padding:14px 16px;margin:18px 0;color:#1b2532">
+<strong style="color:#8a5a0c">WHAT TO WATCH</strong><br>
+Whether the hearing actually occurs; the witness's authority and specific answers about incident logs, external evaluator access, whistleblower protections and tested shutdown performance; written commitments and any revised bill text. Separate new evidence
+ from personal risk estimates and political advocacy.</div>
+<p style="color:#1b2532"><strong>Bottom line:</strong> Subpoena-backed scrutiny is advancing; the consequential next step is verifiable evidence and enforceable requirements, not the appearance alone.</p>
+<div style="border-top:1px solid #ddd6c8;padding-top:14px;margin-top:18px;font-size:13px;line-height:1.7">
+<strong style="color:#1b2532">READ THE SOURCES</strong><br>
+<a style="color:#1b5c9e;text-decoration:underline" href="https://council.nyc.gov/press/2026/10/13/3295/">[6] NYC Council · October 13 testimony announcement ↗</a><br>
+<a style="color:#1b5c9e;text-decoration:underline" href="https://council.nyc.gov/press/2026/09/25/3252/">[7] NYC Council · proposed validation and override rules ↗</a></div>
+</td>
+</tr>
+<tr>
+<td height="18"></td>
+</tr>
+<tr>
+<td class="card" style="background:#fffdf8;border:1px solid #ddd6c8;border-radius:16px;padding:26px;font-size:15px;line-height:1.65">
+<div style="color:#4c596b;font-size:11px;font-weight:bold;letter-spacing:1px">RAPID SIGNAL · SECURITY</div>
+<h2 style="font-size:22px;color:#1b2532">Security signal: an alleged insider recording incident at OpenAI</h2>
+<p>The Justice Department announced that an OpenAI engineer was arrested and charged in connection with allegedly installing a covert audio recorder in a San Francisco office conference room. The charging account is an allegation, not a conviction, and does
+ not establish a model-weight theft or a foreign government's involvement. The practical lesson is that frontier-lab security includes ordinary physical and insider-access controls, not just AI-agent containment. Watch court filings and verified scope of exposure;
+ do not equate this incident with the previously reported agent escapes. <a href="https://www.justice.gov/usao-ndca/pr/saudi-national-arrested-installing-surreptitious-audio-recording-device-openai-san" style="color:#1b5c9e;text-decoration:underline">
+[9]</a></p>
+<div style="border-top:1px solid #ddd6c8;padding-top:14px;margin-top:18px;font-size:13px;line-height:1.7">
+<strong style="color:#1b2532">READ THE SOURCES</strong><br>
+<a style="color:#1b5c9e;text-decoration:underline" href="https://www.justice.gov/usao-ndca/pr/saudi-national-arrested-installing-surreptitious-audio-recording-device-openai-san">[9] U.S. Attorney's Office · arrest and charge announcement ↗</a></div>
+</td>
+</tr>
+<tr>
+<td style="padding:24px 6px;font-size:13px;line-height:1.7;color:#4c596b">
+<p><strong style="color:#1b2532">Evidence discipline.</strong> Company and government announcements establish what was announced—not independent proof of performance or alleged wrongdoing. What-to-watch sections and bottom lines are editorial analysis. Routine
+ releases and unchanged old stories were omitted.</p>
+
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+
+
+<section class="fb" id="feedback" data-edition="2026-10-14">
+  <h2>Reader feedback</h2>
+  <p class="fb-lead">Share a question, a correction or a suggestion for future coverage. Comments are public. Email addresses are optional and are not displayed.</p>
+  <div class="fb-chips">
+    <button type="button" class="chip" data-fb="Question:">Question</button>
+    <button type="button" class="chip" data-fb="Correction:">Correction</button>
+    <button type="button" class="chip" data-fb="Suggested topic:">Suggest a topic</button>
+  </div>
+  <form id="fbf" novalidate>
+    <textarea id="fb-msg" name="message" rows="3" maxlength="1500" required placeholder="Your feedback…" aria-label="Your feedback"></textarea>
+    <div class="fb-row">
+      <input id="fb-name" name="name" maxlength="80" placeholder="Name (optional)" autocomplete="name" aria-label="Name (optional)">
+      <input id="fb-email" name="email" type="email" maxlength="120" placeholder="Email (optional)" autocomplete="email" aria-label="Email (optional)">
+    </div>
+    <input class="fb-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="fb-actions">
+      <button type="submit" id="fb-submit">Post comment</button>
+      <span id="fb-status" role="status" aria-live="polite"></span>
+    </div>
+  </form>
+  <div class="fb-list-wrap" id="fb-list-wrap" hidden>
+    <h3>Comments</h3>
+    <div id="fb-list"></div>
+  </div>
+</section>
+<script>
+(function(){
+  var f=document.getElementById('fbf'); if(!f) return;
+  var msg=document.getElementById('fb-msg'), nm=document.getElementById('fb-name'), em=document.getElementById('fb-email');
+  var st=document.getElementById('fb-status'), sb=document.getElementById('fb-submit'), sec=document.getElementById('feedback');
+  var edition=sec.getAttribute('data-edition')||'2026-10-14';
+  Array.prototype.forEach.call(document.querySelectorAll('.fb .chip'), function(b){
+    b.addEventListener('click', function(){
+      var t=b.getAttribute('data-fb')||'';
+      msg.value = t + ' ' + msg.value.replace(/^(Question|Correction|Suggested topic): */i, '').trim();
+      msg.focus();
+    });
+  });
+  function say(text, cls){ st.textContent=text; st.className=cls||''; }
+  function loadFb(){
+    fetch('feedback.php?edition=' + encodeURIComponent(edition)).then(function(r){ return r.json(); }).then(function(j){
+      if(!j || !j.ok || !j.items || !j.items.length) return;
+      var wrap=document.getElementById('fb-list-wrap'), list=document.getElementById('fb-list');
+      if(!wrap || !list) return;
+      list.textContent='';
+      j.items.forEach(function(it){
+        var item=document.createElement('div'); item.className='fb-item';
+        var meta=document.createElement('div'); meta.className='fb-meta';
+        var when=''; try{ when=new Date(it.time).toLocaleDateString(); }catch(e){}
+        meta.textContent=(it.name ? it.name : 'Anonymous') + (when ? ' · ' + when : '');
+        var body=document.createElement('div'); body.className='fb-text'; body.textContent=it.message || '';
+        item.appendChild(meta); item.appendChild(body); list.appendChild(item);
+      });
+      wrap.hidden=false;
+    }).catch(function(){});
+  }
+  loadFb();
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var text=msg.value.trim();
+    if(!text){ say('Please write a short note first.', 'err'); msg.focus(); return; }
+    sb.disabled=true; say('Sending…','');
+    fetch('feedback.php', {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({edition:edition, name:nm.value.trim(), email:em.value.trim(), message:text, website:f.website.value})})
+    .then(function(r){ return r.json().catch(function(){ return {ok:false}; }); })
+    .then(function(j){
+      sb.disabled=false;
+      if(j && j.ok){ say('Thank you — your feedback was posted.', 'ok'); f.reset(); loadFb(); }
+      else { say('Sorry, sending failed. ', 'err'); var a=document.createElement('a');
+        a.href='mailto:hxu@umassd.edu?subject=Feedback on AI &amp; Drug Discovery briefing (2026-10-14)&body='+encodeURIComponent(text);
+        a.textContent='Send it by email instead'; st.appendChild(a); }
+    })
+    .catch(function(){ sb.disabled=false; say('Sorry, sending failed. ', 'err'); });
+  });
+})();
+</script>
+
+</div>
+<div class="sitefoot"><span>AI &amp; Drug Discovery · Wednesday, October 14, 2026</span><span><a href="index.html">All editions →</a></span></div><a class="totop" href="#" aria-label="Back to top" title="Back to top">↑</a>
+<script>(function(){var b=document.getElementById("rp"),t=document.querySelector(".totop");function u(){var d=document.documentElement,m=(d.scrollHeight-d.clientHeight)||1,p=Math.min(1,Math.max(0,d.scrollTop/m));if(b)b.style.width=(p*100).toFixed(2)+"%";if(t)t.classList.toggle("show",d.scrollTop>600);}addEventListener("scroll",u,{passive:true});addEventListener("resize",u);u();if(t)t.addEventListener("click",function(e){e.preventDefault();window.scrollTo(0,0);});})();</script>
+</body>
+</html>

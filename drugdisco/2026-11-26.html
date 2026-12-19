@@ -1,0 +1,443 @@
+<!doctype html><html lang="en"><head>
+ <meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="dark">
+<title>From plausible designs to testable evidence. — AI &amp; Drug Discovery · November 26, 2026</title>
+<style>body{margin:0;padding:0;background:#f7f4ee;color:#1b2532;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}table{border-collapse:collapse}a{word-break:break-word}@media only screen and (max-width:600px){.outer{width:100%!important}.pad{padding-left:12px!important;padding-right:12px!important}h1{font-size:29px!important}h2{font-size:22px!important}}
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  /* --- site chrome added by build_site.py (light editorial theme) --- */
+  html{background:#f7f4ee}
+  body{background:#f7f4ee !important;color:#1b2532 !important;
+       font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif !important;
+       -webkit-font-smoothing:antialiased}
+  #content{max-width:860px;margin:0 auto;color:#1b2532;overflow-wrap:anywhere}
+  #content .edition-meta{display:flex;align-items:baseline;gap:5px 14px;flex-wrap:wrap;
+      margin:0 0 12px;font:600 13px/1.55 "Segoe UI",Arial,sans-serif;color:#4c596b}
+  #content .edition-meta span{color:#08674f;font:700 11px/1.6 "Segoe UI",Arial,sans-serif;
+      text-transform:uppercase;letter-spacing:1.7px}
+  #content .edition-meta time{font-weight:400;letter-spacing:0;text-transform:none}
+  #content .coverage-note{color:#4c596b;font-size:15px;margin:12px 0 0}
+  #content p,#content li{line-height:1.7 !important}
+  #content a{color:#1b5c9e !important;text-underline-offset:3px;text-decoration-thickness:1px}
+  #content strong,#content b{font-weight:600 !important}
+  #content h1,#content h2{font-family:Georgia,"Times New Roman",serif !important;color:#172b38 !important;
+      font-weight:700 !important;text-transform:none !important;text-wrap:balance}
+  #content h1{font-size:clamp(29px,4.65vw,42px) !important;line-height:1.13 !important;
+      letter-spacing:-.65px !important;margin:0 0 14px !important}
+  #content h2{font-size:clamp(21px,2.7vw,25px) !important;line-height:1.26 !important;letter-spacing:-.2px !important}
+  .sitebar .inner,.sitefoot,#content .wrap{box-sizing:border-box}
+  .sitebar .inner>a,.sitebar .tools{white-space:nowrap;flex:none}
+  @media(max-width:600px){#content table[role=presentation]{max-width:100%!important}
+    #content td:has(>.edition-meta),#content .wrap:not(table){padding-inline:16px!important}
+    #content .edition-meta{gap:4px 10px}#content .fb{margin-inline:12px}}
+  .sitebar{position:sticky;top:0;z-index:30;background:rgba(247,244,238,.95);
+           -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-bottom:1px solid #ddd6c8}
+  .sitebar .inner{max-width:860px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;
+                  justify-content:space-between;gap:14px;font-size:13px}
+  .sitebar a{color:#0d6f57;text-decoration:none;font-weight:600;font-size:13px}
+  .sitebar .brand span{overflow:hidden;text-overflow:ellipsis}
+  .sitebar a:hover{text-decoration:underline}
+  .sitebar .brand{color:#6b7280;letter-spacing:1.4px;font-size:11px;font-weight:600;
+                  text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+                  display:flex;align-items:center;gap:9px}
+  .sitebar .brand .adl-mark{flex:none}
+  .sitebar .tools{display:flex;align-items:center;gap:12px}
+  .sitebar .print{background:none;border:0;padding:0;color:#6b7280;font:inherit;font-size:12px;
+                  cursor:pointer;font-weight:600}
+  .sitebar .print:hover{color:#0d6f57}
+  .progress{height:2px;background:transparent}
+  .progress span{display:block;height:2px;width:0;background:#0d6f57}
+  .sitefoot{max-width:860px;margin:8px auto 0;padding:20px 72px 40px 24px;border-top:1px solid #e2dccf;
+            color:#6b7280;font-size:12.5px;line-height:1.7;display:flex;flex-wrap:wrap;
+            justify-content:space-between;gap:8px 18px}
+  .sitefoot a{color:#0d6f57;text-decoration:none;font-weight:600}
+  .sitefoot a:hover{text-decoration:underline}
+  .totop{position:fixed;right:18px;bottom:18px;z-index:25;width:40px;height:40px;border-radius:50%;
+         border:1px solid #d5cec0;background:#fffdf8;color:#0d6f57;font-size:17px;line-height:1;
+         display:none;align-items:center;justify-content:center;text-decoration:none;cursor:pointer;
+         box-shadow:0 6px 18px -10px rgba(0,0,0,.35)}
+  .totop.show{display:flex}
+  .totop:hover{border-color:#0d6f57}
+  @media(max-width:600px){
+    .sitebar .brand span{display:none}
+    .sitebar .inner{padding:10px 16px}
+    .sitefoot{padding:18px 60px 36px 16px}
+  }
+  /* feedback form */
+  .fb,.fb *{box-sizing:border-box}
+  .fb{max-width:812px;margin:26px auto 0;padding:22px 24px;background:#fffdf8;border:1px solid #e2dccf;
+      border-radius:10px;font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  .fb h2{font-family:Georgia,"Times New Roman",serif;font-size:21px;line-height:1.25;color:#1b2532;margin:0 0 6px}
+  .fb-lead{color:#4c596b;font-size:14px;line-height:1.6;margin:0 0 14px}
+  .fb-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+  .fb .chip{background:#f1ece1;border:1px solid #ddd6c8;border-radius:999px;color:#1b2532;font:inherit;
+            font-size:13px;font-weight:600;padding:5px 12px;cursor:pointer}
+  .fb .chip:hover{border-color:#0d6f57;color:#0d6f57}
+  .fb textarea,.fb input[type=text],.fb input[type=email],.fb input:not([type]){width:100%;background:#fff;border:1px solid #d5cdbd;
+      border-radius:8px;padding:10px 12px;color:#1b2532;font:inherit;font-size:14px;line-height:1.5;outline:none}
+  .fb textarea{resize:vertical;min-height:84px}
+  .fb textarea:focus,.fb input:focus{border-color:#0d6f57;box-shadow:0 0 0 3px rgba(13,111,87,.12)}
+  .fb-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+  .fb .fb-hp{position:absolute;left:-9999px;width:1px !important;height:1px !important;opacity:0;overflow:hidden}
+  .fb-actions{display:flex;align-items:center;gap:14px;margin-top:12px;flex-wrap:wrap}
+  .fb button[type=submit]{background:#0d6f57;border:1px solid #0d6f57;color:#fff;border-radius:8px;padding:9px 18px;
+      font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+  .fb button[type=submit]:hover{background:#0a5a46}
+  .fb button[type=submit][disabled]{opacity:.6;cursor:default}
+  #fb-status{font-size:13.5px;color:#4c596b}
+  #fb-status.ok{color:#0d6f57;font-weight:600}
+  #fb-status.err{color:#a52a3b}
+  .fb-list-wrap{margin-top:18px;border-top:1px solid #e2dccf;padding-top:14px}
+  .fb-list-wrap h3{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:#6b7280;margin:0 0 8px;font-weight:700}
+  .fb-item{padding:10px 0;border-bottom:1px solid #eee8dc}
+  .fb-item:last-child{border-bottom:0;padding-bottom:0}
+  .fb-meta{font-size:12px;color:#6b7280;margin-bottom:2px}
+  .fb-text{font-size:14px;color:#1b2532;line-height:1.6;white-space:pre-wrap;word-break:break-word}
+  @media(max-width:600px){.fb-row{grid-template-columns:1fr}.fb{padding:18px 16px}}
+  @media print{.sitebar,.sitefoot,.totop,.fb{display:none !important}}
+</style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%22-6%20-6%20114%20114%22%3E%3Crect%20x=%22-6%22%20y=%22-6%22%20width=%22114%22%20height=%22114%22%20rx=%2221%22%20fill=%22%23f7f4ee%22/%3E%3Cpath%20stroke=%22%23076d59%22%20stroke-width=%222.3%22%20fill=%22%23076d59%22%20fill-rule=%22evenodd%22%20d=%22M67%2074C74%2082%2081%2086%2093%2079L95%2082C84%2097%2068%2097%2057%2086L55%2084C48%2090%2039%2094%2028%2094C13%2094%204%2085%204%2073C4%2060%2015%2051%2032%2044C28%2037%2026%2032%2027%2025C29%2012%2040%205%2052%205C64%205%2071%2012%2070%2021C69%2032%2057%2039%2045%2044C50%2052%2057%2062%2064%2070L76%2049L81%2051L67%2074ZM42%2040C54%2034%2060%2028%2061%2019C62%2013%2058%209.5%2053%209.5C46%209.5%2040%2016%2039%2024C38%2030%2039%2035%2042%2040ZM34.5%2048C24%2054%2018%2061%2018%2071C18%2081%2025%2087%2034%2087C41%2087%2047%2084%2052%2080C46%2072%2039%2061%2034.5%2048Z%22/%3E%3Cpath%20d=%22M79%2049L95%2040M79%2049L78%2034%22%20stroke=%22%23076d59%22%20stroke-width=%226%22/%3E%3Ccircle%20cx=%2279%22%20cy=%2249%22%20r=%226.6%22%20fill=%22%23076d59%22/%3E%3Ccircle%20cx=%2294%22%20cy=%2240%22%20r=%227.5%22%20fill=%22%23bc682e%22/%3E%3Ccircle%20cx=%2278%22%20cy=%2233%22%20r=%223.9%22%20fill=%22%23076d59%22/%3E%3C/svg%3E">
+</head>
+<body bgcolor="#f7f4ee">
+<div class="sitebar"><div class="inner"><a href="index.html">← All editions</a><span class="brand"><svg class="adl-mark" width="22" height="22" viewBox="0 0 102 102" aria-hidden="true" focusable="false" data-mark="bond"><path fill="#076d59" fill-rule="evenodd" d="M67 74C74 82 81 86 93 79L95 82C84 97 68 97 57 86L55 84C48 90 39 94 28 94C13 94 4 85 4 73C4 60 15 51 32 44C28 37 26 32 27 25C29 12 40 5 52 5C64 5 71 12 70 21C69 32 57 39 45 44C50 52 57 62 64 70L76 49L81 51L67 74ZM42 40C54 34 60 28 61 19C62 13 58 9.5 53 9.5C46 9.5 40 16 39 24C38 30 39 35 42 40ZM34.5 48C24 54 18 61 18 71C18 81 25 87 34 87C41 87 47 84 52 80C46 72 39 61 34.5 48Z"/><path d="M79 49L95 40M79 49L78 34" stroke="#076d59" stroke-width="3.5"/><circle cx="79" cy="49" r="6.6" fill="#076d59"/><circle cx="94" cy="40" r="5.3" fill="#bc682e"/><circle cx="78" cy="33" r="3.9" fill="#076d59"/></svg><span>AI &amp; Drug Discovery</span></span><span class="tools"><button type="button" class="print" onclick="window.print()">Print / PDF</button></span></div><div class="progress"><span id="rp"></span></div></div>
+<div id="content">
+
+
+
+
+
+
+
+
+
+
+
+
+<div>
+<div style="display:none;max-height:0;overflow:hidden;opacity:0">AI-designed dual-target peptides, better biological evidence, and concrete human-control limits.</div>
+<table role="presentation" width="100%" bgcolor="#f7f4ee">
+<tbody>
+<tr>
+<td align="center">
+<table role="presentation" class="outer" width="100%" style="width:100%;max-width:860px;background:#f7f4ee">
+<tbody>
+<tr>
+<td class="pad" style="padding:34px 24px 24px;border-top:5px solid #0d6f57">
+
+<div class="edition-meta"><span>Daily briefing</span><time datetime="2026-11-26">Thursday, November 26, 2026</time></div><h1>From plausible designs to testable evidence.</h1>
+<p class="coverage-note">Drug discovery first · Research, agents &amp; safety</p>
+</td>
+</tr>
+<tr>
+<td class="pad" style="padding:0 24px 24px">
+<div style="background:#fffdf8;border:1px solid #ddd6c8;border-radius:12px;padding:22px">
+<h2 style="font-size:18px;color:#0d6f57;margin:0 0 14px">30-second summary</h2>
+<p style="font-size:15px;line-height:1.6;color:#1b2532;margin:10px 0">• Drug discovery: AI-designed peptides act on two targets and show effects in mice—not yet in patients.</p>
+<p style="font-size:15px;line-height:1.6;color:#1b2532;margin:10px 0">• Research quality: a new study makes measurement noise a first-class constraint on virtual-cell models.</p>
+<p style="font-size:15px;line-height:1.6;color:#1b2532;margin:10px 0">• Safety: Amodei clarifies his position; Australia, New York and Britain take different regulatory steps.</p>
+<p style="font-size:15px;line-height:1.6;color:#1b2532;margin:10px 0">• Computer science: OpenAI posts a major matrix-multiplication claim, with important proof-verification limits.</p>
+</div>
+</td>
+</tr>
+<tr>
+<td class="pad" style="padding:0 24px 20px">
+<div style="background:#fffdf8;border:1px solid #ddd6c8;border-top:4px solid #0d6f57;border-radius:12px;padding:24px">
+<span style="display:inline-block;background:#f7f4ee;color:#0d6f57;font-size:11px;letter-spacing:1px;font-weight:800;padding:7px 10px;border-radius:5px">#1 · AI + DRUG DISCOVERY</span>
+<h2 style="font-size:24px;line-height:1.25;color:#1b2532;margin:16px 0 9px">One designed peptide, two drug targets—and real animal experiments</h2>
+<p style="color:#4c596b;font-size:12px;line-height:1.5;margin:0 0 18px">November 25 · Peer-reviewed · Preclinical</p>
+<p style="margin:12px 0;color:#1b2532;font-size:15px;line-height:1.65"><strong style="color:#1b2532">What happened.</strong> A Nature paper introduces ORIDTP, an AI system for designing short protein-like molecules called peptides. Its metabolic lead improved
+ weight and blood-sugar measures in mice. In a separate cancer demonstration, eight of 15 designs blocked both tested immune-checkpoint interactions; three showed antitumour effects in mice.
+<a href="https://www.nature.com/articles/s41586-026-11338-1" style="color:#1b5c9e;text-decoration:underline">
+[1]</a></p>
+<p style="margin:12px 0;color:#1b2532;font-size:15px;line-height:1.65"><strong style="color:#1b2532">Why it matters.</strong> A useful drug often needs balanced activity at several targets, not just strong binding to one. This study goes beyond a computer score
+ to biological experiments, although no patient benefit is established. <a href="https://www.nature.com/articles/s41586-026-11338-1" style="color:#1b5c9e;text-decoration:underline">
+[1]</a></p>
+<p style="margin:12px 0;color:#1b2532;font-size:15px;line-height:1.65"><strong style="color:#1b2532">Under the hood.</strong> The platform transfers knowledge learned from individual targets into dual-target design, then uses reinforcement-based optimization.
+ The authors link code and weights; the toolkit separates generation, optimization and affinity prediction.
+<a href="https://www.nature.com/articles/s41586-026-11338-1" style="color:#1b5c9e;text-decoration:underline">
+[1]</a> <a href="https://github.com/TencentAI4S/ori/tree/master/projects/oridtp" style="color:#1b5c9e;text-decoration:underline">
+[2]</a></p>
+<div style="background:#f7f4ee;border-left:3px solid #0d6f57;padding:12px 14px;margin:18px 0">
+<strong style="color:#0d6f57;font-size:12px;letter-spacing:0.7px">WHAT TO WATCH</strong>
+<p style="color:#1b2532;line-height:1.6;font-size:14px;margin:6px 0 0">Independent replication, all attempted designs, durability, off-target effects, exposure and toxicology before human testing. The accessible paper page is a subscription preview; this assessment
+ uses its abstract, figure captions and author repository—not a full-methods audit.</p>
+</div>
+<p style="margin:12px 0;color:#1b2532;font-size:15px;line-height:1.65"><strong style="color:#1b2532">Bottom line.</strong> A substantive preclinical advance, not evidence of a superior obesity or cancer treatment.</p>
+<div style="border-top:1px solid #ddd6c8;margin-top:18px;padding-top:12px"><a href="https://www.nature.com/articles/s41586-026-11338-1" style="display:block;color:#1b5c9e;font-size:13px;line-height:1.7;margin:4px 0;text-decoration:underline">[1] Nature: paper
+ and experimental summary ↗</a><a href="https://github.com/TencentAI4S/ori/tree/master/projects/oridtp" style="display:block;color:#1b5c9e;font-size:13px;line-height:1.7;margin:4px 0;text-decoration:underline">[2] Author code: ORIDTP ↗</a></div>
+</div>
+</td>
+</tr>
+<tr>
+<td class="pad" style="padding:0 24px 22px">
+<div style="background:#fffdf8;border:1px solid #ddd6c8;border-radius:10px;padding:20px">
+<span style="font-size:11px;font-weight:800;color:#8a5a0c;letter-spacing:1px">MARKET CONTEXT · PRIOR SESSION</span>
+<h3 style="color:#1b2532;font-size:19px;margin:12px 0">Why stocks moved on Wednesday, November 25</h3>
+<p style="margin:12px 0;color:#1b2532;font-size:15px;line-height:1.65">The S&amp;P 500 closed down 0.25% and Nasdaq down 0.62%, while the Dow gained 0.33% after a sharp intraday recovery. CNBC linked the pressure to the AI-stock
+ sell-off, persistent inflation and new tariff announcements. Core personal consumption expenditures inflation—the price measure excluding food and energy—was 3.3% year over year, slightly above expectations, reinforcing expectations of higher interest rates.
+ Analysis: expensive growth stocks are especially sensitive to financing costs and confidence in future profits, helping explain why technology lagged even as the Dow recovered. The closing moves were much smaller than the morning plunge; this was not a uniform
+ market collapse. These are public explanations, not insider information or investment advice.
+<a href="https://www.cnbc.com/2026/11/24/stock-market-today-live-updates-.html" style="color:#1b5c9e;text-decoration:underline">
+[M1]</a> <a href="https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-25-dow-sp-500-nasdaq-pce-inflation-data-091428237.html?revision=2" style="color:#1b5c9e;text-decoration:underline">
+[M2]</a></p>
+<div style="border-top:1px solid #ddd6c8;margin-top:18px;padding-top:12px"><a href="https://www.cnbc.com/2026/11/24/stock-market-today-live-updates-.html" style="display:block;color:#1b5c9e;font-size:13px;line-height:1.7;margin:4px 0;text-decoration:underline">[M1]
+ CNBC: final close and underlying drivers ↗</a><a href="https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-25-dow-sp-500-nasdaq-pce-inflation-data-091428237.html?revision=2" style="display:block;color:#1b5c9e;font-size:13px;line-height:1.7;margin:4px 0;text-decoration:underline">[M2]
+ Yahoo Finance: November 25 market wrap ↗</a></div>
+</div>
+</td>
+</tr>
+<tr>
+<td class="pad" style="padding:0 24px 20px">
+<div style="background:#fffdf8;border:1px solid #ddd6c8;border-top:4px solid #ddd6c8;border-radius:12px;padding:24px">
+<span style="display:inline-block;background:#f7f4ee;color:#4c596b;font-size:11px;letter-spacing:1px;font-weight:800;padding:7px 10px;border-radius:5px">#2 · BIOLOGY + EVALUATION</span>
+<h2 style="font-size:24px;line-height:1.25;color:#1b2532;margin:16px 0 9px">Better cell measurements can matter as much as a bigger model</h2>
+<p style="color:#4c596b;font-size:12px;line-height:1.5;margin:0 0 18px">November 26 · Peer-reviewed · Open access</p>
+<p style="margin:12px 0;color:#1b2532;font-size:15px;line-height:1.65"><strong style="color:#1b2532">What happened.</strong> A Nature Machine Intelligence study fits more than 2,000 models across gene-expression, sequence and imaging data. It finds a predictable
+ relationship between measurement noise and the biological information a model retains.
+<a href="https://www.nature.com/articles/s42256-026-01332-7" style="color:#1b5c9e;text-decoration:underline">
+[3]</a></p>
+<p style="margin:12px 0;color:#1b2532;font-size:15px;line-height:1.65"><strong style="color:#1b2532">Why it matters.</strong> For drug-response and virtual-cell research, collecting more noisy examples may not be the best investment. Analysis: model selection
+ and experimental measurement quality should be evaluated together.</p>
+<p style="margin:12px 0;color:#1b2532;font-size:15px;line-height:1.65"><strong style="color:#1b2532">Under the hood.</strong> The researchers assess learned representations against biological signals hidden during training, rather than comparing incompatible
+ training losses. In their transcriptomic tests, transformers were more noise-tolerant but had lower ceiling performance than variational autoencoders—models that compress and reconstruct data. This is task- and dataset-dependent, not a verdict against all
+ biological foundation models. <a href="https://www.nature.com/articles/s42256-026-01332-7" style="color:#1b5c9e;text-decoration:underline">
+[3]</a></p>
+<div style="background:#f7f4ee;border-left:3px solid #ddd6c8;padding:12px 14px;margin:18px 0">
+<strong style="color:#4c596b;font-size:12px;letter-spacing:0.7px">WHAT TO WATCH</strong>
+<p style="color:#1b2532;line-height:1.6;font-size:14px;margin:6px 0 0">Independent cross-laboratory replication and prospective tests of whether the framework actually improves experimental-budget decisions.</p>
+</div>
+<p style="margin:12px 0;color:#1b2532;font-size:15px;line-height:1.65"><strong style="color:#1b2532">Bottom line.</strong> Optimize usable biological information, not just cell counts or parameter counts.</p>
+<div style="border-top:1px solid #ddd6c8;margin-top:18px;padding-top:12px"><a href="https://www.nature.com/articles/s42256-026-01332-7" style="display:block;color:#1b5c9e;font-size:13px;line-height:1.7;margin:4px 0;text-decoration:underline">[3] Open paper:
+ measurement-noise scaling ↗</a></div>
+</div>
+</td>
+</tr>
+<tr>
+<td class="pad" style="padding:0 24px 20px">
+<div style="background:#fffdf8;border:1px solid #ddd6c8;border-top:4px solid #1b5c9e;border-radius:12px;padding:24px">
+<span style="display:inline-block;background:#f7f4ee;color:#8a5a0c;font-size:11px;letter-spacing:1px;font-weight:800;padding:7px 10px;border-radius:5px">#3 · INSIDER WARNING + GOVERNANCE</span>
+<h2 style="font-size:24px;line-height:1.25;color:#1b2532;margin:16px 0 9px">Amodei distinguishes automating tasks from handing over authority</h2>
+<p style="color:#4c596b;font-size:12px;line-height:1.5;margin:0 0 18px">November 25 · Primary executive statement · Material follow-up</p>
+<p style="margin:12px 0;color:#1b2532;font-size:15px;line-height:1.65"><strong style="color:#1b2532">What happened.</strong> Anthropic CEO Dario Amodei rejects the suggestion that he supports handing governance to AI. He separately warns that autonomous development
+ of successor AI systems could outpace human control, and says limits may be needed.
+<a href="https://x.com/DarioAmodei/status/2125656399392690605" style="color:#1b5c9e;text-decoration:underline">
+[4]</a></p>
+<p style="margin:12px 0;color:#1b2532;font-size:15px;line-height:1.65"><strong style="color:#1b2532">Why it matters.</strong> This is a substantive new response in the human-control debate—not a new resignation, an agreed industry pause or evidence of a new
+ escape. His distinction matters for science agents: proposing a cancer-drug experiment is different from having authority to execute it.</p>
+<p style="margin:12px 0;color:#1b2532;font-size:15px;line-height:1.65"><strong style="color:#1b2532">Under the hood.</strong> He says fully autonomous successor-model development without meaningful human supervision or understanding is not expected to be safe,
+ reiterating Anthropic’s earlier position. He also cautions that AI-generated safety research itself may be untrustworthy. These are executive judgments and commitments, not independently demonstrated safeguards.
+<a href="https://x.com/DarioAmodei/status/2125656399392690605" style="color:#1b5c9e;text-decoration:underline">
+[4]</a></p>
+<div style="background:#f7f4ee;border-left:3px solid #1b5c9e;padding:12px 14px;margin:18px 0">
+<strong style="color:#8a5a0c;font-size:12px;letter-spacing:0.7px">WHAT TO WATCH</strong>
+<p style="color:#1b2532;line-height:1.6;font-size:14px;margin:6px 0 0">Operational definitions of meaningful review, protected independent evaluators, enforceable stop thresholds and evidence that limits change research decisions.</p>
+</div>
+<p style="margin:12px 0;color:#1b2532;font-size:15px;line-height:1.65"><strong style="color:#1b2532">Bottom line.</strong> The test is who can authorize, inspect and stop the work—not which company uses the strongest human-control slogan.</p>
+<div style="border-top:1px solid #ddd6c8;margin-top:18px;padding-top:12px"><a href="https://x.com/DarioAmodei/status/2125656399392690605" style="display:block;color:#1b5c9e;font-size:13px;line-height:1.7;margin:4px 0;text-decoration:underline">[4] Amodei: complete
+ primary statement ↗</a></div>
+</div>
+</td>
+</tr>
+<tr>
+<td class="pad" style="padding:0 24px 20px">
+<div style="background:#fffdf8;border:1px solid #ddd6c8;border-top:4px solid #ddd6c8;border-radius:12px;padding:24px">
+<span style="display:inline-block;background:#f7f4ee;color:#4c596b;font-size:11px;letter-spacing:1px;font-weight:800;padding:7px 10px;border-radius:5px">#4 · SAFETY POLICY</span>
+<h2 style="font-size:24px;line-height:1.25;color:#1b2532;margin:16px 0 9px">Three policy moves—with three different legal statuses</h2>
+<p style="color:#4c596b;font-size:12px;line-height:1.5;margin:0 0 18px">November 24–25 · Official government and parliamentary records</p>
+<p style="margin:12px 0;color:#1b2532;font-size:15px;line-height:1.65"><strong style="color:#1b2532">What happened.</strong> Australia: Parliament passed the Digital Duty of Care bill on November 25. The government says it covers AI chatbots and other online
+ services, takes effect in 12 months, and permits penalties up to 5% of global turnover or A$109.2 million, whichever is greater.
+<a href="https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law" style="color:#1b5c9e;text-decoration:underline">
+[5]</a> <a href="https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7553" style="color:#1b5c9e;text-decoration:underline">
+[6]</a> New York: the governor signed a five-year moratorium on manufacturing, distributing and selling covered internet-connected chatbot toys on November 24; it begins 90 days after signing, not this holiday season.
+<a href="https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot" style="color:#1b5c9e;text-decoration:underline">
+[7]</a> Britain: the Commons advanced the cyber-resilience bill’s AI-loss-of-control provisions on November 24, but the bill remains in final parliamentary stages—not enacted.
+<a href="https://hansard.parliament.uk/commons/2026-11-24/debates/9696CEE9-A8C3-449D-9B15-89FA9F00CF8E/CyberSecurityAndResilience(NetworkAndInformationSystems)Bill" style="color:#1b5c9e;text-decoration:underline">
+[8]</a> <a href="https://bills.parliament.uk/bills/4035/stages" style="color:#1b5c9e;text-decoration:underline">
+[9]</a></p>
+<p style="margin:12px 0;color:#1b2532;font-size:15px;line-height:1.65"><strong style="color:#1b2532">Why it matters.</strong> These reach product design and operational accountability, not just voluntary model-safety statements. They are not a single global
+ AI ban.</p>
+<p style="margin:12px 0;color:#1b2532;font-size:15px;line-height:1.65"><strong style="color:#1b2532">Under the hood.</strong> Australia shifts responsibility toward preventing harm before it occurs; the U.S. government has raised speech concerns. New York restricts
+ a specific product category. Britain’s provisions would enable regulations on investigating AI-related loss of control affecting relevant systems; key details still depend on regulations.
+<a href="https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law" style="color:#1b5c9e;text-decoration:underline">
+[5]</a> <a href="https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot" style="color:#1b5c9e;text-decoration:underline">
+[7]</a> <a href="https://au.usembassy.gov/u-s-government-response-to-the-australian-consultation-on-the-online-safety-amendment-digital-duty-of-care-bill-2026/" style="color:#1b5c9e;text-decoration:underline">
+[10]</a> <a href="https://publications.parliament.uk/pa/bills/cbill/59-02/0175/en/260175en.pdf" style="color:#1b5c9e;text-decoration:underline">
+[11]</a></p>
+<div style="background:#f7f4ee;border-left:3px solid #ddd6c8;padding:12px 14px;margin:18px 0">
+<strong style="color:#4c596b;font-size:12px;letter-spacing:0.7px">WHAT TO WATCH</strong>
+<p style="color:#1b2532;line-height:1.6;font-size:14px;margin:6px 0 0">Australia’s implementation and scope; New York’s covered-product interpretation; Britain’s remaining parliamentary decisions and eventual regulations. Do not treat passage, signing and commencement
+ as interchangeable.</p>
+</div>
+<p style="margin:12px 0;color:#1b2532;font-size:15px;line-height:1.65"><strong style="color:#1b2532">Bottom line.</strong> Real deployment consequences are emerging, but jurisdiction, coverage and start date determine what actually changes.</p>
+<div style="border-top:1px solid #ddd6c8;margin-top:18px;padding-top:12px"><a href="https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law" style="display:block;color:#1b5c9e;font-size:13px;line-height:1.7;margin:4px 0;text-decoration:underline">[5]
+ Australia: minister’s passage announcement ↗</a><a href="https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7553" style="display:block;color:#1b5c9e;font-size:13px;line-height:1.7;margin:4px 0;text-decoration:underline">[6]
+ Australia: parliamentary passage record ↗</a><a href="https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot" style="display:block;color:#1b5c9e;font-size:13px;line-height:1.7;margin:4px 0;text-decoration:underline">[7]
+ New York: signed chatbot-toy moratorium ↗</a><a href="https://hansard.parliament.uk/commons/2026-11-24/debates/9696CEE9-A8C3-449D-9B15-89FA9F00CF8E/CyberSecurityAndResilience(NetworkAndInformationSystems)Bill" style="display:block;color:#1b5c9e;font-size:13px;line-height:1.7;margin:4px 0;text-decoration:underline">[8]
+ UK: Commons debate and votes ↗</a><a href="https://bills.parliament.uk/bills/4035/stages" style="display:block;color:#1b5c9e;font-size:13px;line-height:1.7;margin:4px 0;text-decoration:underline">[9] UK: current bill stages ↗</a><a href="https://au.usembassy.gov/u-s-government-response-to-the-australian-consultation-on-the-online-safety-amendment-digital-duty-of-care-bill-2026/" style="display:block;color:#1b5c9e;font-size:13px;line-height:1.7;margin:4px 0;text-decoration:underline">[10]
+ U.S. government: Australian proposal concerns ↗</a><a href="https://publications.parliament.uk/pa/bills/cbill/59-02/0175/en/260175en.pdf" style="display:block;color:#1b5c9e;font-size:13px;line-height:1.7;margin:4px 0;text-decoration:underline">[11] UK: explanatory
+ notes on Lords amendment 33 ↗</a></div>
+</div>
+</td>
+</tr>
+<tr>
+<td class="pad" style="padding:0 24px 20px">
+<div style="background:#fffdf8;border:1px solid #ddd6c8;border-top:4px solid #ddd6c8;border-radius:12px;padding:24px">
+<span style="display:inline-block;background:#f7f4ee;color:#1b5c9e;font-size:11px;letter-spacing:1px;font-weight:800;padding:7px 10px;border-radius:5px">#5 · AI + COMPUTER SCIENCE</span>
+<h2 style="font-size:24px;line-height:1.25;color:#1b2532;margin:16px 0 9px">A major matrix-multiplication claim—still research evidence, not a settled result</h2>
+<p style="color:#4c596b;font-size:12px;line-height:1.5;margin:0 0 18px">November 24 manuscript · Newly covered · Unreviewed claim</p>
+<p style="margin:12px 0;color:#1b2532;font-size:15px;line-height:1.65"><strong style="color:#1b2532">What happened.</strong> OpenAI’s math repository claims the matrix-multiplication exponent is exactly 9/4. In plain language, that would pin down how the required
+ arithmetic grows as square matrices get larger. The new manuscript claims a matching lower bound, not merely a faster implementation.
+<a href="https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026" style="color:#1b5c9e;text-decoration:underline">
+[12]</a></p>
+<p style="margin:12px 0;color:#1b2532;font-size:15px;line-height:1.65"><strong style="color:#1b2532">Why it matters.</strong> If validated, it would be a fundamental theoretical result relevant to the mathematics underlying AI computation. It does not mean
+ current GPUs or applications suddenly run faster.</p>
+<p style="margin:12px 0;color:#1b2532;font-size:15px;line-height:1.65"><strong style="color:#1b2532">Under the hood.</strong> The repository distinguishes the paper’s broader circuit claim from Lean formalization for division-free circuits computing formal
+ polynomial identities. Lean is a proof-checking language; checking formal code still leaves the correspondence to the intended mathematical statement to audit. OpenAI explicitly describes the collection as raw research data at different verification stages.
+ I have not rebuilt these proofs. <a href="https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026" style="color:#1b5c9e;text-decoration:underline">
+[12]</a> <a href="https://github.com/openai/math/blob/main/lean/docs/107.md" style="color:#1b5c9e;text-decoration:underline">
+[13]</a> <a href="https://github.com/openai/math" style="color:#1b5c9e;text-decoration:underline">
+[14]</a></p>
+<div style="background:#f7f4ee;border-left:3px solid #ddd6c8;padding:12px 14px;margin:18px 0">
+<strong style="color:#1b5c9e;font-size:12px;letter-spacing:0.7px">WHAT TO WATCH</strong>
+<p style="color:#1b2532;line-height:1.6;font-size:14px;margin:6px 0 0">Independent proof replays, statement-and-assumption audits, the treatment of division and field arithmetic, and named expert assessment.</p>
+</div>
+<p style="margin:12px 0;color:#1b2532;font-size:15px;line-height:1.65"><strong style="color:#1b2532">Bottom line.</strong> A potentially major discovery claim; do not promote it to an established theorem or a deployment-speed promise yet.</p>
+<div style="border-top:1px solid #ddd6c8;margin-top:18px;padding-top:12px"><a href="https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026" style="display:block;color:#1b5c9e;font-size:13px;line-height:1.7;margin:4px 0;text-decoration:underline">[12]
+ OpenAI: manuscript and claim ↗</a><a href="https://github.com/openai/math/blob/main/lean/docs/107.md" style="display:block;color:#1b5c9e;font-size:13px;line-height:1.7;margin:4px 0;text-decoration:underline">[13] Exact scope of the Lean formalization ↗</a><a href="https://github.com/openai/math" style="display:block;color:#1b5c9e;font-size:13px;line-height:1.7;margin:4px 0;text-decoration:underline">[14]
+ Repository: verification caveats ↗</a></div>
+</div>
+</td>
+</tr>
+<tr>
+<td class="pad" style="padding:4px 24px 26px">
+<h2 style="color:#1b2532;font-size:22px">Rapid signals</h2>
+<div style="border-top:1px solid #ddd6c8;padding:16px 0">
+<h3 style="color:#0d6f57;font-size:18px;line-height:1.4;margin:0 0 8px">Drug-research workflow: chemistry tools beat guessing from a spectrum</h3>
+<p style="margin:12px 0;color:#1b2532;font-size:15px;line-height:1.65">Google’s November 25 Mass Spec Skills release links an agent to established tools for identifying molecules from their fragment masses. Google reports
+ about 97% exact identification on 100 library-backed benchmark spectra with skills, including a lightweight model. This is retrieval and verification under its test conditions—not 97% identification of genuinely unknown molecules. The source notes unresolved
+ mirror-image/closely related structures, a one-hour timeout and exclusion of transient infrastructure errors. Watch independently held-out compounds and prospective unknown-sample confirmation.
+<a href="https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/" style="color:#1b5c9e;text-decoration:underline">
+[R1]</a></p>
+<div style="border-top:1px solid #ddd6c8;margin-top:18px;padding-top:12px"><a href="https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/" style="display:block;color:#1b5c9e;font-size:13px;line-height:1.7;margin:4px 0;text-decoration:underline">[R1]
+ Google DeepMind: benchmark, workflow and limits ↗</a></div>
+</div>
+<div style="border-top:1px solid #ddd6c8;padding:16px 0">
+<h3 style="color:#0d6f57;font-size:18px;line-height:1.4;margin:0 0 8px">External check on the self-improvement narrative</h3>
+<p style="margin:12px 0;color:#1b2532;font-size:15px;line-height:1.65">New since our November 23 coverage of OpenAI’s proposal: METR’s November 24 analysis says the published code-prediction loss fell roughly seven times
+ faster in 2026, but METR has no consensus on what that predicts about useful capabilities. It asks for unrelated held-out datasets, actual training dates and compute/labour spending to distinguish genuine acceleration from overfitting, timing or resource changes.
+ A steep chart alone does not establish autonomous self-improvement. <a href="https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/" style="color:#1b5c9e;text-decoration:underline">
+[R2]</a></p>
+<div style="border-top:1px solid #ddd6c8;margin-top:18px;padding-top:12px"><a href="https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/" style="display:block;color:#1b5c9e;font-size:13px;line-height:1.7;margin:4px 0;text-decoration:underline">[R2]
+ METR: interpretation and missing evidence ↗</a></div>
+</div>
+</td>
+</tr>
+<tr>
+<td class="pad" style="padding:24px;background:#f7f4ee;border-top:1px solid #ddd6c8">
+<p style="font-size:12px;line-height:1.7;color:#4c596b;margin:0 0 18px">Evidence note: Facts, author/vendor claims and editorial analysis are distinguished above. Experimental or computational results are not clinical treatment recommendations. Older items
+ are included only as labeled catch-ups or material updates.</p>
+
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+
+
+<section class="fb" id="feedback" data-edition="2026-11-26">
+  <h2>Reader feedback</h2>
+  <p class="fb-lead">Share a question, a correction or a suggestion for future coverage. Comments are public. Email addresses are optional and are not displayed.</p>
+  <div class="fb-chips">
+    <button type="button" class="chip" data-fb="Question:">Question</button>
+    <button type="button" class="chip" data-fb="Correction:">Correction</button>
+    <button type="button" class="chip" data-fb="Suggested topic:">Suggest a topic</button>
+  </div>
+  <form id="fbf" novalidate>
+    <textarea id="fb-msg" name="message" rows="3" maxlength="1500" required placeholder="Your feedback…" aria-label="Your feedback"></textarea>
+    <div class="fb-row">
+      <input id="fb-name" name="name" maxlength="80" placeholder="Name (optional)" autocomplete="name" aria-label="Name (optional)">
+      <input id="fb-email" name="email" type="email" maxlength="120" placeholder="Email (optional)" autocomplete="email" aria-label="Email (optional)">
+    </div>
+    <input class="fb-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="fb-actions">
+      <button type="submit" id="fb-submit">Post comment</button>
+      <span id="fb-status" role="status" aria-live="polite"></span>
+    </div>
+  </form>
+  <div class="fb-list-wrap" id="fb-list-wrap" hidden>
+    <h3>Comments</h3>
+    <div id="fb-list"></div>
+  </div>
+</section>
+<script>
+(function(){
+  var f=document.getElementById('fbf'); if(!f) return;
+  var msg=document.getElementById('fb-msg'), nm=document.getElementById('fb-name'), em=document.getElementById('fb-email');
+  var st=document.getElementById('fb-status'), sb=document.getElementById('fb-submit'), sec=document.getElementById('feedback');
+  var edition=sec.getAttribute('data-edition')||'2026-11-26';
+  Array.prototype.forEach.call(document.querySelectorAll('.fb .chip'), function(b){
+    b.addEventListener('click', function(){
+      var t=b.getAttribute('data-fb')||'';
+      msg.value = t + ' ' + msg.value.replace(/^(Question|Correction|Suggested topic): */i, '').trim();
+      msg.focus();
+    });
+  });
+  function say(text, cls){ st.textContent=text; st.className=cls||''; }
+  function loadFb(){
+    fetch('feedback.php?edition=' + encodeURIComponent(edition)).then(function(r){ return r.json(); }).then(function(j){
+      if(!j || !j.ok || !j.items || !j.items.length) return;
+      var wrap=document.getElementById('fb-list-wrap'), list=document.getElementById('fb-list');
+      if(!wrap || !list) return;
+      list.textContent='';
+      j.items.forEach(function(it){
+        var item=document.createElement('div'); item.className='fb-item';
+        var meta=document.createElement('div'); meta.className='fb-meta';
+        var when=''; try{ when=new Date(it.time).toLocaleDateString(); }catch(e){}
+        meta.textContent=(it.name ? it.name : 'Anonymous') + (when ? ' · ' + when : '');
+        var body=document.createElement('div'); body.className='fb-text'; body.textContent=it.message || '';
+        item.appendChild(meta); item.appendChild(body); list.appendChild(item);
+      });
+      wrap.hidden=false;
+    }).catch(function(){});
+  }
+  loadFb();
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var text=msg.value.trim();
+    if(!text){ say('Please write a short note first.', 'err'); msg.focus(); return; }
+    sb.disabled=true; say('Sending…','');
+    fetch('feedback.php', {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({edition:edition, name:nm.value.trim(), email:em.value.trim(), message:text, website:f.website.value})})
+    .then(function(r){ return r.json().catch(function(){ return {ok:false}; }); })
+    .then(function(j){
+      sb.disabled=false;
+      if(j && j.ok){ say('Thank you — your feedback was posted.', 'ok'); f.reset(); loadFb(); }
+      else { say('Sorry, sending failed. ', 'err'); var a=document.createElement('a');
+        a.href='mailto:hxu@umassd.edu?subject=Feedback on AI &amp; Drug Discovery briefing (2026-11-26)&body='+encodeURIComponent(text);
+        a.textContent='Send it by email instead'; st.appendChild(a); }
+    })
+    .catch(function(){ sb.disabled=false; say('Sorry, sending failed. ', 'err'); });
+  });
+})();
+</script>
+
+</div>
+<div class="sitefoot"><span>AI &amp; Drug Discovery · Thursday, November 26, 2026</span><span><a href="index.html">All editions →</a></span></div><a class="totop" href="#" aria-label="Back to top" title="Back to top">↑</a>
+<script>(function(){var b=document.getElementById("rp"),t=document.querySelector(".totop");function u(){var d=document.documentElement,m=(d.scrollHeight-d.clientHeight)||1,p=Math.min(1,Math.max(0,d.scrollTop/m));if(b)b.style.width=(p*100).toFixed(2)+"%";if(t)t.classList.toggle("show",d.scrollTop>600);}addEventListener("scroll",u,{passive:true});addEventListener("resize",u);u();if(t)t.addEventListener("click",function(e){e.preventDefault();window.scrollTo(0,0);});})();</script>
+</body>
+</html>

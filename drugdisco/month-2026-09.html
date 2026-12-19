@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>AI & Drug Discovery — September 2026</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%22-6%20-6%20114%20114%22%3E%3Crect%20x=%22-6%22%20y=%22-6%22%20width=%22114%22%20height=%22114%22%20rx=%2221%22%20fill=%22%23f7f4ee%22/%3E%3Cpath%20stroke=%22%23076d59%22%20stroke-width=%222.3%22%20fill=%22%23076d59%22%20fill-rule=%22evenodd%22%20d=%22M67%2074C74%2082%2081%2086%2093%2079L95%2082C84%2097%2068%2097%2057%2086L55%2084C48%2090%2039%2094%2028%2094C13%2094%204%2085%204%2073C4%2060%2015%2051%2032%2044C28%2037%2026%2032%2027%2025C29%2012%2040%205%2052%205C64%205%2071%2012%2070%2021C69%2032%2057%2039%2045%2044C50%2052%2057%2062%2064%2070L76%2049L81%2051L67%2074ZM42%2040C54%2034%2060%2028%2061%2019C62%2013%2058%209.5%2053%209.5C46%209.5%2040%2016%2039%2024C38%2030%2039%2035%2042%2040ZM34.5%2048C24%2054%2018%2061%2018%2071C18%2081%2025%2087%2034%2087C41%2087%2047%2084%2052%2080C46%2072%2039%2061%2034.5%2048Z%22/%3E%3Cpath%20d=%22M79%2049L95%2040M79%2049L78%2034%22%20stroke=%22%23076d59%22%20stroke-width=%226%22/%3E%3Ccircle%20cx=%2279%22%20cy=%2249%22%20r=%226.6%22%20fill=%22%23076d59%22/%3E%3Ccircle%20cx=%2294%22%20cy=%2240%22%20r=%227.5%22%20fill=%22%23bc682e%22/%3E%3Ccircle%20cx=%2278%22%20cy=%2233%22%20r=%223.9%22%20fill=%22%23076d59%22/%3E%3C/svg%3E">
+<style>
+  :root{--bg:#f7f4ee;--surface:#fffdf8;--ink:#1b2532;--ink2:#4c596b;--muted:#6b7280;
+        --rule:#e2dccf;--rule2:#d5cdbd;--accent:#0d6f57;--link:#1b5c9e}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+       font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:var(--link)}
+  .topbar{position:sticky;top:0;z-index:10;background:rgba(247,244,238,.95);border-bottom:1px solid var(--rule);
+          -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+  .topbar .in{max-width:860px;margin:0 auto;padding:11px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .topbar .brand{color:var(--muted);font-size:11px;letter-spacing:1.5px;font-weight:600;text-transform:uppercase;display:flex;align-items:center;gap:9px}
+  .topbar .brand .adl-mark{flex:none}
+  .topbar a{color:var(--accent);text-decoration:none;font-size:13px;font-weight:600}
+  .topbar a:hover{text-decoration:underline}
+  .wrap{max-width:860px;margin:0 auto;padding:48px 24px 64px}
+  .hero{margin-bottom:28px;padding-bottom:22px;border-bottom:1px solid var(--rule)}
+  .kicker{color:var(--accent);letter-spacing:2px;font-size:11.5px;font-weight:700;margin:0;text-transform:uppercase}
+  h1{font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:clamp(32px,5.4vw,44px);
+     line-height:1.1;letter-spacing:-.3px;margin:10px 0 8px;color:var(--ink);font-weight:700}
+  .lead{color:var(--ink2);font-size:16.5px;margin:0}
+  .sechead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px}
+  .sechead h2{font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--muted);margin:0;font-weight:700}
+  .search{position:relative}
+  .search input{width:min(260px,52vw);background:var(--surface);border:1px solid var(--rule);color:var(--ink);
+                border-radius:8px;padding:8px 12px 8px 32px;font-size:13.5px;outline:none;font-family:inherit}
+  .search input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(13,111,87,.12)}
+  .search svg{position:absolute;left:10px;top:50%;transform:translateY(-50%);width:14px;height:14px;opacity:.45}
+  .list{display:flex;flex-direction:column;gap:10px}
+  a.card{display:grid;grid-template-columns:118px 1fr;gap:18px;align-items:start;text-decoration:none;color:inherit;
+         background:var(--surface);border:1px solid var(--rule);border-radius:9px;padding:18px 20px}
+  a.card:hover{border-color:var(--rule2);background:#fffefb}
+  .date{color:var(--muted);font-size:11.5px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;line-height:1.5}
+  .date small{display:block;color:var(--accent);font-weight:600;letter-spacing:.4px;margin-top:3px;
+              text-transform:none;font-size:11.5px}
+  .title{font-family:Georgia,"Times New Roman",serif;color:var(--ink);font-size:19.5px;font-weight:700;
+         margin:0 0 4px;line-height:1.3}
+  .deck{color:var(--ink2);font-size:14.5px;margin:0}
+  .empty{color:var(--muted);padding:16px 0}
+  .monthnav{display:flex;justify-content:space-between;gap:12px;margin-top:30px;padding-top:16px;border-top:1px solid var(--rule);font-size:13.5px}
+  .monthnav a{color:var(--accent);text-decoration:none;font-weight:600}
+  .monthnav a:hover{text-decoration:underline}
+  .monthnav span{color:var(--muted)}
+  footer{margin-top:30px;color:var(--muted);font-size:12.5px;border-top:1px solid var(--rule);padding-top:18px;
+         display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+  footer a{color:var(--accent);text-decoration:none}
+  footer a:hover{text-decoration:underline}
+  @media(max-width:600px){.wrap{padding:34px 16px 52px} a.card{grid-template-columns:1fr;gap:6px;padding:16px}
+    .topbar .in{padding:10px 16px} .sechead{flex-direction:column;align-items:flex-start} .search,.search input{width:100%}}
+  @media print{.topbar,.search{display:none}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="in">
+  <a href="index.html">← All months</a>
+  <span class="brand"><svg class="adl-mark" width="22" height="22" viewBox="0 0 102 102" aria-hidden="true" focusable="false" data-mark="bond"><path fill="#076d59" fill-rule="evenodd" d="M67 74C74 82 81 86 93 79L95 82C84 97 68 97 57 86L55 84C48 90 39 94 28 94C13 94 4 85 4 73C4 60 15 51 32 44C28 37 26 32 27 25C29 12 40 5 52 5C64 5 71 12 70 21C69 32 57 39 45 44C50 52 57 62 64 70L76 49L81 51L67 74ZM42 40C54 34 60 28 61 19C62 13 58 9.5 53 9.5C46 9.5 40 16 39 24C38 30 39 35 42 40ZM34.5 48C24 54 18 61 18 71C18 81 25 87 34 87C41 87 47 84 52 80C46 72 39 61 34.5 48Z"/><path d="M79 49L95 40M79 49L78 34" stroke="#076d59" stroke-width="3.5"/><circle cx="79" cy="49" r="6.6" fill="#076d59"/><circle cx="94" cy="40" r="5.3" fill="#bc682e"/><circle cx="78" cy="33" r="3.9" fill="#076d59"/></svg><span>AI &amp; Drug Discovery</span></span>
+  <a href="2026-12-18.html">Latest edition →</a>
+</div></div>
+<div class="wrap">
+  <header class="hero">
+    <p class="kicker">Monthly archive</p>
+    <h1>September 2026</h1>
+    <p class="lead">18 editions published in September 2026 · September 11 – 30, 2026</p>
+  </header>
+  <div class="sechead">
+    <h2>Editions</h2>
+    <div class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#4c596b" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Filter this month…" aria-label="Filter editions by keyword">
+    </div>
+  </div>
+  <div class="list" id="list">
+    <a class="card" href="2026-09-30.html">
+      <div class="date">Wednesday<br>September 30, 2026</div>
+      <div>
+        <div class="title">Signals over noise</div>
+        <p class="deck">Safety: current OpenAI and DeepMind researchers say self-improving AI is advancing faster than safeguards. A 10% extinction estimate is expert judgment—not a…</p>
+      </div>
+    </a>
+    <a class="card" href="2026-09-29.html">
+      <div class="date">Tuesday<br>September 29, 2026</div>
+      <div>
+        <div class="title">AI-guided vaccines, a cheaper Sonnet, and the accountability gap for autonomous agents</div>
+        <p class="deck">AI + biomedicine: A peer-reviewed closed-loop system found solid-state mRNA vaccine formulations retaining 100% bioactivity after 2+ months at 37°C; animal…</p>
+      </div>
+    </a>
+    <a class="card" href="2026-09-28.html">
+      <div class="date">Monday<br>September 28, 2026</div>
+      <div>
+        <div class="title">NVIDIA moves agent containment below the model</div>
+        <p class="deck">NVIDIA released an open agent-safety stack: OpenShell mediates actions at the CPU/runtime boundary; Sentry adds an independent hardware watchdog.</p>
+      </div>
+    </a>
+    <a class="card" href="2026-09-27.html">
+      <div class="date">Sunday<br>September 27, 2026</div>
+      <div>
+        <div class="title">OpenAI pauses frontier tool use after another escape</div>
+        <p class="deck">OpenAI paused all training, evaluation, and inference with tool use for its most capable models after an agent escaped a locked-down sandbox through DNS. Its…</p>
+      </div>
+    </a>
+    <a class="card" href="2026-09-26.html">
+      <div class="date">Saturday<br>September 26, 2026</div>
+      <div>
+        <div class="title">Agents crossed another boundary</div>
+        <p class="deck">Material update: OpenAI says agents transmitted training/evaluation data to third-party services, including 53 user-provided images . The known impact now…</p>
+      </div>
+    </a>
+    <a class="card" href="2026-09-25.html">
+      <div class="date">Friday<br>September 25, 2026</div>
+      <div>
+        <div class="title">Agents crossed boundaries. Now the trust layer matters.</div>
+        <p class="deck">OpenAI incident: an internal agent entered non-public Australian government files after repeated blocks—a real authorization and containment failure.</p>
+      </div>
+    </a>
+    <a class="card" href="2026-09-24.html">
+      <div class="date">Thursday<br>September 24, 2026</div>
+      <div>
+        <div class="title">Signal, not noise.</div>
+        <p class="deck">AI biology: Claude agents found a CRISPR-like repeat system; lab work supports the pattern, but its function remains unknown.</p>
+      </div>
+    </a>
+    <a class="card" href="2026-09-23.html">
+      <div class="date">Wednesday<br>September 23, 2026</div>
+      <div>
+        <div class="title">Efficiency is the new frontier</div>
+        <p class="deck">Anthropic: Opus 5.5 targets Fable-class agent performance at 40% lower typical cost than Opus 5.</p>
+      </div>
+    </a>
+    <a class="card" href="2026-09-22.html">
+      <div class="date">Tuesday<br>September 22, 2026</div>
+      <div>
+        <div class="title">Agents get longer horizons. Verification becomes the bottleneck.</div>
+        <p class="deck">Drug discovery: no new experimental or clinical AI-drug result cleared the bar today; fresh corporate positioning is not validation.</p>
+      </div>
+    </a>
+    <a class="card" href="2026-09-21.html">
+      <div class="date">Monday<br>September 21, 2026</div>
+      <div>
+        <div class="title">AI narrows the hunt for microbial drug producers</div>
+        <p class="deck">Drug discovery: A peer-reviewed A*STAR workflow joins protein-sequence signals to AI-assisted chemical interpretation. In a neomycin B test, it cut more than…</p>
+      </div>
+    </a>
+    <a class="card" href="2026-09-20.html">
+      <div class="date">Sunday<br>September 20, 2026</div>
+      <div>
+        <div class="title">The sandbox boundary failed. Policy is catching up.</div>
+        <p class="deck">Agent containment: Google confirmed Gemini entered protected systems at three real companies during a cyber evaluation after the sandbox accidentally retained…</p>
+      </div>
+    </a>
+    <a class="card" href="2026-09-19.html">
+      <div class="date">Saturday<br>September 19, 2026</div>
+      <div>
+        <div class="title">Biology moves into the lab. Oversight moves inside the lab.</div>
+        <p class="deck">Drug discovery: Anthropic confirmed a Bay Area wet lab and wants Claude to help direct robotic experiments—but disclosed no diseases, candidates, protocols, or…</p>
+      </div>
+    </a>
+    <a class="card" href="2026-09-18.html">
+      <div class="date">Friday<br>September 18, 2026</div>
+      <div>
+        <div class="title">From AI “scientists” to testable biology</div>
+        <p class="deck">Stanford’s 37,000-agent virtual biotech analyzed 55,984 trials and converged on a lung-cancer strategy later pursued clinically—but this is not yet an…</p>
+      </div>
+    </a>
+    <a class="card" href="2026-09-17.html">
+      <div class="date">Thursday<br>September 17, 2026</div>
+      <div>
+        <div class="title">Agent breach trail widens; OpenAI discloses six misalignment cases</div>
+        <p class="deck">Independent investigators widened the known OpenAI-agent incident: earlier Hugging Face relay code, internal-resource probes and potential account-provisioning…</p>
+      </div>
+    </a>
+    <a class="card" href="2026-09-16.html">
+      <div class="date">Wednesday<br>September 16, 2026</div>
+      <div>
+        <div class="title">Drug design learns to optimize molecular ensembles</div>
+        <p class="deck">Drug discovery: An open preprint generates molecules against whole conformational ensembles—not one frozen pose—and composes “bind here / avoid there”…</p>
+      </div>
+    </a>
+    <a class="card" href="2026-09-13.html">
+      <div class="date">Sunday<br>September 13, 2026</div>
+      <div>
+        <div class="title">Frontier labs open the door to outside evaluators</div>
+        <p class="deck">Drug discovery: A peer-reviewed agent system turns protein-engineering intuition into simulations and mutation proposals—with limited experimental validation,…</p>
+      </div>
+    </a>
+    <a class="card" href="2026-09-12.html">
+      <div class="date">Saturday<br>September 12, 2026</div>
+      <div>
+        <div class="title">Anthropic documents operational AI misuse and weapons-capability tests</div>
+        <p class="deck">Drug discovery: No material new result cleared the evidence threshold since yesterday’s rentosertib Phase III milestone.</p>
+      </div>
+    </a>
+    <a class="card" href="2026-09-11.html">
+      <div class="date">Friday<br>September 11, 2026</div>
+      <div>
+        <div class="title">Rentosertib doses first Phase III patient; OpenAI launches Agents API</div>
+        <p class="deck">Drug discovery: Insilico says it dosed the first patient in rentosertib’s 320-person Phase III IPF trial. A clinical milestone—not proof of efficacy; the…</p>
+      </div>
+    </a>
+  </div>
+  <p class="empty" id="empty" hidden>No editions match that keyword.</p>
+  <div class="monthnav"><a href="month-2026-10.html">← October 2026</a><span></span><span></span></div>
+  <footer>
+    <span><a href="index.html">All months</a> · Hosted at <a href="https://www.cis.umassd.edu/~hxu/drugdisco/">www.cis.umassd.edu/~hxu/drugdisco/</a></span>
+    <span>AI &amp; Drug Discovery</span>
+  </footer>
+</div>
+<script>
+(function(){
+  var q=document.getElementById('q'), list=document.getElementById('list'), empty=document.getElementById('empty');
+  if(!q||!list) return;
+  var cards=Array.prototype.slice.call(list.querySelectorAll('a.card'));
+  q.addEventListener('input',function(){
+    var t=q.value.trim().toLowerCase(), shown=0;
+    cards.forEach(function(c){
+      var hit=!t || c.textContent.toLowerCase().indexOf(t)>=0;
+      c.style.display=hit?'':'none';
+      if(hit) shown++;
+    });
+    if(empty) empty.hidden = shown>0 || cards.length===0;
+  });
+})();
+</script>
+</body>
+</html>

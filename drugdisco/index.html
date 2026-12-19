@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Haiping Xu's AI & Drug Discovery briefing archive — monthly index of daily briefings.">
+<title>AI & Drug Discovery — Archive</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%22-6%20-6%20114%20114%22%3E%3Crect%20x=%22-6%22%20y=%22-6%22%20width=%22114%22%20height=%22114%22%20rx=%2221%22%20fill=%22%23f7f4ee%22/%3E%3Cpath%20stroke=%22%23076d59%22%20stroke-width=%222.3%22%20fill=%22%23076d59%22%20fill-rule=%22evenodd%22%20d=%22M67%2074C74%2082%2081%2086%2093%2079L95%2082C84%2097%2068%2097%2057%2086L55%2084C48%2090%2039%2094%2028%2094C13%2094%204%2085%204%2073C4%2060%2015%2051%2032%2044C28%2037%2026%2032%2027%2025C29%2012%2040%205%2052%205C64%205%2071%2012%2070%2021C69%2032%2057%2039%2045%2044C50%2052%2057%2062%2064%2070L76%2049L81%2051L67%2074ZM42%2040C54%2034%2060%2028%2061%2019C62%2013%2058%209.5%2053%209.5C46%209.5%2040%2016%2039%2024C38%2030%2039%2035%2042%2040ZM34.5%2048C24%2054%2018%2061%2018%2071C18%2081%2025%2087%2034%2087C41%2087%2047%2084%2052%2080C46%2072%2039%2061%2034.5%2048Z%22/%3E%3Cpath%20d=%22M79%2049L95%2040M79%2049L78%2034%22%20stroke=%22%23076d59%22%20stroke-width=%226%22/%3E%3Ccircle%20cx=%2279%22%20cy=%2249%22%20r=%226.6%22%20fill=%22%23076d59%22/%3E%3Ccircle%20cx=%2294%22%20cy=%2240%22%20r=%227.5%22%20fill=%22%23bc682e%22/%3E%3Ccircle%20cx=%2278%22%20cy=%2233%22%20r=%223.9%22%20fill=%22%23076d59%22/%3E%3C/svg%3E">
+<style>
+  :root{--bg:#f7f4ee;--surface:#fffdf8;--ink:#1b2532;--ink2:#4c596b;--muted:#6b7280;
+        --rule:#e2dccf;--rule2:#d5cdbd;--accent:#0d6f57;--link:#1b5c9e}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+       font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:var(--link)}
+  .topbar{position:sticky;top:0;z-index:10;background:rgba(247,244,238,.95);border-bottom:1px solid var(--rule);
+          -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+  .topbar .in{max-width:860px;margin:0 auto;padding:11px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .topbar .brand{color:var(--muted);font-size:11px;letter-spacing:1.5px;font-weight:600;text-transform:uppercase}
+  .topbar a{color:var(--accent);text-decoration:none;font-size:13px;font-weight:600}
+  .topbar a:hover{text-decoration:underline}
+  .wrap{max-width:860px;margin:0 auto;padding:52px 24px 64px}
+  .hero{margin-bottom:30px;padding-bottom:24px;border-bottom:1px solid var(--rule)}
+  .kicker{color:var(--accent);letter-spacing:2px;font-size:11.5px;font-weight:700;margin:0;text-transform:uppercase}
+  .herolock h1{margin:9px 0 14px;width:min(100%,620px);line-height:1}
+  .herolock h1 svg{display:block;width:100%;height:auto}
+  .herolock .title-text{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .topbar .brand{display:flex;align-items:center;gap:9px;min-width:0}
+  .topbar .brand .adl-mark,.topbar a{flex:none}
+  .lead{color:var(--ink2);font-size:17px;margin:0;max-width:100%;text-wrap:pretty}
+  @media(max-width:520px){.topbar .brand span{font-size:10px;letter-spacing:.85px}
+    .herolock h1{margin:14px 0}.lead{font-size:15px}.kicker{font-size:10px;letter-spacing:1.5px}}
+  .stats{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:16px;color:var(--muted);font-size:13px}
+  .stats b{color:var(--ink);font-weight:600}
+  .featured{display:block;text-decoration:none;color:inherit;position:relative;background:var(--surface);
+            border:1px solid var(--rule);border-top:3px solid var(--accent);border-radius:10px;padding:26px 28px}
+  .featured:hover{border-color:var(--rule2);border-top-color:var(--accent);background:#fffefb}
+  .badge{display:inline-block;color:var(--accent);font-size:11px;font-weight:700;letter-spacing:1.4px;
+         text-transform:uppercase;margin-bottom:10px}
+  .f-date{color:var(--muted);font-size:12.5px;font-weight:600;letter-spacing:.6px;text-transform:uppercase}
+  .f-title{font-family:Georgia,"Times New Roman",serif;color:var(--ink);font-size:clamp(24px,3.4vw,31px);
+           line-height:1.2;font-weight:700;margin:8px 0 10px}
+  .f-deck{color:var(--ink2);font-size:16px;margin:0 0 16px;max-width:64ch}
+  .cta{color:var(--link);font-weight:600;font-size:14px}
+  .featured:hover .cta{text-decoration:underline}
+  .sechead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:38px 0 14px}
+  .sechead h2{font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--muted);margin:0;font-weight:700}
+  .mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+  a.mcard{display:block;text-decoration:none;color:inherit;background:var(--surface);border:1px solid var(--rule);
+          border-radius:10px;padding:20px 22px}
+  a.mcard:hover{border-color:var(--rule2);background:#fffefb}
+  .mname{font-family:Georgia,"Times New Roman",serif;font-size:23px;font-weight:700;color:var(--ink);line-height:1.2}
+  .mmeta{color:var(--muted);font-size:13px;margin-top:4px}
+  .mlatest{color:var(--ink2);font-size:13.5px;margin-top:10px;line-height:1.45}
+  .mlatest b{color:var(--accent);font-weight:600;font-size:11px;letter-spacing:1px;text-transform:uppercase;display:block;margin-bottom:2px}
+  footer{margin-top:44px;color:var(--muted);font-size:12.5px;border-top:1px solid var(--rule);padding-top:18px;
+         display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+  footer a{color:var(--accent);text-decoration:none}
+  footer a:hover{text-decoration:underline}
+  @media(max-width:600px){.wrap{padding:34px 16px 52px}.topbar .in{padding:10px 16px}}
+  @media print{.topbar{display:none}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="in">
+  <span class="brand"><svg class="adl-mark" width="22" height="22" viewBox="0 0 102 102" aria-hidden="true" focusable="false" data-mark="bond"><path fill="#076d59" fill-rule="evenodd" d="M67 74C74 82 81 86 93 79L95 82C84 97 68 97 57 86L55 84C48 90 39 94 28 94C13 94 4 85 4 73C4 60 15 51 32 44C28 37 26 32 27 25C29 12 40 5 52 5C64 5 71 12 70 21C69 32 57 39 45 44C50 52 57 62 64 70L76 49L81 51L67 74ZM42 40C54 34 60 28 61 19C62 13 58 9.5 53 9.5C46 9.5 40 16 39 24C38 30 39 35 42 40ZM34.5 48C24 54 18 61 18 71C18 81 25 87 34 87C41 87 47 84 52 80C46 72 39 61 34.5 48Z"/><path d="M79 49L95 40M79 49L78 34" stroke="#076d59" stroke-width="3.5"/><circle cx="79" cy="49" r="6.6" fill="#076d59"/><circle cx="94" cy="40" r="5.3" fill="#bc682e"/><circle cx="78" cy="33" r="3.9" fill="#076d59"/></svg><span>AI &amp; Drug Discovery</span></span>
+  <a href="2026-12-18.html">Latest edition →</a>
+</div></div>
+<div class="wrap">
+  <header class="hero">
+    <div class="herolock">
+      <p class="kicker">Research briefing · Haiping Xu</p>
+      <h1><span class="title-text">AI &amp; Drug Discovery</span><span aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8435 1100" width="843.5" height="110" role="img" aria-label="AI &amp; Drug Discovery"><path fill="#172b38" d="M28 820V796L102 785H120L204 796V820ZM81 820 292 159H365L578 820H433L268 273H285L281 287L116 820ZM170 603V574H441V603ZM348 820V796L459 781H541L629 796V820ZM652 820V796L760 781H823L931 796V820ZM719 820Q721 779 722.0 726.5Q723 674 723.5 617.5Q724 561 724 509V466Q724 415 723.5 360.0Q723 305 722.0 253.5Q721 202 719 161H864Q862 202 861.0 253.5Q860 305 859.5 360.0Q859 415 859 466V509Q859 561 859.5 617.5Q860 674 861.0 726.5Q862 779 864 820ZM652 186V161H931V186L823 200H760Z"/><g transform="translate(1082 17) scale(8.8)"><path fill="#076d59" fill-rule="evenodd" d="M67 74C74 82 81 86 93 79L95 82C84 97 68 97 57 86L55 84C48 90 39 94 28 94C13 94 4 85 4 73C4 60 15 51 32 44C28 37 26 32 27 25C29 12 40 5 52 5C64 5 71 12 70 21C69 32 57 39 45 44C50 52 57 62 64 70L76 49L81 51L67 74ZM42 40C54 34 60 28 61 19C62 13 58 9.5 53 9.5C46 9.5 40 16 39 24C38 30 39 35 42 40ZM34.5 48C24 54 18 61 18 71C18 81 25 87 34 87C41 87 47 84 52 80C46 72 39 61 34.5 48Z"/><path d="M79 49L95 40M79 49L78 34" stroke="#076d59" stroke-width="3.5"/><circle cx="79" cy="49" r="6.6" fill="#076d59"/><circle cx="94" cy="40" r="5.3" fill="#bc682e"/><circle cx="78" cy="33" r="3.9" fill="#076d59"/></g><path fill="#172b38" d="M2112 820V796L2220 781H2240V820ZM2179 820Q2181 779 2182.0 726.5Q2183 674 2183.5 617.5Q2184 561 2184 509V466Q2184 415 2183.5 360.0Q2183 305 2182.5 253.5Q2182 202 2180 161H2324Q2322 202 2321.0 253.5Q2320 305 2319.5 360.0Q2319 415 2319 466V509Q2319 561 2319.5 617.5Q2320 674 2321.0 726.5Q2322 779 2324 820ZM2265 820V790H2358Q2419 790 2461.0 753.5Q2503 717 2525.5 649.5Q2548 582 2548 490Q2548 345 2498.5 268.0Q2449 191 2361 191H2265V161H2370Q2473 161 2544.5 200.5Q2616 240 2653.5 312.5Q2691 385 2691 487Q2691 592 2651.0 666.5Q2611 741 2538.5 780.5Q2466 820 2368 820ZM2112 186V161H2240V200H2220ZM2740 820V796L2827 781H2897L2993 796V820ZM2792 820Q2795 795 2795.5 758.5Q2796 722 2796.5 683.0Q2797 644 2797 610V576Q2797 545 2797.0 521.5Q2797 498 2796.5 477.0Q2796 456 2795 434L2735 419V399L2911 346L2925 356L2926 487V491V610Q2926 644 2926.5 683.0Q2927 722 2928.0 758.5Q2929 795 2931 820ZM2921 547 2905 497H2920Q2936 446 2956.5 413.0Q2977 380 3003.5 363.0Q3030 346 3060 346Q3089 346 3109.5 361.5Q3130 377 3136 410Q3134 445 3114.0 462.0Q3094 479 3067 479Q3046 479 3028.0 468.5Q3010 458 2995 432L2976 401L3006 405Q2982 422 2956.5 461.0Q2931 500 2921 547ZM3334 835Q3275 835 3240.5 797.5Q3206 760 3206 672L3210 396L3238 425L3154 407V385L3327 346L3340 356L3336 489V682Q3336 728 3352.0 744.5Q3368 761 3398 761Q3416 761 3435.0 753.5Q3454 746 3473.0 730.5Q3492 715 3510 692L3515 731H3503Q3483 762 3457.5 785.5Q3432 809 3401.0 822.0Q3370 835 3334 835ZM3492 832V735V733V419L3435 407V385L3611 346L3624 356L3620 489V787L3673 797V820ZM3897 1065Q3823 1065 3780.0 1051.0Q3737 1037 3718.5 1012.5Q3700 988 3700 957Q3700 927 3719.5 906.0Q3739 885 3770.5 871.5Q3802 858 3837 847L3842 852Q3826 864 3813.0 877.0Q3800 890 3793.0 905.5Q3786 921 3786 944Q3786 971 3799.0 992.5Q3812 1014 3838.5 1026.0Q3865 1038 3906 1038Q3957 1038 3992.5 1023.0Q4028 1008 4045.0 984.0Q4062 960 4062 931Q4062 896 4039.0 879.0Q4016 862 3970 862H3867Q3857 862 3845.0 861.5Q3833 861 3822 859L3819 858Q3779 852 3750.5 828.0Q3722 804 3722 762Q3722 719 3749.0 687.0Q3776 655 3817 627V617L3834 638Q3819 649 3809.0 665.0Q3799 681 3799 701Q3799 724 3816.5 735.5Q3834 747 3870 747H3994Q4050 747 4087.0 762.5Q4124 778 4142.5 807.5Q4161 837 4161 879Q4161 915 4144.5 948.0Q4128 981 4095.0 1007.5Q4062 1034 4012.5 1049.5Q3963 1065 3897 1065ZM3913 665Q3854 665 3812.5 645.0Q3771 625 3749.5 588.5Q3728 552 3728 504Q3728 456 3751.0 420.5Q3774 385 3816.0 365.5Q3858 346 3913 346Q3951 346 3981.0 354.0Q4011 362 4033.5 376.5Q4056 391 4070 412L4073 417Q4086 435 4092.5 457.5Q4099 480 4099 507Q4099 554 4076.0 590.0Q4053 626 4011.0 645.5Q3969 665 3913 665ZM3913 639Q3934 639 3949.5 625.0Q3965 611 3973.0 581.5Q3981 552 3981 505Q3981 456 3973.0 427.0Q3965 398 3949.5 385.0Q3934 372 3913 372Q3893 372 3877.5 385.5Q3862 399 3854.0 428.5Q3846 458 3846 506Q3846 553 3854.0 582.5Q3862 612 3877.5 625.5Q3893 639 3913 639ZM4052 434 4047 411H4052L4164 346L4175 354V434ZM4391 820V796L4499 781H4519V820ZM4458 820Q4460 779 4461.0 726.5Q4462 674 4462.5 617.5Q4463 561 4463 509V466Q4463 415 4462.5 360.0Q4462 305 4461.5 253.5Q4461 202 4459 161H4603Q4601 202 4600.0 253.5Q4599 305 4598.5 360.0Q4598 415 4598 466V509Q4598 561 4598.5 617.5Q4599 674 4600.0 726.5Q4601 779 4603 820ZM4544 820V790H4637Q4698 790 4740.0 753.5Q4782 717 4804.5 649.5Q4827 582 4827 490Q4827 345 4777.5 268.0Q4728 191 4640 191H4544V161H4649Q4752 161 4823.5 200.5Q4895 240 4932.5 312.5Q4970 385 4970 487Q4970 592 4930.0 666.5Q4890 741 4817.5 780.5Q4745 820 4647 820ZM4391 186V161H4519V200H4499ZM5019 820V796L5106 781H5174L5258 796V820ZM5071 820Q5074 795 5075.0 758.5Q5076 722 5076.5 682.5Q5077 643 5077 610V577Q5077 531 5076.5 499.5Q5076 468 5074 434L5015 419V399L5195 346L5209 356L5205 489V610Q5205 643 5205.5 682.5Q5206 722 5207.0 758.5Q5208 795 5210 820ZM5139 268Q5111 268 5090.5 249.0Q5070 230 5070 200Q5070 170 5090.5 151.0Q5111 132 5139 132Q5169 132 5189.0 151.0Q5209 170 5209 199Q5209 230 5189.0 249.0Q5169 268 5139 268ZM5454 835Q5411 835 5375.0 824.0Q5339 813 5303 793L5308 669H5333L5382 802H5346V778Q5372 792 5395.0 800.0Q5418 808 5453 808Q5480 808 5500.0 799.0Q5520 790 5530.5 773.0Q5541 756 5541 734Q5541 698 5515.0 679.5Q5489 661 5452 646L5421 634Q5392 621 5366.0 604.0Q5340 587 5323.5 560.5Q5307 534 5307 493Q5307 451 5326.0 418.0Q5345 385 5384.0 365.5Q5423 346 5481 346Q5520 346 5551.5 355.0Q5583 364 5613 382L5609 499H5584L5535 372H5572V404Q5552 387 5531.5 380.0Q5511 373 5481 373Q5444 373 5422.5 390.5Q5401 408 5401 440Q5401 475 5427.0 493.5Q5453 512 5490 528L5520 540Q5551 552 5578.0 569.0Q5605 586 5622.0 612.5Q5639 639 5639 681Q5639 729 5617.0 763.5Q5595 798 5553.5 816.5Q5512 835 5454 835ZM5908 835Q5845 835 5795.5 807.0Q5746 779 5717.5 726.0Q5689 673 5689 596Q5689 515 5720.5 459.0Q5752 403 5805.5 374.5Q5859 346 5926 346Q5974 346 6008.5 362.5Q6043 379 6063.0 407.5Q6083 436 6085 471Q6079 494 6065.5 505.0Q6052 516 6029 516Q6006 516 5987.5 498.5Q5969 481 5965 437L5957 363L6012 395Q5994 383 5976.0 378.5Q5958 374 5938 374Q5908 374 5882.0 395.0Q5856 416 5840.0 460.0Q5824 504 5824 573Q5824 631 5840.5 673.5Q5857 716 5887.5 738.5Q5918 761 5962 761Q5984 761 6003.5 755.0Q6023 749 6039.5 737.5Q6056 726 6070 710L6087 723Q6068 762 6041.5 786.5Q6015 811 5981.5 823.0Q5948 835 5908 835ZM6364 835Q6293 835 6241.0 804.5Q6189 774 6161.5 719.5Q6134 665 6134 591Q6134 517 6163.5 462.0Q6193 407 6245.0 376.5Q6297 346 6364 346Q6435 346 6486.5 376.0Q6538 406 6566.0 460.5Q6594 515 6594 589Q6594 663 6564.0 718.5Q6534 774 6482.0 804.5Q6430 835 6364 835ZM6364 807Q6393 807 6413.5 786.0Q6434 765 6445.0 717.5Q6456 670 6456 590Q6456 509 6445.0 462.0Q6434 415 6413.5 394.5Q6393 374 6364 374Q6335 374 6314.5 395.0Q6294 416 6283.0 463.5Q6272 511 6272 591Q6272 671 6283.0 718.5Q6294 766 6314.5 786.5Q6335 807 6364 807ZM6819 822 6634 360H6774L6902 708H6884L6888 695L7007 360H7042L6872 822ZM6602 384V360H6857V383L6769 399H6679ZM6929 383V360H7081V384L7019 395H7008ZM7298 835Q7236 835 7186.0 807.0Q7136 779 7106.5 726.0Q7077 673 7077 597Q7077 516 7108.0 460.0Q7139 404 7189.0 375.0Q7239 346 7296 346Q7353 346 7394.5 369.5Q7436 393 7458.5 433.5Q7481 474 7481 527Q7481 543 7480.0 552.5Q7479 562 7476 574H7129V547H7297Q7337 547 7352.0 532.5Q7367 518 7367 480Q7367 442 7358.5 419.0Q7350 396 7334.5 385.0Q7319 374 7298 374Q7275 374 7255.0 392.5Q7235 411 7223.5 455.0Q7212 499 7212 574Q7212 634 7230.0 676.0Q7248 718 7280.0 739.5Q7312 761 7352 761Q7388 761 7415.5 747.0Q7443 733 7464 710L7480 723Q7462 762 7434.0 786.5Q7406 811 7372.0 823.0Q7338 835 7298 835ZM7530 820V796L7617 781H7687L7783 796V820ZM7582 820Q7585 795 7585.5 758.5Q7586 722 7586.5 683.0Q7587 644 7587 610V576Q7587 545 7587.0 521.5Q7587 498 7586.5 477.0Q7586 456 7585 434L7525 419V399L7701 346L7715 356L7716 487V491V610Q7716 644 7716.5 683.0Q7717 722 7718.0 758.5Q7719 795 7721 820ZM7711 547 7695 497H7710Q7726 446 7746.5 413.0Q7767 380 7793.5 363.0Q7820 346 7850 346Q7879 346 7899.5 361.5Q7920 377 7926 410Q7924 445 7904.0 462.0Q7884 479 7857 479Q7836 479 7818.0 468.5Q7800 458 7785 432L7766 401L7796 405Q7772 422 7746.5 461.0Q7721 500 7711 547ZM8018 1066Q8000 1066 7980.5 1060.0Q7961 1054 7946.5 1041.5Q7932 1029 7926 1008Q7929 984 7946.5 970.0Q7964 956 7989 956Q8010 956 8029.5 965.5Q8049 975 8071 1002L8092 1026L8075 1039L8057 1032Q8077 1019 8093.0 1000.5Q8109 982 8124.0 954.0Q8139 926 8154 886L8188 792L8191 784L8278 541L8343 360H8377L8183 889Q8162 945 8138.5 984.5Q8115 1024 8086.0 1045.0Q8057 1066 8018 1066ZM8170 867 7969 360H8108L8234 709L8203 786ZM7937 384V360H8191V383L8104 398H8013ZM8263 383V360H8416V384L8353 395H8342Z"/></svg></span></h1>
+    </div>
+    <p class="lead">Daily coverage of AI research, drug discovery, industry and policy.</p>
+    <div class="stats"><span><b>90</b> editions</span><span><b>4</b> months</span><span>Covering <b>September 11, 2026 – December 18, 2026</b></span></div>
+  </header>
+    <a class="featured" href="2026-12-18.html">
+    <span class="badge">Latest edition</span>
+    <div class="f-date">Friday, December 18, 2026 · Evening update</div>
+    <div class="f-title">Antibiotics that reach hidden bacteria</div>
+    <p class="f-deck">New laboratory evidence for an AI-selected antibiotic; protein ensembles; overlooked containment and policy disclosures.</p>
+    <span class="cta">Read the latest briefing →</span>
+  </a>
+  <div class="sechead"><h2>Browse by month</h2></div>
+  <div class="mgrid">
+    <a class="mcard" href="month-2026-12.html">
+      <div class="mname">December 2026</div>
+      <div class="mmeta">18 editions · December 1 – 18, 2026</div>
+      <div class="mlatest"><b>Latest</b>Antibiotics that reach hidden bacteria</div>
+    </a>
+    <a class="mcard" href="month-2026-11.html">
+      <div class="mname">November 2026</div>
+      <div class="mmeta">25 editions · November 1 – 30, 2026</div>
+      <div class="mlatest"><b>Latest</b>Better experiments. Clearer control boundaries.</div>
+    </a>
+    <a class="mcard" href="month-2026-10.html">
+      <div class="mname">October 2026</div>
+      <div class="mmeta">29 editions · October 1 – 31, 2026</div>
+      <div class="mlatest"><b>Latest</b>From predictions to usable evidence.</div>
+    </a>
+    <a class="mcard" href="month-2026-09.html">
+      <div class="mname">September 2026</div>
+      <div class="mmeta">18 editions · September 11 – 30, 2026</div>
+      <div class="mlatest"><b>Latest</b>Signals over noise</div>
+    </a>
+  </div>
+  <footer>
+    <span>Hosted at <a href="https://www.cis.umassd.edu/~hxu/drugdisco/">www.cis.umassd.edu/~hxu/drugdisco/</a></span>
+    <span>AI &amp; Drug Discovery</span>
+  </footer>
+</div>
+</body>
+</html>

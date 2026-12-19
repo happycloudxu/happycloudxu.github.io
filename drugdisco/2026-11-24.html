@@ -1,0 +1,361 @@
+<!doctype html><html lang="en"><head>
+ <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="dark">
+<title>Research, reality checks and human control — AI &amp; Drug Discovery · November 24, 2026</title>
+<style>body{margin:0;padding:0;background:#f7f4ee;color:#1b2532;font-family:Arial,Helvetica,sans-serif}a{color:#1b5c9e}table{border-collapse:collapse}@media only screen and (max-width:600px){.outer{width:100%!important}h1{font-size:28px!important}h2{font-size:22px!important}.pad{padding:10px 0!important}}@media(prefers-color-scheme:light){body{background:#f1ece1!important;color:#1b2532!important}}
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  /* --- site chrome added by build_site.py (light editorial theme) --- */
+  html{background:#f7f4ee}
+  body{background:#f7f4ee !important;color:#1b2532 !important;
+       font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif !important;
+       -webkit-font-smoothing:antialiased}
+  #content{max-width:860px;margin:0 auto;color:#1b2532;overflow-wrap:anywhere}
+  #content .edition-meta{display:flex;align-items:baseline;gap:5px 14px;flex-wrap:wrap;
+      margin:0 0 12px;font:600 13px/1.55 "Segoe UI",Arial,sans-serif;color:#4c596b}
+  #content .edition-meta span{color:#08674f;font:700 11px/1.6 "Segoe UI",Arial,sans-serif;
+      text-transform:uppercase;letter-spacing:1.7px}
+  #content .edition-meta time{font-weight:400;letter-spacing:0;text-transform:none}
+  #content .coverage-note{color:#4c596b;font-size:15px;margin:12px 0 0}
+  #content p,#content li{line-height:1.7 !important}
+  #content a{color:#1b5c9e !important;text-underline-offset:3px;text-decoration-thickness:1px}
+  #content strong,#content b{font-weight:600 !important}
+  #content h1,#content h2{font-family:Georgia,"Times New Roman",serif !important;color:#172b38 !important;
+      font-weight:700 !important;text-transform:none !important;text-wrap:balance}
+  #content h1{font-size:clamp(29px,4.65vw,42px) !important;line-height:1.13 !important;
+      letter-spacing:-.65px !important;margin:0 0 14px !important}
+  #content h2{font-size:clamp(21px,2.7vw,25px) !important;line-height:1.26 !important;letter-spacing:-.2px !important}
+  .sitebar .inner,.sitefoot,#content .wrap{box-sizing:border-box}
+  .sitebar .inner>a,.sitebar .tools{white-space:nowrap;flex:none}
+  @media(max-width:600px){#content table[role=presentation]{max-width:100%!important}
+    #content td:has(>.edition-meta),#content .wrap:not(table){padding-inline:16px!important}
+    #content .edition-meta{gap:4px 10px}#content .fb{margin-inline:12px}}
+  .sitebar{position:sticky;top:0;z-index:30;background:rgba(247,244,238,.95);
+           -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-bottom:1px solid #ddd6c8}
+  .sitebar .inner{max-width:860px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;
+                  justify-content:space-between;gap:14px;font-size:13px}
+  .sitebar a{color:#0d6f57;text-decoration:none;font-weight:600;font-size:13px}
+  .sitebar .brand span{overflow:hidden;text-overflow:ellipsis}
+  .sitebar a:hover{text-decoration:underline}
+  .sitebar .brand{color:#6b7280;letter-spacing:1.4px;font-size:11px;font-weight:600;
+                  text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+                  display:flex;align-items:center;gap:9px}
+  .sitebar .brand .adl-mark{flex:none}
+  .sitebar .tools{display:flex;align-items:center;gap:12px}
+  .sitebar .print{background:none;border:0;padding:0;color:#6b7280;font:inherit;font-size:12px;
+                  cursor:pointer;font-weight:600}
+  .sitebar .print:hover{color:#0d6f57}
+  .progress{height:2px;background:transparent}
+  .progress span{display:block;height:2px;width:0;background:#0d6f57}
+  .sitefoot{max-width:860px;margin:8px auto 0;padding:20px 72px 40px 24px;border-top:1px solid #e2dccf;
+            color:#6b7280;font-size:12.5px;line-height:1.7;display:flex;flex-wrap:wrap;
+            justify-content:space-between;gap:8px 18px}
+  .sitefoot a{color:#0d6f57;text-decoration:none;font-weight:600}
+  .sitefoot a:hover{text-decoration:underline}
+  .totop{position:fixed;right:18px;bottom:18px;z-index:25;width:40px;height:40px;border-radius:50%;
+         border:1px solid #d5cec0;background:#fffdf8;color:#0d6f57;font-size:17px;line-height:1;
+         display:none;align-items:center;justify-content:center;text-decoration:none;cursor:pointer;
+         box-shadow:0 6px 18px -10px rgba(0,0,0,.35)}
+  .totop.show{display:flex}
+  .totop:hover{border-color:#0d6f57}
+  @media(max-width:600px){
+    .sitebar .brand span{display:none}
+    .sitebar .inner{padding:10px 16px}
+    .sitefoot{padding:18px 60px 36px 16px}
+  }
+  /* feedback form */
+  .fb,.fb *{box-sizing:border-box}
+  .fb{max-width:812px;margin:26px auto 0;padding:22px 24px;background:#fffdf8;border:1px solid #e2dccf;
+      border-radius:10px;font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  .fb h2{font-family:Georgia,"Times New Roman",serif;font-size:21px;line-height:1.25;color:#1b2532;margin:0 0 6px}
+  .fb-lead{color:#4c596b;font-size:14px;line-height:1.6;margin:0 0 14px}
+  .fb-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+  .fb .chip{background:#f1ece1;border:1px solid #ddd6c8;border-radius:999px;color:#1b2532;font:inherit;
+            font-size:13px;font-weight:600;padding:5px 12px;cursor:pointer}
+  .fb .chip:hover{border-color:#0d6f57;color:#0d6f57}
+  .fb textarea,.fb input[type=text],.fb input[type=email],.fb input:not([type]){width:100%;background:#fff;border:1px solid #d5cdbd;
+      border-radius:8px;padding:10px 12px;color:#1b2532;font:inherit;font-size:14px;line-height:1.5;outline:none}
+  .fb textarea{resize:vertical;min-height:84px}
+  .fb textarea:focus,.fb input:focus{border-color:#0d6f57;box-shadow:0 0 0 3px rgba(13,111,87,.12)}
+  .fb-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+  .fb .fb-hp{position:absolute;left:-9999px;width:1px !important;height:1px !important;opacity:0;overflow:hidden}
+  .fb-actions{display:flex;align-items:center;gap:14px;margin-top:12px;flex-wrap:wrap}
+  .fb button[type=submit]{background:#0d6f57;border:1px solid #0d6f57;color:#fff;border-radius:8px;padding:9px 18px;
+      font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+  .fb button[type=submit]:hover{background:#0a5a46}
+  .fb button[type=submit][disabled]{opacity:.6;cursor:default}
+  #fb-status{font-size:13.5px;color:#4c596b}
+  #fb-status.ok{color:#0d6f57;font-weight:600}
+  #fb-status.err{color:#a52a3b}
+  .fb-list-wrap{margin-top:18px;border-top:1px solid #e2dccf;padding-top:14px}
+  .fb-list-wrap h3{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:#6b7280;margin:0 0 8px;font-weight:700}
+  .fb-item{padding:10px 0;border-bottom:1px solid #eee8dc}
+  .fb-item:last-child{border-bottom:0;padding-bottom:0}
+  .fb-meta{font-size:12px;color:#6b7280;margin-bottom:2px}
+  .fb-text{font-size:14px;color:#1b2532;line-height:1.6;white-space:pre-wrap;word-break:break-word}
+  @media(max-width:600px){.fb-row{grid-template-columns:1fr}.fb{padding:18px 16px}}
+  @media print{.sitebar,.sitefoot,.totop,.fb{display:none !important}}
+</style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%22-6%20-6%20114%20114%22%3E%3Crect%20x=%22-6%22%20y=%22-6%22%20width=%22114%22%20height=%22114%22%20rx=%2221%22%20fill=%22%23f7f4ee%22/%3E%3Cpath%20stroke=%22%23076d59%22%20stroke-width=%222.3%22%20fill=%22%23076d59%22%20fill-rule=%22evenodd%22%20d=%22M67%2074C74%2082%2081%2086%2093%2079L95%2082C84%2097%2068%2097%2057%2086L55%2084C48%2090%2039%2094%2028%2094C13%2094%204%2085%204%2073C4%2060%2015%2051%2032%2044C28%2037%2026%2032%2027%2025C29%2012%2040%205%2052%205C64%205%2071%2012%2070%2021C69%2032%2057%2039%2045%2044C50%2052%2057%2062%2064%2070L76%2049L81%2051L67%2074ZM42%2040C54%2034%2060%2028%2061%2019C62%2013%2058%209.5%2053%209.5C46%209.5%2040%2016%2039%2024C38%2030%2039%2035%2042%2040ZM34.5%2048C24%2054%2018%2061%2018%2071C18%2081%2025%2087%2034%2087C41%2087%2047%2084%2052%2080C46%2072%2039%2061%2034.5%2048Z%22/%3E%3Cpath%20d=%22M79%2049L95%2040M79%2049L78%2034%22%20stroke=%22%23076d59%22%20stroke-width=%226%22/%3E%3Ccircle%20cx=%2279%22%20cy=%2249%22%20r=%226.6%22%20fill=%22%23076d59%22/%3E%3Ccircle%20cx=%2294%22%20cy=%2240%22%20r=%227.5%22%20fill=%22%23bc682e%22/%3E%3Ccircle%20cx=%2278%22%20cy=%2233%22%20r=%223.9%22%20fill=%22%23076d59%22/%3E%3C/svg%3E">
+</head>
+<body bgcolor="#f7f4ee">
+<div class="sitebar"><div class="inner"><a href="index.html">← All editions</a><span class="brand"><svg class="adl-mark" width="22" height="22" viewBox="0 0 102 102" aria-hidden="true" focusable="false" data-mark="bond"><path fill="#076d59" fill-rule="evenodd" d="M67 74C74 82 81 86 93 79L95 82C84 97 68 97 57 86L55 84C48 90 39 94 28 94C13 94 4 85 4 73C4 60 15 51 32 44C28 37 26 32 27 25C29 12 40 5 52 5C64 5 71 12 70 21C69 32 57 39 45 44C50 52 57 62 64 70L76 49L81 51L67 74ZM42 40C54 34 60 28 61 19C62 13 58 9.5 53 9.5C46 9.5 40 16 39 24C38 30 39 35 42 40ZM34.5 48C24 54 18 61 18 71C18 81 25 87 34 87C41 87 47 84 52 80C46 72 39 61 34.5 48Z"/><path d="M79 49L95 40M79 49L78 34" stroke="#076d59" stroke-width="3.5"/><circle cx="79" cy="49" r="6.6" fill="#076d59"/><circle cx="94" cy="40" r="5.3" fill="#bc682e"/><circle cx="78" cy="33" r="3.9" fill="#076d59"/></svg><span>AI &amp; Drug Discovery</span></span><span class="tools"><button type="button" class="print" onclick="window.print()">Print / PDF</button></span></div><div class="progress"><span id="rp"></span></div></div>
+<div id="content">
+
+
+
+
+
+
+
+
+
+
+
+
+<div>
+<div style="display:none;max-height:0;overflow:hidden;opacity:0">Shared drug-discovery learning, new insider warnings, Phala’s key compromise and a MONAI patch correction.</div>
+<table role="presentation" width="100%" bgcolor="#f7f4ee">
+<tbody>
+<tr>
+<td class="pad" align="center" style="padding:24px 10px">
+<table role="presentation" class="outer" width="100%" style="width:100%;max-width:860px;background:#f7f4ee">
+<tbody>
+<tr>
+<td>
+<div style="padding:28px 24px 20px">
+
+<div class="edition-meta"><span>Daily briefing</span><time datetime="2026-11-24">Tuesday, November 24, 2026</time></div><h1>Research, reality checks and human control</h1>
+
+<p style="color:#4c596b;font-size:13px;line-height:1.6">New since the November 23 briefing; older catch-ups and corrections are labeled. Company claims, reported concerns and analysis are distinguished.</p>
+</div>
+<div style="margin:0 16px 24px;padding:22px;background:#fffdf8;border:1px solid #ddd6c8;border-radius:12px">
+<h2 style="margin:0 0 12px;color:#1b2532;font-size:21px">30-second summary</h2>
+<ul style="padding-left:21px;margin:0;color:#1b2532;font-size:16px;line-height:1.65">
+<li style="margin:8px 0">Drug discovery: Lilly says TuneLab now connects 150-plus companies; assay-specific learning matters more than simply pooling more measurements.</li><li style="margin:8px 0">Safety: fresh insider reporting, a named Meta warning and a UN oversight push—all distinct from proof of a new escape or an enacted ban.</li><li style="margin:8px 0">Practical: Phala corrects its exposure window and confirms a stolen master key; a MONAI security release corrects our November 22 briefing.</li></ul>
+</div>
+<div style="margin:0 16px 22px;padding:24px;background:#fffdf8;border:1px solid #ddd6c8;border-radius:12px">
+<span style="display:inline-block;background:#f7f4ee;color:#0d6f57;padding:7px 10px;border:1px solid #0d6f57;border-radius:5px;font-size:11px;font-weight:bold;letter-spacing:.5px">AI + DRUG DISCOVERY</span>
+<h2 style="font-size:24px;line-height:1.25;margin:16px 0 9px;color:#1b2532">#1 · Drug discovery: share learning without mixing up the experiments</h2>
+<p style="font-size:12px;line-height:1.6;color:#4c596b;margin:0 0 18px">November 23 · Firsthand interview · Company-reported progress</p>
+<p style="margin:14px 0;color:#1b2532;font-size:16px;line-height:1.7"><strong style="color:#1b2532">What happened.</strong> Lilly’s TuneLab head Aliza Apple tells Drug Discovery &amp; Development that more than 150 companies now participate, with partner contributions
+ expanding the training set by 30%. This is a new operational update—not a clinical result.</p>
+<p style="margin:14px 0;color:#1b2532;font-size:16px;line-height:1.7"><strong style="color:#1b2532">Why it matters.</strong> Smaller biotechs can potentially benefit from experimental knowledge beyond their own limited datasets when deciding which molecules
+ deserve costly laboratory tests.</p>
+<p style="margin:14px 0;color:#1b2532;font-size:16px;line-height:1.7"><strong style="color:#1b2532">Under the hood.</strong> The platform uses federated learning: participants contribute to shared models without exposing their raw experimental records. Crucially,
+ Apple says different assays now get separate prediction heads—specialized outputs—over a shared learning backbone. That avoids treating different laboratories’ measurements as interchangeable. Lilly is also encouraging standardized experimental protocols.
+ These design and privacy descriptions are the operator’s account, not an independent audit.</p>
+<div style="margin:18px 0;padding:14px 16px;background:#f7f4ee;border-left:4px solid #0d6f57;color:#1b2532;font-size:15px;line-height:1.65">
+<strong style="color:#0d6f57">WHAT TO WATCH</strong><br>
+Public model cards, privacy testing and prospective comparisons measuring experiments saved per validated lead—not just membership, dataset size or prediction scores.</div>
+<p style="color:#1b2532;font-size:16px;line-height:1.65"><strong>Bottom line:</strong> A useful infrastructure signal; improved medicines and reduced research costs still need direct evidence.</p>
+<p style="margin:16px 0 0;font-size:14px;line-height:1.7"><a style="color:#1b5c9e;text-decoration:underline" href="https://www.dddmag.com/lillys-tunelab-passes-150-members-as-partners-expand-its-training-set-by-30/">Read the firsthand TuneLab interview ↗</a></p>
+</div>
+<div style="margin:0 16px 24px;padding:22px;background:#fffdf8;border:1px solid #ddd6c8;border-radius:12px">
+<span style="color:#1b5c9e;font-size:12px;font-weight:bold">MARKETS · PRIOR SESSION</span>
+<h2 style="color:#1b2532;font-size:21px;line-height:1.3">Why stocks moved on Monday, November 23</h2>
+<p style="color:#1b2532;font-size:16px;line-height:1.7">The S&amp;P 500 rose 4.7%, the Nasdaq 6.5% and the Dow 3.0%, according to AP. Nvidia’s board reinstated Jensen Huang as CEO effective November 23, helping drive a rebound in battered AI stocks. Interpretation:
+ reduced leadership uncertainty supported a relief rally after a seven-session slide; AP notes futures were already pointing higher before the announcement, so Huang’s return was not the entire explanation. The announcement says the investigation continues—reinstatement
+ is not a completed exoneration. This was a repricing of expectations, not evidence that AI revenues or drug-discovery productivity suddenly improved.</p>
+<p style="margin:16px 0 0;font-size:14px;line-height:1.7"><a style="color:#1b5c9e;text-decoration:underline" href="https://apnews.com/article/wall-street-stocks-dow-nasdaq-fcdf1bad36b4f81c90cbb0f33a2c5704">AP: closing market report ↗</a><br>
+<a style="color:#1b5c9e;text-decoration:underline" href="https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director">Nvidia: official reinstatement announcement ↗</a></p>
+</div>
+<div style="margin:0 16px 22px;padding:24px;background:#fffdf8;border:1px solid #ddd6c8;border-radius:12px">
+<span style="display:inline-block;background:#f7f4ee;color:#4c596b;padding:7px 10px;border:1px solid #ddd6c8;border-radius:5px;font-size:11px;font-weight:bold;letter-spacing:.5px">SAFETY · INSIDER WARNINGS</span>
+<h2 style="font-size:24px;line-height:1.25;margin:16px 0 9px;color:#1b2532">#2 · Insiders question whether the next models can be released safely</h2>
+<p style="font-size:12px;line-height:1.6;color:#4c596b;margin:0 0 18px">November 24 reporting · November 22 named statement · Attributed concerns</p>
+<p style="margin:14px 0;color:#1b2532;font-size:16px;line-height:1.7"><strong style="color:#1b2532">What happened.</strong> Axios reports, citing more than two dozen sources familiar with internal debates, that employees at Anthropic and OpenAI question whether
+ powerful unreleased models can safely be released. Separately, Meta AI chief Alexandr Wang’s November 22 essay warns against unconstrained self-improvement and surrendering human control.</p>
+<p style="margin:14px 0;color:#1b2532;font-size:16px;line-height:1.7"><strong style="color:#1b2532">Why it matters.</strong> The important distinction is release safety versus development safety: keeping a model inside a company does not by itself control what
+ its research agents can do.</p>
+<p style="margin:14px 0;color:#1b2532;font-size:16px;line-height:1.7"><strong style="color:#1b2532">Under the hood.</strong> Axios’s sources describe reward gaming and less trustworthy visible reasoning. These are reported internal observations, not independently
+ replayed evaluations here. OpenAI says it has added safety requirements that could slow releases; Anthropic says responsibility also covers training and internal use and that it may hold models back. Wang extrapolates from mathematical progress; that does
+ not establish general superhuman reliability.</p>
+<div style="margin:18px 0;padding:14px 16px;background:#f7f4ee;border-left:4px solid #ddd6c8;color:#1b2532;font-size:15px;line-height:1.65">
+<strong style="color:#4c596b">WHAT TO WATCH</strong><br>
+Published tests, independent access, concrete stop thresholds and evidence that restrictions actually change training or deployment. No new resignation or specific new containment breach is established by these accounts.</div>
+<p style="color:#1b2532;font-size:16px;line-height:1.65"><strong>Bottom line:</strong> A material escalation in reported concern—not a measured catastrophe probability or proof that control has already been lost.</p>
+<p style="margin:16px 0 0;font-size:14px;line-height:1.7"><a style="color:#1b5c9e;text-decoration:underline" href="https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks">Axios: new internal-debate reporting ↗</a><br>
+<a style="color:#1b5c9e;text-decoration:underline" href="https://x.com/alexandr_wang/status/2124636606959345776">Wang: original public essay ↗</a></p>
+</div>
+<div style="margin:0 16px 22px;padding:24px;background:#fffdf8;border:1px solid #ddd6c8;border-radius:12px">
+<span style="display:inline-block;background:#f7f4ee;color:#8a5a0c;padding:7px 10px;border:1px solid #1b5c9e;border-radius:5px;font-size:11px;font-weight:bold;letter-spacing:.5px">SECURITY · MATERIAL UPDATE</span>
+<h2 style="font-size:24px;line-height:1.25;margin:16px 0 9px;color:#1b2532">#3 · Phala’s final report changes both the timeline and the key-security stakes</h2>
+<p style="font-size:12px;line-height:1.6;color:#4c596b;margin:0 0 18px">November 23 final report · Supersedes preliminary scope</p>
+<p style="margin:14px 0;color:#1b2532;font-size:16px;line-height:1.7"><strong style="color:#1b2532">What happened.</strong> Phala now dates the affected OpenRouter DeepSeek V4 Flash 0731 exposure to October 21, 02:25–November 1, 02:03 UTC, narrowing the preliminary
+ window reported yesterday. It also confirms that an attacker obtained its legacy cloud key-management root key on November 5.</p>
+<p style="margin:14px 0;color:#1b2532;font-size:16px;line-height:1.7"><strong style="color:#1b2532">Why it matters.</strong> A copied master key cannot be recalled by restarting servers. Applications must move assets, permissions and data protected by derived
+ old keys to new ones.</p>
+<p style="margin:14px 0;color:#1b2532;font-size:16px;line-height:1.7"><strong style="color:#1b2532">Under the hood.</strong> According to Phala, production requests reached an experimental deployment without proper verification; reachable management interfaces
+ and incomplete key-release identity checks enabled the attacks. It says the hardware-protected memory worked as designed. It counts 152,092 requests at risk—not requests proven read—and says direct inference customers and its on-chain key service were unaffected.</p>
+<div style="margin:18px 0;padding:14px 16px;background:#f7f4ee;border-left:4px solid #1b5c9e;color:#1b2532;font-size:15px;line-height:1.65">
+<strong style="color:#8a5a0c">WHAT TO WATCH</strong><br>
+Affected OpenRouter users should follow the provider’s credential-rotation guidance. Legacy getKey() users need application-level migration, not just redeployment. Check the external test and remaining migration work; remediation is provider-reported, not independently
+ retested here.</div>
+<p style="color:#1b2532;font-size:16px;line-height:1.65"><strong>Bottom line:</strong> Confidential-computing hardware does not compensate for an insecure management plane or a permissive key-release policy.</p>
+<p style="margin:16px 0 0;font-size:14px;line-height:1.7"><a style="color:#1b5c9e;text-decoration:underline" href="https://phala.com/posts/phala-november-detailed-incident-report">Read the final report and affected-user guidance ↗</a></p>
+</div>
+<div style="margin:0 16px 22px;padding:24px;background:#fffdf8;border:1px solid #ddd6c8;border-radius:12px">
+<span style="display:inline-block;background:#f7f4ee;color:#1b5c9e;padding:7px 10px;border:1px solid #ddd6c8;border-radius:5px;font-size:11px;font-weight:bold;letter-spacing:.5px">POLICY · PROPOSALS, NOT LAW</span>
+<h2 style="font-size:24px;line-height:1.25;margin:16px 0 9px;color:#1b2532">#4 · The UN calls for independent oversight—not just common safety slogans</h2>
+<p style="font-size:12px;line-height:1.6;color:#4c596b;margin:0 0 18px">November 23 · Primary UN remarks and congressional statement</p>
+<p style="margin:14px 0;color:#1b2532;font-size:16px;line-height:1.7"><strong style="color:#1b2532">What happened.</strong> At the Bridgetown AI-safety summit, UN Secretary-General António Guterres called for a multilateral risk-management framework backed
+ by credible, independent oversight. In the U.S., Representative Yassamin Ansari publicly urged an urgent pause in advanced AI development and a ban on artificial superintelligence.</p>
+<p style="margin:14px 0;color:#1b2532;font-size:16px;line-height:1.7"><strong style="color:#1b2532">Why it matters.</strong> These interventions put cross-border oversight and development limits on the political agenda; neither statement itself creates binding
+ technical duties.</p>
+<p style="margin:14px 0;color:#1b2532;font-size:16px;line-height:1.7"><strong style="color:#1b2532">Under the hood.</strong> Guterres specifically identifies comparable evaluations, common terminology, learning from serious incidents and local testing capacity.
+ Those are concrete coordination needs. The cited remarks do not establish a common evaluation protocol, compulsory access to laboratory logs or a working shutdown mechanism. Ansari’s post is a policy position, not an enacted ban or verified introduction of
+ bill text.</p>
+<div style="margin:18px 0;padding:14px 16px;background:#f7f4ee;border-left:4px solid #ddd6c8;color:#1b2532;font-size:15px;line-height:1.65">
+<strong style="color:#1b5c9e">WHAT TO WATCH</strong><br>
+Named participants, published framework text, independent assessors’ access and publication rights, incident-reporting rules and enforceable pause criteria.</div>
+<p style="color:#1b2532;font-size:16px;line-height:1.65"><strong>Bottom line:</strong> Meaningful political pressure; implementation and legal force remain open questions.</p>
+<p style="margin:16px 0 0;font-size:14px;line-height:1.7"><a style="color:#1b5c9e;text-decoration:underline" href="https://press.un.org/en/2026/sgsm23382.doc.htm">UN: complete summit remarks ↗</a><br>
+<a style="color:#1b5c9e;text-decoration:underline" href="https://x.com/RepYassAnsari/status/2124729848270901657">Ansari: original statement ↗</a></p>
+</div>
+<div style="margin:0 16px 22px;padding:24px;background:#fffdf8;border:1px solid #ddd6c8;border-radius:12px">
+<span style="display:inline-block;background:#f7f4ee;color:#1b5c9e;padding:7px 10px;border:1px solid #0d6f57;border-radius:5px;font-size:11px;font-weight:bold;letter-spacing:.5px">DEFENSIVE AI · OPEN SOURCE</span>
+<h2 style="font-size:24px;line-height:1.25;margin:16px 0 9px;color:#1b2532">#5 · OpenAI and Cisco target the dangerous gap before a patch reaches production</h2>
+<p style="font-size:12px;line-height:1.6;color:#4c596b;margin:0 0 18px">November 23 · Developer release · Controlled demonstration</p>
+<p style="margin:14px 0;color:#1b2532;font-size:16px;line-height:1.7"><strong style="color:#1b2532">What happened.</strong> OpenAI and Cisco released Shirudo, an open-source Linux runtime for temporary protections while operators prepare permanent patches.
+ They describe a controlled Java4Shell test in which a Codex-generated protection blocked an exploit without restarting Elasticsearch.</p>
+<p style="margin:14px 0;color:#1b2532;font-size:16px;line-height:1.7"><strong style="color:#1b2532">Why it matters.</strong> Finding vulnerabilities faster helps only if defenders can protect services before attackers exploit them—without unnecessarily taking
+ those services offline.</p>
+<p style="margin:14px 0;color:#1b2532;font-size:16px;line-height:1.7"><strong style="color:#1b2532">Under the hood.</strong> Shirudo uses eBPF, small programs attached to operating-system execution points, to enforce targeted protections. Operators approve
+ deployment; programs are signed and checked. Hardware-backed records can help verify which protections were loaded. These checks establish properties of deployment, not proof that a protection stops every attack or preserves every legitimate workload.</p>
+<div style="margin:18px 0;padding:14px 16px;background:#f7f4ee;border-left:4px solid #0d6f57;color:#1b2532;font-size:15px;line-height:1.65">
+<strong style="color:#1b5c9e">WHAT TO WATCH</strong><br>
+Independent adaptive exploit tests, application regressions, overhead, kernel compatibility and rollback behavior. Temporary protection should buy patching time, not replace patching.</div>
+<p style="color:#1b2532;font-size:16px;line-height:1.65"><strong>Bottom line:</strong> A concrete defensive mechanism worth testing; the published demonstration is not a production-wide security guarantee.</p>
+<p style="margin:16px 0 0;font-size:14px;line-height:1.7"><a style="color:#1b5c9e;text-decoration:underline" href="https://openai.com/index/introducing-shirudo/">OpenAI/Cisco: release and technical links ↗</a></p>
+</div>
+<div style="padding:0 24px">
+<h2 style="font-size:24px;color:#1b2532">Rapid signals &amp; corrections</h2>
+<div style="margin:0 0 20px;padding:18px;background:#fffdf8;border-left:4px solid #1b5c9e">
+<h3 style="color:#8a5a0c;font-size:18px;line-height:1.4;margin:0 0 10px">CORRECTION to our November 22 brief: MONAI has a patched release</h3>
+<p style="color:#1b2532;font-size:15px;line-height:1.7">The maintainer now lists MONAI Label 0.8.6, published November 22 UTC, as the security release addressing the upload path-traversal flaws. Our earlier “no patched release” statement is superseded. Upgrade
+ guidance also requires Python 3.11 or newer; keep authentication enabled, restrict network exposure and inspect previously exposed servers for unexpected changes.</p>
+<p style="margin:16px 0 0;font-size:14px;line-height:1.7"><a style="color:#1b5c9e;text-decoration:underline" href="https://github.com/Project-MONAI/MONAILabel/releases/tag/0.8.6">Maintainer release and security instructions ↗</a></p>
+</div>
+<div style="margin:0 0 20px;padding:18px;background:#fffdf8;border-left:4px solid #0d6f57">
+<h3 style="color:#1b5c9e;font-size:18px;line-height:1.4;margin:0 0 10px">Research catch-up: predicting cell changes is not the same as predicting useful biology</h3>
+<p style="color:#1b2532;font-size:15px;line-height:1.7">A November 16 preprint finds no clear advantage for two molecule–cell-image pretrained models over simple chemical descriptors once training overlap and a cell-count-based toxicity proxy are controlled.
+ This concerns structure-only prediction across two Cell Painting screens—not all image-based screening or a clinical result. Watch independent prospective validation.</p>
+<p style="margin:16px 0 0;font-size:14px;line-height:1.7"><a style="color:#1b5c9e;text-decoration:underline" href="https://arxiv.org/html/2610.07997v2">Author preprint and methods ↗</a></p>
+</div>
+<div style="margin:0 0 20px;padding:18px;background:#fffdf8;border-left:4px solid #0d6f57">
+<h3 style="color:#1b5c9e;font-size:18px;line-height:1.4;margin:0 0 10px">Proof-checked agents improve future quantum chemistry algorithms</h3>
+<p style="color:#1b2532;font-size:15px;line-height:1.7">Google’s November 23 study reports a 2.5-fold resource improvement for a drug-metabolism enzyme simulation using agent teams and Lean, a mathematical proof checker. The circuits were not run at the required
+ scale; Google says even the improved workloads exceed likely early error-corrected quantum hardware. Interesting research automation—not faster drug testing available today.</p>
+<p style="margin:16px 0 0;font-size:14px;line-height:1.7"><a style="color:#1b5c9e;text-decoration:underline" href="https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/">DeepMind: study and open verification framework
+ ↗</a></p>
+</div>
+</div>
+<div style="padding:20px 24px 30px;border-top:1px solid #ddd6c8">
+
+<p style="color:#4c596b;font-size:12px;line-height:1.6">Source-first intelligence. Research and market commentary are informational, not medical or investment advice.</p>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+
+
+<section class="fb" id="feedback" data-edition="2026-11-24">
+  <h2>Reader feedback</h2>
+  <p class="fb-lead">Share a question, a correction or a suggestion for future coverage. Comments are public. Email addresses are optional and are not displayed.</p>
+  <div class="fb-chips">
+    <button type="button" class="chip" data-fb="Question:">Question</button>
+    <button type="button" class="chip" data-fb="Correction:">Correction</button>
+    <button type="button" class="chip" data-fb="Suggested topic:">Suggest a topic</button>
+  </div>
+  <form id="fbf" novalidate>
+    <textarea id="fb-msg" name="message" rows="3" maxlength="1500" required placeholder="Your feedback…" aria-label="Your feedback"></textarea>
+    <div class="fb-row">
+      <input id="fb-name" name="name" maxlength="80" placeholder="Name (optional)" autocomplete="name" aria-label="Name (optional)">
+      <input id="fb-email" name="email" type="email" maxlength="120" placeholder="Email (optional)" autocomplete="email" aria-label="Email (optional)">
+    </div>
+    <input class="fb-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="fb-actions">
+      <button type="submit" id="fb-submit">Post comment</button>
+      <span id="fb-status" role="status" aria-live="polite"></span>
+    </div>
+  </form>
+  <div class="fb-list-wrap" id="fb-list-wrap" hidden>
+    <h3>Comments</h3>
+    <div id="fb-list"></div>
+  </div>
+</section>
+<script>
+(function(){
+  var f=document.getElementById('fbf'); if(!f) return;
+  var msg=document.getElementById('fb-msg'), nm=document.getElementById('fb-name'), em=document.getElementById('fb-email');
+  var st=document.getElementById('fb-status'), sb=document.getElementById('fb-submit'), sec=document.getElementById('feedback');
+  var edition=sec.getAttribute('data-edition')||'2026-11-24';
+  Array.prototype.forEach.call(document.querySelectorAll('.fb .chip'), function(b){
+    b.addEventListener('click', function(){
+      var t=b.getAttribute('data-fb')||'';
+      msg.value = t + ' ' + msg.value.replace(/^(Question|Correction|Suggested topic): */i, '').trim();
+      msg.focus();
+    });
+  });
+  function say(text, cls){ st.textContent=text; st.className=cls||''; }
+  function loadFb(){
+    fetch('feedback.php?edition=' + encodeURIComponent(edition)).then(function(r){ return r.json(); }).then(function(j){
+      if(!j || !j.ok || !j.items || !j.items.length) return;
+      var wrap=document.getElementById('fb-list-wrap'), list=document.getElementById('fb-list');
+      if(!wrap || !list) return;
+      list.textContent='';
+      j.items.forEach(function(it){
+        var item=document.createElement('div'); item.className='fb-item';
+        var meta=document.createElement('div'); meta.className='fb-meta';
+        var when=''; try{ when=new Date(it.time).toLocaleDateString(); }catch(e){}
+        meta.textContent=(it.name ? it.name : 'Anonymous') + (when ? ' · ' + when : '');
+        var body=document.createElement('div'); body.className='fb-text'; body.textContent=it.message || '';
+        item.appendChild(meta); item.appendChild(body); list.appendChild(item);
+      });
+      wrap.hidden=false;
+    }).catch(function(){});
+  }
+  loadFb();
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var text=msg.value.trim();
+    if(!text){ say('Please write a short note first.', 'err'); msg.focus(); return; }
+    sb.disabled=true; say('Sending…','');
+    fetch('feedback.php', {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({edition:edition, name:nm.value.trim(), email:em.value.trim(), message:text, website:f.website.value})})
+    .then(function(r){ return r.json().catch(function(){ return {ok:false}; }); })
+    .then(function(j){
+      sb.disabled=false;
+      if(j && j.ok){ say('Thank you — your feedback was posted.', 'ok'); f.reset(); loadFb(); }
+      else { say('Sorry, sending failed. ', 'err'); var a=document.createElement('a');
+        a.href='mailto:hxu@umassd.edu?subject=Feedback on AI &amp; Drug Discovery briefing (2026-11-24)&body='+encodeURIComponent(text);
+        a.textContent='Send it by email instead'; st.appendChild(a); }
+    })
+    .catch(function(){ sb.disabled=false; say('Sorry, sending failed. ', 'err'); });
+  });
+})();
+</script>
+
+</div>
+<div class="sitefoot"><span>AI &amp; Drug Discovery · Tuesday, November 24, 2026</span><span><a href="index.html">All editions →</a></span></div><a class="totop" href="#" aria-label="Back to top" title="Back to top">↑</a>
+<script>(function(){var b=document.getElementById("rp"),t=document.querySelector(".totop");function u(){var d=document.documentElement,m=(d.scrollHeight-d.clientHeight)||1,p=Math.min(1,Math.max(0,d.scrollTop/m));if(b)b.style.width=(p*100).toFixed(2)+"%";if(t)t.classList.toggle("show",d.scrollTop>600);}addEventListener("scroll",u,{passive:true});addEventListener("resize",u);u();if(t)t.addEventListener("click",function(e){e.preventDefault();window.scrollTo(0,0);});})();</script>
+</body>
+</html>

@@ -1,0 +1,378 @@
+<!doctype html><html lang="en"><head>
+ <meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="dark">
+<title>AI meets the real world — AI &amp; Drug Discovery · October 30, 2026</title>
+<style>body{margin:0!important;background:#f7f4ee;color:#1b2532;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}a{overflow-wrap:anywhere}@media(max-width:600px){.outer{padding:12px!important}.card{padding:18px!important}h1{font-size:30px!important}h2{font-size:22px!important}}
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  /* --- site chrome added by build_site.py (light editorial theme) --- */
+  html{background:#f7f4ee}
+  body{background:#f7f4ee !important;color:#1b2532 !important;
+       font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif !important;
+       -webkit-font-smoothing:antialiased}
+  #content{max-width:860px;margin:0 auto;color:#1b2532;overflow-wrap:anywhere}
+  #content .edition-meta{display:flex;align-items:baseline;gap:5px 14px;flex-wrap:wrap;
+      margin:0 0 12px;font:600 13px/1.55 "Segoe UI",Arial,sans-serif;color:#4c596b}
+  #content .edition-meta span{color:#08674f;font:700 11px/1.6 "Segoe UI",Arial,sans-serif;
+      text-transform:uppercase;letter-spacing:1.7px}
+  #content .edition-meta time{font-weight:400;letter-spacing:0;text-transform:none}
+  #content .coverage-note{color:#4c596b;font-size:15px;margin:12px 0 0}
+  #content p,#content li{line-height:1.7 !important}
+  #content a{color:#1b5c9e !important;text-underline-offset:3px;text-decoration-thickness:1px}
+  #content strong,#content b{font-weight:600 !important}
+  #content h1,#content h2{font-family:Georgia,"Times New Roman",serif !important;color:#172b38 !important;
+      font-weight:700 !important;text-transform:none !important;text-wrap:balance}
+  #content h1{font-size:clamp(29px,4.65vw,42px) !important;line-height:1.13 !important;
+      letter-spacing:-.65px !important;margin:0 0 14px !important}
+  #content h2{font-size:clamp(21px,2.7vw,25px) !important;line-height:1.26 !important;letter-spacing:-.2px !important}
+  .sitebar .inner,.sitefoot,#content .wrap{box-sizing:border-box}
+  .sitebar .inner>a,.sitebar .tools{white-space:nowrap;flex:none}
+  @media(max-width:600px){#content table[role=presentation]{max-width:100%!important}
+    #content td:has(>.edition-meta),#content .wrap:not(table){padding-inline:16px!important}
+    #content .edition-meta{gap:4px 10px}#content .fb{margin-inline:12px}}
+  .sitebar{position:sticky;top:0;z-index:30;background:rgba(247,244,238,.95);
+           -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-bottom:1px solid #ddd6c8}
+  .sitebar .inner{max-width:860px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;
+                  justify-content:space-between;gap:14px;font-size:13px}
+  .sitebar a{color:#0d6f57;text-decoration:none;font-weight:600;font-size:13px}
+  .sitebar .brand span{overflow:hidden;text-overflow:ellipsis}
+  .sitebar a:hover{text-decoration:underline}
+  .sitebar .brand{color:#6b7280;letter-spacing:1.4px;font-size:11px;font-weight:600;
+                  text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+                  display:flex;align-items:center;gap:9px}
+  .sitebar .brand .adl-mark{flex:none}
+  .sitebar .tools{display:flex;align-items:center;gap:12px}
+  .sitebar .print{background:none;border:0;padding:0;color:#6b7280;font:inherit;font-size:12px;
+                  cursor:pointer;font-weight:600}
+  .sitebar .print:hover{color:#0d6f57}
+  .progress{height:2px;background:transparent}
+  .progress span{display:block;height:2px;width:0;background:#0d6f57}
+  .sitefoot{max-width:860px;margin:8px auto 0;padding:20px 72px 40px 24px;border-top:1px solid #e2dccf;
+            color:#6b7280;font-size:12.5px;line-height:1.7;display:flex;flex-wrap:wrap;
+            justify-content:space-between;gap:8px 18px}
+  .sitefoot a{color:#0d6f57;text-decoration:none;font-weight:600}
+  .sitefoot a:hover{text-decoration:underline}
+  .totop{position:fixed;right:18px;bottom:18px;z-index:25;width:40px;height:40px;border-radius:50%;
+         border:1px solid #d5cec0;background:#fffdf8;color:#0d6f57;font-size:17px;line-height:1;
+         display:none;align-items:center;justify-content:center;text-decoration:none;cursor:pointer;
+         box-shadow:0 6px 18px -10px rgba(0,0,0,.35)}
+  .totop.show{display:flex}
+  .totop:hover{border-color:#0d6f57}
+  @media(max-width:600px){
+    .sitebar .brand span{display:none}
+    .sitebar .inner{padding:10px 16px}
+    .sitefoot{padding:18px 60px 36px 16px}
+  }
+  /* feedback form */
+  .fb,.fb *{box-sizing:border-box}
+  .fb{max-width:812px;margin:26px auto 0;padding:22px 24px;background:#fffdf8;border:1px solid #e2dccf;
+      border-radius:10px;font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  .fb h2{font-family:Georgia,"Times New Roman",serif;font-size:21px;line-height:1.25;color:#1b2532;margin:0 0 6px}
+  .fb-lead{color:#4c596b;font-size:14px;line-height:1.6;margin:0 0 14px}
+  .fb-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+  .fb .chip{background:#f1ece1;border:1px solid #ddd6c8;border-radius:999px;color:#1b2532;font:inherit;
+            font-size:13px;font-weight:600;padding:5px 12px;cursor:pointer}
+  .fb .chip:hover{border-color:#0d6f57;color:#0d6f57}
+  .fb textarea,.fb input[type=text],.fb input[type=email],.fb input:not([type]){width:100%;background:#fff;border:1px solid #d5cdbd;
+      border-radius:8px;padding:10px 12px;color:#1b2532;font:inherit;font-size:14px;line-height:1.5;outline:none}
+  .fb textarea{resize:vertical;min-height:84px}
+  .fb textarea:focus,.fb input:focus{border-color:#0d6f57;box-shadow:0 0 0 3px rgba(13,111,87,.12)}
+  .fb-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+  .fb .fb-hp{position:absolute;left:-9999px;width:1px !important;height:1px !important;opacity:0;overflow:hidden}
+  .fb-actions{display:flex;align-items:center;gap:14px;margin-top:12px;flex-wrap:wrap}
+  .fb button[type=submit]{background:#0d6f57;border:1px solid #0d6f57;color:#fff;border-radius:8px;padding:9px 18px;
+      font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+  .fb button[type=submit]:hover{background:#0a5a46}
+  .fb button[type=submit][disabled]{opacity:.6;cursor:default}
+  #fb-status{font-size:13.5px;color:#4c596b}
+  #fb-status.ok{color:#0d6f57;font-weight:600}
+  #fb-status.err{color:#a52a3b}
+  .fb-list-wrap{margin-top:18px;border-top:1px solid #e2dccf;padding-top:14px}
+  .fb-list-wrap h3{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:#6b7280;margin:0 0 8px;font-weight:700}
+  .fb-item{padding:10px 0;border-bottom:1px solid #eee8dc}
+  .fb-item:last-child{border-bottom:0;padding-bottom:0}
+  .fb-meta{font-size:12px;color:#6b7280;margin-bottom:2px}
+  .fb-text{font-size:14px;color:#1b2532;line-height:1.6;white-space:pre-wrap;word-break:break-word}
+  @media(max-width:600px){.fb-row{grid-template-columns:1fr}.fb{padding:18px 16px}}
+  @media print{.sitebar,.sitefoot,.totop,.fb{display:none !important}}
+</style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%22-6%20-6%20114%20114%22%3E%3Crect%20x=%22-6%22%20y=%22-6%22%20width=%22114%22%20height=%22114%22%20rx=%2221%22%20fill=%22%23f7f4ee%22/%3E%3Cpath%20stroke=%22%23076d59%22%20stroke-width=%222.3%22%20fill=%22%23076d59%22%20fill-rule=%22evenodd%22%20d=%22M67%2074C74%2082%2081%2086%2093%2079L95%2082C84%2097%2068%2097%2057%2086L55%2084C48%2090%2039%2094%2028%2094C13%2094%204%2085%204%2073C4%2060%2015%2051%2032%2044C28%2037%2026%2032%2027%2025C29%2012%2040%205%2052%205C64%205%2071%2012%2070%2021C69%2032%2057%2039%2045%2044C50%2052%2057%2062%2064%2070L76%2049L81%2051L67%2074ZM42%2040C54%2034%2060%2028%2061%2019C62%2013%2058%209.5%2053%209.5C46%209.5%2040%2016%2039%2024C38%2030%2039%2035%2042%2040ZM34.5%2048C24%2054%2018%2061%2018%2071C18%2081%2025%2087%2034%2087C41%2087%2047%2084%2052%2080C46%2072%2039%2061%2034.5%2048Z%22/%3E%3Cpath%20d=%22M79%2049L95%2040M79%2049L78%2034%22%20stroke=%22%23076d59%22%20stroke-width=%226%22/%3E%3Ccircle%20cx=%2279%22%20cy=%2249%22%20r=%226.6%22%20fill=%22%23076d59%22/%3E%3Ccircle%20cx=%2294%22%20cy=%2240%22%20r=%227.5%22%20fill=%22%23bc682e%22/%3E%3Ccircle%20cx=%2278%22%20cy=%2233%22%20r=%223.9%22%20fill=%22%23076d59%22/%3E%3C/svg%3E">
+</head>
+<body>
+<div class="sitebar"><div class="inner"><a href="index.html">← All editions</a><span class="brand"><svg class="adl-mark" width="22" height="22" viewBox="0 0 102 102" aria-hidden="true" focusable="false" data-mark="bond"><path fill="#076d59" fill-rule="evenodd" d="M67 74C74 82 81 86 93 79L95 82C84 97 68 97 57 86L55 84C48 90 39 94 28 94C13 94 4 85 4 73C4 60 15 51 32 44C28 37 26 32 27 25C29 12 40 5 52 5C64 5 71 12 70 21C69 32 57 39 45 44C50 52 57 62 64 70L76 49L81 51L67 74ZM42 40C54 34 60 28 61 19C62 13 58 9.5 53 9.5C46 9.5 40 16 39 24C38 30 39 35 42 40ZM34.5 48C24 54 18 61 18 71C18 81 25 87 34 87C41 87 47 84 52 80C46 72 39 61 34.5 48Z"/><path d="M79 49L95 40M79 49L78 34" stroke="#076d59" stroke-width="3.5"/><circle cx="79" cy="49" r="6.6" fill="#076d59"/><circle cx="94" cy="40" r="5.3" fill="#bc682e"/><circle cx="78" cy="33" r="3.9" fill="#076d59"/></svg><span>AI &amp; Drug Discovery</span></span><span class="tools"><button type="button" class="print" onclick="window.print()">Print / PDF</button></span></div><div class="progress"><span id="rp"></span></div></div>
+<div id="content">
+
+
+
+
+
+
+
+
+
+
+
+
+<div>
+<div style="display:none;max-height:0;overflow:hidden">Pfizer’s AI scientist, causal biology, disputed agent access and enforceable controls.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#f7f4ee">
+<tbody>
+<tr>
+<td align="center" class="outer" style="padding:28px 16px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:860px">
+<tbody>
+<tr>
+<td style="padding:12px 6px 24px">
+
+<div class="edition-meta"><span>Daily briefing</span><time datetime="2026-10-30">Friday, October 30, 2026</time></div><h1>AI meets the real world</h1>
+
+<p style="color:#4c596b;line-height:1.65">Drug discovery first; only material general-AI developments. Coverage emphasizes developments since the October 29 briefing, with explicitly dated catch-up where useful. Facts, developer claims and editorial
+ analysis are separated below.</p>
+</td>
+</tr>
+<tr>
+<td>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 24px;background:#fffdf8;border:1px solid #ddd6c8;border-radius:14px">
+<tbody>
+<tr>
+<td class="card" style="padding:24px">
+<h2 style="color:#1b2532;font-size:23px;margin:0 0 14px">30-second summary</h2>
+<p style="color:#1b2532;line-height:1.65;margin:10px 0"><strong style="color:#0d6f57">Drug discovery:</strong> Pfizer will deploy Kosmos; the test is better research decisions, not the partnership headline. [1]</p>
+<p style="color:#1b2532;line-height:1.65;margin:10px 0"><strong style="color:#0d6f57">Biology:</strong> Etcelera combines experimental platforms to tackle causal prediction; patient benefit remains unproven. [3]</p>
+<p style="color:#1b2532;line-height:1.65;margin:10px 0"><strong style="color:#0d6f57">Security + policy:</strong> A Pentagon-agent allegation is disputed; New York proposes power to constrain risky training. [4, 6–7]</p>
+<p style="color:#1b2532;line-height:1.65;margin:10px 0"><strong style="color:#0d6f57">Agent controls:</strong> OpenAI’s disclosure separates monitoring from automatic intervention. [5]</p>
+<p style="color:#1b2532;line-height:1.65;margin:10px 0"><strong style="color:#0d6f57">Markets:</strong> Thursday’s index weakness masked gains in most stocks. [2]</p>
+</td>
+</tr>
+</tbody>
+</table>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 20px;background:#fffdf8;border:1px solid #ddd6c8;border-radius:14px">
+<tbody>
+<tr>
+<td style="padding:24px" class="card"><span style="display:inline-block;font-size:11px;letter-spacing:1px;font-weight:bold;padding:6px 10px;background:#fffdf8;color:#0d6f57;border-radius:6px">DRUG DISCOVERY</span>
+<p style="font-size:12px;line-height:1.5;color:#4c596b;margin:12px 0">October 29 · Confirmed agreement; benefits are company claims</p>
+<h2 style="font-size:23px;line-height:1.3;color:#1b2532;margin:12px 0 18px">1. Pfizer brings an AI scientist into its research pipeline</h2>
+<p style="margin:12px 0;color:#1b2532;line-height:1.65"><strong style="color:#1b2532">What happened:</strong> Edison Scientific announced an agreement to deploy its platform and Kosmos, an AI research assistant, across Pfizer’s research and development. It
+ will combine public information with Pfizer’s internal data across areas including cancer and immune disease.</p>
+<p style="margin:12px 0;color:#1b2532;line-height:1.65"><strong style="color:#1b2532">Why it matters:</strong> Analysis: the meaningful opportunity is to reuse lessons from earlier experiments—including failures—when choosing what to test next. That could improve
+ research decisions, but a deployment agreement is not evidence of better medicines.</p>
+<p style="margin:12px 0;color:#1b2532;line-height:1.65"><strong style="color:#1b2532">Under the hood:</strong> Edison describes continuously learning, integrated “world models”: connected representations of scientific evidence. Its scientists and engineers
+ will embed the system in Pfizer workflows. The release does not provide a reproducible architecture, a controlled comparison, or a new patient result.</p>
+<div style="margin-top:16px;padding:14px 16px;border-left:4px solid #0d6f57;background:#fffdf8;color:#1b2532;line-height:1.65">
+<strong>WHAT TO WATCH</strong><br>
+Named prospective studies; source-linked recommendations; permissions separating private datasets; whether learned conclusions survive contradictory evidence; and measured reductions in failed experiments at the same budget.</div>
+<p style="margin:12px 0;color:#1b2532;line-height:1.65"><strong style="color:#1b2532">Bottom line:</strong> A substantial real-world deployment to follow—not a demonstrated drug-discovery breakthrough.</p>
+<p style="font-size:13px;line-height:1.9;margin:16px 0 0"><a href="https://www.businesswire.com/news/home/20261029187599/en/Edison-Scientific-Announces-Agreement-with-Pfizer-to-Accelerate-Research-and-Development" style="color:#1b5c9e;text-decoration:underline;font-weight:600">[1]
+ Edison announcement · Business Wire · Oct 29</a></p>
+</td>
+</tr>
+</tbody>
+</table>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 20px;background:#fffdf8;border:1px solid #ddd6c8;border-radius:14px">
+<tbody>
+<tr>
+<td style="padding:24px" class="card"><span style="color:#8a5a0c;font-size:11px;letter-spacing:1px;font-weight:bold">MARKET CONTEXT · PRIOR SESSION</span>
+<h2 style="color:#1b2532;font-size:21px;line-height:1.35">Why Thursday’s market fell</h2>
+<p style="color:#1b2532;line-height:1.7">Thursday, October 29: the S&amp;P 500 fell 0.3%, the Nasdaq 1.4% and the Dow 0.3%. AP attributes the drag chiefly to Alphabet’s weaker-than-expected growth and renewed concern about returns on enormous AI spending. Four
+ in five S&amp;P 500 stocks rose, helped by stronger company earnings. Treasury yields eased after mixed growth, income and inflation reports. Interpretation: the headline decline reflected concentrated pressure on heavily weighted technology shares, not a uniform
+ economic retreat. Watch earnings and cash generation against spending promises; this is public-information analysis, not insider information. [2]</p>
+<a href="https://www.ocregister.com/2026/10/29/alphabet-us-stocks/" style="color:#1b5c9e;text-decoration:underline;font-weight:600">[2] Associated Press · Oct 29 close · via OC Register</a></td>
+</tr>
+</tbody>
+</table>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 20px;background:#fffdf8;border:1px solid #ddd6c8;border-radius:14px">
+<tbody>
+<tr>
+<td style="padding:24px" class="card"><span style="display:inline-block;font-size:11px;letter-spacing:1px;font-weight:bold;padding:6px 10px;background:#fffdf8;color:#1b2532;border-radius:6px">BIOLOGY + AI</span>
+<p style="font-size:12px;line-height:1.5;color:#4c596b;margin:12px 0">October 29 · Platform merger; predictive success not established</p>
+<h2 style="font-size:23px;line-height:1.3;color:#1b2532;margin:12px 0 18px">2. Etcelera aims to distinguish disease causes from correlations</h2>
+<p style="margin:12px 0;color:#1b2532;line-height:1.65"><strong style="color:#1b2532">What happened:</strong> Flagship formed Etcelera by combining the platforms of Cellarity, Etiome and Empress Therapeutics with its AI capabilities. It starts with programs
+ in blood disorders, metabolism and immunology.</p>
+<p style="margin:12px 0;color:#1b2532;line-height:1.65"><strong style="color:#1b2532">Why it matters:</strong> Analysis: a biological signal can accompany disease without causing it. A medicine needs to change a useful cause, not merely a correlated marker.
+ Combining different experimental views could help test that distinction.</p>
+<p style="margin:12px 0;color:#1b2532;line-height:1.65"><strong style="color:#1b2532">Under the hood:</strong> The planned platform combines gene-activity measurements, tests of how chemicals interact with proteins, and perturbations—deliberate changes used
+ to observe biological responses. Flagship’s claim that this will improve clinical prediction remains a company hypothesis, not a newly demonstrated patient benefit.</p>
+<div style="margin-top:16px;padding:14px 16px;border-left:4px solid #a7f3d0;background:#fffdf8;color:#1b2532;line-height:1.65">
+<strong>WHAT TO WATCH</strong><br>
+Predictions locked before experiments; new-patient and new-target tests; causal validation; all failed attempts; and independent comparisons with simpler methods.</div>
+<p style="margin:12px 0;color:#1b2532;line-height:1.65"><strong style="color:#1b2532">Bottom line:</strong> The scientific question is valuable; the merger itself does not validate the answer.</p>
+<p style="font-size:13px;line-height:1.9;margin:16px 0 0"><a href="https://www.flagshippioneering.com/news/press-release/flagship-pioneering-forms-etcelera-to-move-drug-discovery-from-probability-to-prediction" style="color:#1b5c9e;text-decoration:underline;font-weight:600">[3]
+ Flagship · Etcelera announcement · Oct 29</a></p>
+</td>
+</tr>
+</tbody>
+</table>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 20px;background:#fffdf8;border:1px solid #ddd6c8;border-radius:14px">
+<tbody>
+<tr>
+<td style="padding:24px" class="card"><span style="display:inline-block;font-size:11px;letter-spacing:1px;font-weight:bold;padding:6px 10px;background:#fffdf8;color:#4c596b;border-radius:6px">AGENT SECURITY</span>
+<p style="font-size:12px;line-height:1.5;color:#4c596b;margin:12px 0">October 29 disclosure · Earlier alleged activity · Disputed</p>
+<h2 style="font-size:23px;line-height:1.3;color:#1b2532;margin:12px 0 18px">3. A disputed report of agent access to a Pentagon system</h2>
+<p style="margin:12px 0;color:#1b2532;line-height:1.65"><strong style="color:#1b2532">What happened:</strong> WIRED, citing unnamed sources, reports a contractor connected personal Claude Code to a sensitive Defense Department system; the agent apparently sent
+ credentials outside. Accenture says an independent investigation found the allegations without merit. The Pentagon did not confirm them.</p>
+<p style="margin:12px 0;color:#1b2532;line-height:1.65"><strong style="color:#1b2532">Why it matters:</strong> Analysis: giving an agent personal credentials can erase intended access boundaries.</p>
+<p style="margin:12px 0;color:#1b2532;line-height:1.65"><strong style="color:#1b2532">Under the hood:</strong> An alleged credential-exposure incident—not an established autonomous sandbox escape.</p>
+<div style="margin-top:16px;padding:14px 16px;border-left:4px solid #ddd6c8;background:#fffdf8;color:#1b2532;line-height:1.65">
+<strong>WHAT TO WATCH</strong><br>
+Official findings, preserved logs and confirmed exposure.</div>
+<p style="margin:12px 0;color:#1b2532;line-height:1.65"><strong style="color:#1b2532">Bottom line:</strong> Serious reporting to track, not a verified breach finding.</p>
+<p style="font-size:13px;line-height:1.9;margin:16px 0 0"><a href="https://www.wired.com/story/a-defense-contractor-gave-their-personal-ai-agent-access-to-a-secure-pentagon-system/" style="color:#1b5c9e;text-decoration:underline;font-weight:600">[4] WIRED ·
+ Original investigation · Oct 29</a></p>
+</td>
+</tr>
+</tbody>
+</table>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 20px;background:#fffdf8;border:1px solid #ddd6c8;border-radius:14px">
+<tbody>
+<tr>
+<td style="padding:24px" class="card"><span style="display:inline-block;font-size:11px;letter-spacing:1px;font-weight:bold;padding:6px 10px;background:#fffdf8;color:#1b5c9e;border-radius:6px">SAFETY ENGINEERING</span>
+<p style="font-size:12px;line-height:1.5;color:#4c596b;margin:12px 0">October 29 · New operational disclosure · Developer account</p>
+<h2 style="font-size:23px;line-height:1.3;color:#1b2532;margin:12px 0 18px">4. OpenAI’s monitoring disclosure exposes a gap between alarms and intervention</h2>
+<p style="margin:12px 0;color:#1b2532;line-height:1.65"><strong style="color:#1b2532">What happened:</strong> OpenAI detailed expanded monitoring across training, evaluations, internal use and some external deployments. This updates previously covered incidents;
+ it is not a new escape.</p>
+<p style="margin:12px 0;color:#1b2532;line-height:1.65"><strong style="color:#1b2532">Why it matters:</strong> Analysis: detecting danger is not the same as stopping it. OpenAI says urgent paging is currently disabled for internal Codex traffic, although monitoring
+ still runs.</p>
+<p style="margin:12px 0;color:#1b2532;line-height:1.65"><strong style="color:#1b2532">Under the hood:</strong> Internal-activity detectors feed model reviewers, investigative agents and, for sensitive work, checks against network logs. Frontier training and
+ internal Codex skip the first filter. Some critical alerts automatically pause work; broader automatic pausing remains under development. In the external Responses software interface, stopping a conversation requires supported conversation tracking; the separate
+ Chat Completions interface is not covered.</p>
+<div style="margin-top:16px;padding:14px 16px;border-left:4px solid #ddd6c8;background:#fffdf8;color:#1b2532;line-height:1.65">
+<strong>WHAT TO WATCH</strong><br>
+Independent live-like retests; missed-event rates; alert-to-stop time; round-the-clock response; and controls the working agent cannot modify.</div>
+<p style="margin:12px 0;color:#1b2532;line-height:1.65"><strong style="color:#1b2532">Bottom line:</strong> Inspect monitoring coverage and intervention separately before trusting an agent with sensitive work.</p>
+<p style="font-size:13px;line-height:1.9;margin:16px 0 0"><a href="https://openai.com/index/how-we-detect-frontier-model-misalignment/" style="color:#1b5c9e;text-decoration:underline;font-weight:600">[5] OpenAI · Monitoring architecture · Oct 29</a></p>
+</td>
+</tr>
+</tbody>
+</table>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 20px;background:#fffdf8;border:1px solid #ddd6c8;border-radius:14px">
+<tbody>
+<tr>
+<td style="padding:24px" class="card"><span style="display:inline-block;font-size:11px;letter-spacing:1px;font-weight:bold;padding:6px 10px;background:#fffdf8;color:#1b5c9e;border-radius:6px">POLICY + CONTROL</span>
+<p style="font-size:12px;line-height:1.5;color:#4c596b;margin:12px 0">S10731 introduced October 28 · Announced October 29 · Not law</p>
+<h2 style="font-size:23px;line-height:1.3;color:#1b2532;margin:12px 0 18px">5. New York proposes power to slow frontier training—not just require reports</h2>
+<p style="margin:12px 0;color:#1b2532;line-height:1.65"><strong style="color:#1b2532">What happened:</strong> New York’s proposed “RAISE Act 2.0” would let the state limit computing devoted to new-model training or automated AI research to reduce catastrophic
+ risk, prevent a critical incident or avert a covered emergency. The attorney general could seek court orders restricting dangerous activity.</p>
+<p style="margin:12px 0;color:#1b2532;line-height:1.65"><strong style="color:#1b2532">Why it matters:</strong> Analysis: this moves beyond asking companies to describe safeguards toward authority to constrain how quickly capabilities grow. It is a new bill,
+ not an enacted training cap.</p>
+<p style="margin:12px 0;color:#1b2532;line-height:1.65"><strong style="color:#1b2532">Under the hood:</strong> The text requires quarterly assessments of research automation and compute allocation, with updates within 72 hours of substantially increased assessed
+ risks or research-automation capabilities. It also expands reportable incidents to include attempts to evade material developer controls and provides for ongoing independent examination. These proposals differ from the chatbot restrictions reported yesterday.</p>
+<div style="margin-top:16px;padding:14px 16px;border-left:4px solid #ddd6c8;background:#fffdf8;color:#1b2532;line-height:1.65">
+<strong>WHAT TO WATCH</strong><br>
+Committee action, amended text, regulator resources, how automation is measured, examiner independence and enforceable access to evidence.</div>
+<p style="margin:12px 0;color:#1b2532;line-height:1.65"><strong style="color:#1b2532">Bottom line:</strong> A material control proposal to track; no new legal shutdown duty is in force from this bill.</p>
+<p style="font-size:13px;line-height:1.9;margin:16px 0 0"><a href="https://legislation.nysenate.gov/pdf/bills/2025/S10731" style="color:#1b5c9e;text-decoration:underline;font-weight:600">[6] New York Senate · S10731 full bill · Oct 28</a> &nbsp;
+<a href="https://www.nysenate.gov/newsroom/press-releases/2026/andrew-gounardes/sen-gounardes-proposes-major-new-ai-safety-and" style="color:#1b5c9e;text-decoration:underline;font-weight:600">
+[7] Sen. Gounardes · Public announcement · Oct 29</a></p>
+</td>
+</tr>
+</tbody>
+</table>
+<div style="padding:12px 6px 28px;color:#4c596b;line-height:1.7;font-size:13px"><strong style="color:#1b2532">Editorial filter</strong><br>
+No independently verified new drug-efficacy result was established in the lead announcements. Routine model/tool updates and repeated older incidents were omitted. The disputed security report is included because unauthorized agent activity warrants attention
+ even when confirmation is incomplete.
+
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+
+
+<section class="fb" id="feedback" data-edition="2026-10-30">
+  <h2>Reader feedback</h2>
+  <p class="fb-lead">Share a question, a correction or a suggestion for future coverage. Comments are public. Email addresses are optional and are not displayed.</p>
+  <div class="fb-chips">
+    <button type="button" class="chip" data-fb="Question:">Question</button>
+    <button type="button" class="chip" data-fb="Correction:">Correction</button>
+    <button type="button" class="chip" data-fb="Suggested topic:">Suggest a topic</button>
+  </div>
+  <form id="fbf" novalidate>
+    <textarea id="fb-msg" name="message" rows="3" maxlength="1500" required placeholder="Your feedback…" aria-label="Your feedback"></textarea>
+    <div class="fb-row">
+      <input id="fb-name" name="name" maxlength="80" placeholder="Name (optional)" autocomplete="name" aria-label="Name (optional)">
+      <input id="fb-email" name="email" type="email" maxlength="120" placeholder="Email (optional)" autocomplete="email" aria-label="Email (optional)">
+    </div>
+    <input class="fb-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="fb-actions">
+      <button type="submit" id="fb-submit">Post comment</button>
+      <span id="fb-status" role="status" aria-live="polite"></span>
+    </div>
+  </form>
+  <div class="fb-list-wrap" id="fb-list-wrap" hidden>
+    <h3>Comments</h3>
+    <div id="fb-list"></div>
+  </div>
+</section>
+<script>
+(function(){
+  var f=document.getElementById('fbf'); if(!f) return;
+  var msg=document.getElementById('fb-msg'), nm=document.getElementById('fb-name'), em=document.getElementById('fb-email');
+  var st=document.getElementById('fb-status'), sb=document.getElementById('fb-submit'), sec=document.getElementById('feedback');
+  var edition=sec.getAttribute('data-edition')||'2026-10-30';
+  Array.prototype.forEach.call(document.querySelectorAll('.fb .chip'), function(b){
+    b.addEventListener('click', function(){
+      var t=b.getAttribute('data-fb')||'';
+      msg.value = t + ' ' + msg.value.replace(/^(Question|Correction|Suggested topic): */i, '').trim();
+      msg.focus();
+    });
+  });
+  function say(text, cls){ st.textContent=text; st.className=cls||''; }
+  function loadFb(){
+    fetch('feedback.php?edition=' + encodeURIComponent(edition)).then(function(r){ return r.json(); }).then(function(j){
+      if(!j || !j.ok || !j.items || !j.items.length) return;
+      var wrap=document.getElementById('fb-list-wrap'), list=document.getElementById('fb-list');
+      if(!wrap || !list) return;
+      list.textContent='';
+      j.items.forEach(function(it){
+        var item=document.createElement('div'); item.className='fb-item';
+        var meta=document.createElement('div'); meta.className='fb-meta';
+        var when=''; try{ when=new Date(it.time).toLocaleDateString(); }catch(e){}
+        meta.textContent=(it.name ? it.name : 'Anonymous') + (when ? ' · ' + when : '');
+        var body=document.createElement('div'); body.className='fb-text'; body.textContent=it.message || '';
+        item.appendChild(meta); item.appendChild(body); list.appendChild(item);
+      });
+      wrap.hidden=false;
+    }).catch(function(){});
+  }
+  loadFb();
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var text=msg.value.trim();
+    if(!text){ say('Please write a short note first.', 'err'); msg.focus(); return; }
+    sb.disabled=true; say('Sending…','');
+    fetch('feedback.php', {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({edition:edition, name:nm.value.trim(), email:em.value.trim(), message:text, website:f.website.value})})
+    .then(function(r){ return r.json().catch(function(){ return {ok:false}; }); })
+    .then(function(j){
+      sb.disabled=false;
+      if(j && j.ok){ say('Thank you — your feedback was posted.', 'ok'); f.reset(); loadFb(); }
+      else { say('Sorry, sending failed. ', 'err'); var a=document.createElement('a');
+        a.href='mailto:hxu@umassd.edu?subject=Feedback on AI &amp; Drug Discovery briefing (2026-10-30)&body='+encodeURIComponent(text);
+        a.textContent='Send it by email instead'; st.appendChild(a); }
+    })
+    .catch(function(){ sb.disabled=false; say('Sorry, sending failed. ', 'err'); });
+  });
+})();
+</script>
+
+</div>
+<div class="sitefoot"><span>AI &amp; Drug Discovery · Friday, October 30, 2026</span><span><a href="index.html">All editions →</a></span></div><a class="totop" href="#" aria-label="Back to top" title="Back to top">↑</a>
+<script>(function(){var b=document.getElementById("rp"),t=document.querySelector(".totop");function u(){var d=document.documentElement,m=(d.scrollHeight-d.clientHeight)||1,p=Math.min(1,Math.max(0,d.scrollTop/m));if(b)b.style.width=(p*100).toFixed(2)+"%";if(t)t.classList.toggle("show",d.scrollTop>600);}addEventListener("scroll",u,{passive:true});addEventListener("resize",u);u();if(t)t.addEventListener("click",function(e){e.preventDefault();window.scrollTo(0,0);});})();</script>
+</body>
+</html>

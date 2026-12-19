@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07090c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="application-name" content="RoomClock">
+<title>RoomClock - Exam Countdown</title>
+<link rel="stylesheet" href="web/css/app.css">
+</head>
+<body>
+<svg class="dialDefs" width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="roseGold" x2=".85" y2="1">
+        <stop stop-color="#883f36"/><stop offset=".23" stop-color="#fff1da"/>
+        <stop offset=".48" stop-color="#be7261"/><stop offset=".78" stop-color="#ffdeca"/><stop offset="1" stop-color="#994b40"/>
+      </linearGradient>
+      <radialGradient id="onyx">
+        <stop stop-color="#383535"/><stop offset=".63" stop-color="#1e1b1b"/><stop offset="1" stop-color="#090909"/>
+      </radialGradient>
+      <linearGradient id="blush" x2=".5" y2="1">
+        <stop stop-color="#e2bbcc"/><stop offset=".5" stop-color="#fff9ed"/><stop offset="1" stop-color="#f3cbd1"/>
+      </linearGradient>
+      <linearGradient id="dusk" x2="0" y2="1">
+        <stop stop-color="#081a37"/><stop offset=".32" stop-color="#245574"/><stop offset=".58" stop-color="#f6ad80"/><stop offset="1" stop-color="#183547"/>
+      </linearGradient>
+      <radialGradient id="ruby" cx=".36" cy=".3" r=".72">
+        <stop stop-color="#b52c50"/><stop offset=".55" stop-color="#771336"/><stop offset="1" stop-color="#280d21"/>
+      </radialGradient>
+      <linearGradient id="champagne" x2=".85" y2="1">
+        <stop stop-color="#ad7131"/><stop offset=".23" stop-color="#fff0bb"/>
+        <stop offset=".5" stop-color="#ba7d34"/><stop offset=".77" stop-color="#fff1bb"/><stop offset="1" stop-color="#b37730"/>
+      </linearGradient>
+      <linearGradient id="bronze" x2=".65" y2="1">
+        <stop stop-color="#79432a"/><stop offset=".28" stop-color="#ffdeb3"/>
+        <stop offset=".55" stop-color="#905036"/><stop offset=".82" stop-color="#ffc79c"/><stop offset="1" stop-color="#804c30"/>
+      </linearGradient>
+      <radialGradient id="malachite">
+        <stop stop-color="#186350"/><stop offset="1" stop-color="#021b1a"/>
+      </radialGradient>
+      <radialGradient id="nightSky" cx=".28" cy=".7" r=".8">
+        <stop stop-color="#514487"/><stop offset=".5" stop-color="#1d2459"/><stop offset="1" stop-color="#070e28"/>
+      </radialGradient>
+      <radialGradient id="enamel">
+        <stop stop-color="#fffdf4"/><stop offset=".84" stop-color="#fff6df"/><stop offset="1" stop-color="#dbc9ab"/>
+      </radialGradient>
+      <radialGradient id="lagoon" cx=".5" cy=".22" r=".78">
+        <stop stop-color="#126371"/><stop offset="1" stop-color="#001424"/>
+      </radialGradient>
+      <linearGradient id="steel" x2="1" y2="0">
+        <stop stop-color="#8393aa"/><stop offset=".45" stop-color="white"/>
+        <stop offset=".55" stop-color="#d5ddeb"/><stop offset="1" stop-color="#7a889d"/>
+      </linearGradient>
+      <radialGradient id="faceGrad" cx="36%" cy="28%" r="82%">
+        <stop class="g0" offset="0%" stop-color="#25313f"/>
+        <stop class="g1" offset="55%" stop-color="#141c26"/>
+        <stop class="g2" offset="100%" stop-color="#090e14"/>
+      </radialGradient>
+      <linearGradient id="bezelGrad" x1=".1" y1="0" x2=".85" y2="1">
+        <stop class="b0" offset="0%" stop-color="#9aa8ba"/>
+        <stop class="b1" offset="30%" stop-color="#424c5b"/>
+        <stop class="b2" offset="55%" stop-color="#1d242d"/>
+        <stop class="b3" offset="78%" stop-color="#3c4653"/>
+        <stop class="b4" offset="100%" stop-color="#8d9aab"/>
+      </linearGradient>
+      <linearGradient id="hubGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#cfd9e6"/>
+        <stop offset="100%" stop-color="#5b6878"/>
+      </linearGradient>
+      <radialGradient id="glossGrad" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.11"/>
+        <stop offset="60%" stop-color="#ffffff" stop-opacity="0.035"/>
+        <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+      </radialGradient>
+      <clipPath id="dialClip"><circle cx="100" cy="100" r="86.4"/></clipPath>
+      <filter id="handShadow" x="-40%" y="-40%" width="180%" height="180%">
+        <feDropShadow dx="0" dy="1.7" stdDeviation="1.6" flood-color="#000" flood-opacity="0.6"/>
+      </filter>
+      <filter id="faceShadow" x="-35%" y="-35%" width="170%" height="170%">
+        <feDropShadow dx="0" dy="9" stdDeviation="11" flood-color="#000" flood-opacity="0.75"/>
+      </filter>
+    </defs>
+</svg>
+<noscript><div class="noscript">RoomClock needs JavaScript enabled to run.</div></noscript>
+
+<div class="bar" id="bar">
+  <div class="barLeft">
+  <div class="brand" id="brand"><b>RoomClock</b> - <span class="sub">Exam Countdown</span></div>
+  <button class="btn ghost" id="setupBtn" title="Set exam details (S)">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1A1.7 1.7 0 0 0 8.9 19a1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1A1.7 1.7 0 0 0 5 8.9a1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+    Exam details
+  </button>
+  <button class="btn ghost" id="helpBtn" title="Help and keyboard shortcuts">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.9.7c0 1.7-2.5 2-2.5 3.6"/><path d="M12 17h.01"/></svg>
+    Help
+  </button>
+  <button class="btn ghost" id="aboutBtn" title="About RoomClock">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><path d="M12 7.6h.01"/></svg>
+    About
+  </button>
+  </div>
+  <div class="barRight">
+    <div id="extensions" hidden>
+      <button class="btn" id="extendBtn" aria-controls="extendMenu" aria-expanded="false">Extend</button>
+      <div id="extendMenu" role="group" aria-label="Add exam time" hidden>
+        <button class="btn ghost" data-minutes="5">+5 min</button>
+        <button class="btn ghost" data-minutes="10">+10 min</button>
+        <button class="btn ghost" data-minutes="15">+15 min</button>
+      </div>
+    </div>
+    <button class="btn" id="lockBtn" aria-pressed="false" title="Lock or unlock controls (Shift+L)">Lock</button>
+    <div class="seg" id="fmtSeg" role="group" aria-label="Clock format">
+      <button type="button" class="segBtn" data-fmt="12" title="12-hour clock (T)">12h</button>
+      <button type="button" class="segBtn" data-fmt="24" title="24-hour clock (T)">24h</button>
+    </div>
+    <button class="btn" id="fsBtn" title="Toggle fullscreen (F or F11)">
+      <svg viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M16 21h3a2 2 0 0 0 2-2v-3M8 21H5a2 2 0 0 1-2-2v-3"/></svg>
+      <span id="fsLabel">Full screen</span>
+    </button>
+  </div>
+</div>
+
+<div class="head">
+  <div class="tags">
+    <div class="tag before" id="tag"><span class="dot"></span><span id="tagText">Not set</span></div>
+    <div class="kind" id="kindChip">Final exam</div>
+  </div>
+  <h1 id="examName">Final Exam</h1>
+  <div class="when" id="whenLine">&nbsp;</div>
+</div>
+
+<div class="stage">
+<div class="dialCol">
+<div class="count" id="count" aria-hidden="true">
+  <div class="unit"><span class="n" id="h">--</span><span class="l">Hours</span></div>
+  <div class="unit sep">:</div>
+  <div class="unit"><span class="n" id="m">--</span><span class="l">Minutes</span></div>
+  <div class="unit sep">:</div>
+  <div class="unit" id="unitS"><span class="n" id="s">--</span><span class="l">Seconds</span></div>
+</div>
+<div class="sr" id="srClock">--</div>
+<div class="sr" role="status" aria-live="polite" aria-atomic="true" id="srStatus"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="analog" id="analog" hidden>
+  <svg class="face" viewBox="0 0 200 200" role="img" aria-label="Analog clock">
+    <g filter="url(#faceShadow)">
+      <circle class="bezelEdge" cx="100" cy="100" r="98"/>
+      <circle class="case" cx="100" cy="100" r="91.5"/>
+      <circle class="bezel" cx="100" cy="100" r="95"/>
+      <circle class="dial" cx="100" cy="100" r="87"/>
+      <circle class="dialRing" cx="100" cy="100" r="87"/>
+    </g>
+
+    <ellipse class="gloss" cx="76" cy="62" rx="62" ry="46" clip-path="url(#dialClip)"/>
+
+    <g id="ticks"></g>
+    <g id="numerals"></g>
+
+    <g class="hands" filter="url(#handShadow)">
+      <path class="handf hour" id="handH" d="M100 51 L104 95 L100 106 L96 95 Z" transform="rotate(0 100 100)"/>
+      <path class="handf min"  id="handM" d="M100 22 L102.9 95 L100 105 L97.1 95 Z" transform="rotate(0 100 100)"/>
+      <line  class="handsSec"  id="handS" x1="100" y1="119" x2="100" y2="17" transform="rotate(0 100 100)"/>
+      <circle class="secTail" cx="100" cy="113" r="3.1" transform="rotate(0 100 100)"/>
+    </g>
+
+    <circle class="hubRing" cx="100" cy="100" r="6.2"/>
+    <circle class="hub" cx="100" cy="100" r="2.7"/>
+  </svg>
+</div>
+<div id="wall" aria-hidden="true"></div>
+</div><!-- /dialCol -->
+
+<div class="remain" id="remain">
+  <div class="remainBig">
+    <span class="lab" id="remainLab">Time remaining</span>
+    <b id="remainVal" aria-hidden="true">
+      <span id="dayUnit" hidden><strong id="rd"></strong><small>Days</small></span><i id="daySep" hidden></i>
+      <span><strong id="rh"></strong><small>Hours</small></span><i></i>
+      <span><strong id="rm"></strong><small>Minutes</small></span><i></i>
+      <span><strong id="rs"></strong><small>Seconds</small></span>
+    </b><strong id="finished">TIME IS UP</strong>
+  </div>
+  <div class="remainText" id="remainText"><span id="elapsed"></span><span id="total"></span></div>
+  <div class="track" id="track"><div class="fill" id="fill"></div></div>
+  <div class="cap"><span id="capLabel">Local time</span><span class="meridiem" id="meridiem">--</span></div>
+</div>
+</div><!-- /stage -->
+
+<div class="empty" id="emptyMsg">No exam set yet — click <b>Exam details</b> (or press <kbd>S</kbd>) and enter the date and time.</div>
+
+<div class="foot">
+  <span class="hint"><kbd>F</kbd> fullscreen · <kbd>S</kbd> exam details · <kbd>T</kbd> 12/24-hour · <kbd>A</kbd> analog · <kbd>C</kbd> face · <kbd>Esc</kbd> close</span>
+</div>
+
+<div class="scrim" id="scrim"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+  <h2 id="sheetTitle">Exam details</h2>
+  <p class="sub">Saved in this browser only. The countdown runs locally and keeps its own time — no network needed.</p>
+  <div class="setupColumns">
+  <section>
+  <label for="fName">Course title</label>
+  <input id="fName" placeholder="e.g. CIS 560: Theoretical Computer Science" autocomplete="off">
+  <div class="row">
+    <div>
+      <label for="fKind">Exam type</label>
+      <select id="fKind">
+        <option value="quiz">Quiz</option>
+        <option value="midterm">Midterm exam</option>
+        <option value="final">Final exam</option>
+        <option value="custom">Custom&hellip;</option>
+      </select>
+      <input id="fKindOther" maxlength="60" aria-describedby="kindCount" placeholder="e.g. Lab practical" aria-label="Custom exam type" autocomplete="off" hidden>
+      <small id="kindCount" hidden></small>
+    </div>
+  </div>
+  <div class="row">
+    <div>
+      <label for="fDate">Start date</label>
+      <input id="fDate" type="date">
+    </div>
+    <div>
+      <label for="fEndDate">End date</label>
+      <input id="fEndDate" type="date">
+    </div>
+  </div>
+  <div class="row">
+    <div>
+      <label for="fTime">Start time</label>
+      <input id="fTime" type="time">
+    </div>
+    <div>
+      <label for="fEnd">End time</label>
+      <input id="fEnd" type="time">
+    </div>
+  </div>
+  <div class="presets" id="presets" role="group" aria-label="Exam duration in minutes">
+    <span>Duration</span>
+    <button type="button" data-minutes="60">60 min</button>
+    <button type="button" data-minutes="90">90 min</button>
+    <button type="button" data-minutes="120">120 min</button>
+    <button type="button" data-minutes="180">180 min</button>
+  </div>
+  <div class="alerts">
+    <label>Amber · min<input id="warn" type="number" min="2" max="1439" required></label>
+        <label>Red · min<input id="critical" type="number" min="1" max="1438" required></label>
+    <label class="sound"><input id="sound" type="checkbox">Sound alerts</label>
+    <label class="sound" title="Keep the screen on and prevent automatic sleep while an exam is in progress"><input id="keepAwake" type="checkbox" checked>Stay awake during exams</label>
+  </div>
+  <label for="fRoom">Location</label>
+  <input id="fRoom" placeholder="e.g. DION 305" autocomplete="off">
+  </section>
+  <section>
+  <div class="row">
+    <div>
+      <div class="flab" id="dialLab">Clock</div>
+      <div class="seg" id="fDial" role="group" aria-labelledby="dialLab">
+        <button type="button" class="segBtn" data-dial="digital">Digital</button>
+        <button type="button" class="segBtn" data-dial="analog">Analog</button>
+      </div>
+    </div>
+    <div id="motionWrap">
+      <div class="flab" id="motionLab">Digits</div>
+      <div class="seg" id="fMotion" role="group" aria-labelledby="motionLab">
+        <button type="button" class="segBtn" data-motion="static">Static</button>
+        <button type="button" class="segBtn" data-motion="slide">Sliding</button>
+      </div>
+    </div>
+  </div>
+  <div id="faceWrap">
+    <div class="flab" id="faceLab">Face</div>
+    <div class="seg" id="fFace" role="group" aria-labelledby="faceLab">
+      <button type="button" class="segBtn" data-face="classic">Classic</button>
+      <button type="button" class="segBtn" data-face="roman">Roman</button>
+      <button type="button" class="segBtn" data-face="minimal">Minimal</button>
+      <button type="button" class="segBtn" data-face="bold">Bold</button>
+      <button type="button" class="segBtn" data-face="ring">Ring</button>
+      <button type="button" class="segBtn" data-face="large">Large</button>
+      <button type="button" class="segBtn" data-face="deco">Deco</button>
+      <button type="button" class="segBtn" data-face="lunar">Lunar</button>
+      <button type="button" class="segBtn" data-face="diver">Diver</button>
+      <button type="button" class="segBtn" data-face="porcelain">Porcelain</button>
+      <button type="button" class="segBtn" data-face="regent">Regent</button>
+      <button type="button" class="segBtn" data-face="sakura">Sakura</button>
+      <button type="button" class="segBtn" data-face="alpine">Alpine</button>
+      <button type="button" class="segBtn" data-face="garnet">Garnet</button>
+      <button type="button" class="segBtn" data-face="compass">Compass</button>
+    </div>
+  </div>
+  <div class="flab" id="themeLab">Colour</div>
+  <div class="swatches" id="fTheme" role="group" aria-labelledby="themeLab">
+    <button type="button" class="sw" data-theme="aurora"><i style="--s1:#1b4bff;--s2:#7b2ff7"></i>Aurora</button>
+    <button type="button" class="sw" data-theme="ocean"><i style="--s1:#0d47ff;--s2:#00c2ff"></i>Ocean</button>
+    <button type="button" class="sw" data-theme="emerald"><i style="--s1:#00a86b;--s2:#7bff9a"></i>Emerald</button>
+    <button type="button" class="sw" data-theme="violet"><i style="--s1:#7b2ff7;--s2:#ff6bd6"></i>Violet</button>
+    <button type="button" class="sw" data-theme="sunset"><i style="--s1:#ff7a18;--s2:#ffb545"></i>Sunset</button>
+    <button type="button" class="sw" data-theme="crimson"><i style="--s1:#ff2d55;--s2:#ff9f45"></i>Crimson</button>
+    <button type="button" class="sw" data-theme="slate"><i style="--s1:#4a5a72;--s2:#b9c9dd"></i>Slate</button>
+  </div>
+  </section>
+  </div>
+  <div class="err" role="alert" id="fErr"></div>
+  <div class="actions">
+    <button class="btn ghost" id="cancelBtn">Cancel</button>
+    <button class="btn primary" id="saveBtn">Save &amp; start countdown</button>
+  </div>
+</div>
+
+<div class="sheet" id="helpSheet" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
+  <h2 id="helpTitle">Help</h2>
+  <p class="sub">RoomClock shows the local time and the exam countdown. Everything runs on this computer; no network is needed.</p>
+  <div class="keys">
+    <span class="k"><kbd>S</kbd></span><span>Open and close Exam details</span>
+    <span class="k"><kbd>Enter</kbd></span><span>Save the exam details</span>
+    <span class="k"><kbd>Esc</kbd></span><span>Close this panel</span>
+    <span class="k"><kbd>T</kbd></span><span>Switch 12-hour / 24-hour</span>
+    <span class="k"><kbd>A</kbd></span><span>Switch digital / analog</span>
+    <span class="k"><kbd>Shift</kbd><kbd>L</kbd></span><span>Lock or unlock projector controls</span>
+    <span class="k"><kbd>C</kbd></span><span>Next analog face</span>
+    <span class="k"><kbd>F</kbd><kbd>F11</kbd></span><span>Projector full screen</span>
+  </div>
+  <p class="sub">Choose a duration and warning times in Exam details. Sound alerts play at both warnings and at the end. Click anywhere after reopening the app to enable saved sound alerts. During an exam, use Extend to add 5, 10 or 15 minutes.</p>
+  <p class="sub">The countdown ends at the end date and time, even when it falls after midnight or runs for several days. The big countdown adds a Days unit whenever more than 24 hours remain. A start or end time that daylight saving skips is rejected; a repeated time uses its first occurrence.</p>
+  <div class="actions">
+    <button class="btn primary" id="helpClose">Close</button>
+  </div>
+</div>
+
+<div class="sheet" id="aboutSheet" role="dialog" aria-modal="true" aria-labelledby="aboutTitle">
+  <h2 id="aboutTitle">RoomClock - Exam Countdown</h2>
+  <p class="sub">A classroom clock and exam countdown for a projector or a lectern display.</p>
+  <dl class="meta">
+    <dt>Version</dt><dd id="aboutVer" data-version></dd>
+    <dt>Copyright</dt><dd>&copy; 2026 Dr. Xu's Studio</dd>
+    <dt>Engine</dt><dd>Microsoft Edge WebView2</dd>
+    <dt>Settings</dt><dd>Saved on this computer only</dd>
+  </dl>
+  <div class="actions">
+    <button class="btn primary" id="aboutClose">Close</button>
+  </div>
+</div>
+<script src="web/js/time-core.js"></script>
+<script src="web/js/core.js"></script>
+<script src="web/js/clock.js"></script>
+<script src="web/js/audio.js"></script>
+<script src="web/js/countdown.js"></script>
+<script src="web/js/shell.js"></script>
+<script src="web/js/ui.js"></script>
+<script src="web/js/app.js"></script>
+</body>
+</html>
