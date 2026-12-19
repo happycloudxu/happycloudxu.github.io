@@ -4,66 +4,106 @@
             "mastersThesis": [
                 {
                     "edit": false,
-                    "point": "Minh Hai Ha (2018), \"Design of a VCG-Based Double Auction Mechanism for Online Product Bundling,\" <i>Master's Thesis<\/i>, CIS Department, UMass Dartmouth. <b>Tuesday, January 8, 2018, 2:30 PM, Dion 303. <\/b> <a href='..\/Projects\/UMD\/Abstract\/ThesisAbstract-HaiHa.pdf' target='CSEL'>Abstract<\/a>"
+                    "point": "Bee Greenberg (2027), \"Reputation-Aware VCG-Based Task Allocation for Search-and-Rescue with Self-Interested Drone Agents,\" <i>Master's Thesis<\/i>, CIS Department, UMass Dartmouth. Abstract"
                 },
                 {
                     "edit": false,
-                    "point": "Yucong Cao (2018), \"Secure and Reliable Recording of Personnel Employment Histories Using Blockchain Technology,\" <i>Master's Thesis<\/i>, CIS Department, UMass Dartmouth."
+                    "point": "William Girard (2026), \"Enhancing Maritime Safety through Real-Time Marine Visibility Forecasting,\" <i>Master's Thesis<\/i>, CIS Department, UMass Dartmouth, Friday, April 3, 2026. <a href='..\/Projects\/UMD\/Abstract\/ThesisAbstract-William.pdf' target='CSEL'>Abstract<\/a> <a href='https:\/\/ieeexplore.ieee.org\/document\/10585701' target='CSEL'>Paper-1<\/a> <a href='..\/Papers\/UMD\/2019\/CP\/IEEE-ICMI25-Girard-Xu-Yan.pdf' target='CSEL'>Paper-2<\/a> <a href='..\/Papers\/UMD\/2019\/CP\/ResearchPoster-APEX-2025-William.pdf' target='CSEL'>Poster-1<\/a> <a href='..\/Papers\/UMD\/2019\/CP\/ResearchPoster-SigmaXi-2025.pdf' target='CSEL'>Poster-2<\/a> <a href='https:\/\/www.mdpi.com\/1424-8220\/26\/2\/676' target='CSEL'>Paper-3<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Snehashish Srivastava (2026), \"Unsupervised Autoencoder-Based Anomaly Detection for Storm Formation Using Onboard Time-Series Data,\" <i>Master's Thesis<\/i>, CIS Department, UMass Dartmouth. Monday, April 27, 2026. <a href='..\/Projects\/UMD\/Abstract\/ThesisAbstract-Snehashish.pdf' target='CSEL'>Abstract<\/a> <a href='https:\/\/www.jenrs.com\/v05\/i05\/p003\/' target='CSEL'>Paper-1<\/a> <a href='..\/Papers\/UMD\/2019\/CP\/ResearchPoster-MUSTDays-2025.pdf' target='CSEL'>Poster-1<\/a> <a href='..\/Papers\/UMD\/2019\/CP\/ResearchPoster-MUSTDays-2026.pdf' target='CSEL'>Poster-2<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "David Degbor (2025), \"Structurally Adaptive Deep Neural Network Architectures for Dynamic Environments,\" <i>Master's Thesis<\/i>, CIS Department, UMass Dartmouth, Wednesday, November 19, 2025. <a href='..\/Projects\/UMD\/Abstract\/ThesisAbstract-David.pdf' target='CSEL'>Abstract<\/a> <a href='https:\/\/www.astesj.com\/v10\/i06\/p03\/' target='CSEL'>Paper<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Spoorthi Subramanya Bhat (2025), \"A Hybrid Decision Tree with Rule-Based and Deep Learning Nodes for Automated Medical Coding,\" <i>Master's Thesis<\/i>, CIS Department, UMass Dartmouth, Friday, June 13, 2025. <a href='..\/Projects\/UMD\/Abstract\/ThesisAbstract-Spoorthi.pdf' target='CSEL'>Abstract<\/a> <a href='..\/Papers\/UMD\/2019\/CP\/IEEE-BDS25-Bhat-Xu-Carberry.pdf' target='CSEL'>Paper-1<\/a> <a href='..\/Papers\/UMD\/2019\/JP\/Analytics-2026-Rev.pdf' target='CSEL'>Paper-2<\/a>"
                 }
             ],
             "mastersProject": [
                 {
                     "edit": false,
-                    "point": "Joshua LaPlante, (2019), \"A Machine Learning Approach to Automated Medical Coding,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth."
+                    "point": "Kevin Kochanek (2027), TBD, <i>Master's Project<\/i>, CIS Department, UMass Dartmouth."
                 },
                 {
                     "edit": false,
-                    "point": "Alvin Thamrin (2019), \"Enhanced Blockchain Techniques Using Cloud Services for Secure and Reliable Storage of Student Records,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth."
+                    "point": "Aiswarya Rallapalli  (2026), \"A Computational Framework for Bounded Analysis of Minimum Pumping Lengths in Context-Free Languages,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth, Monday, November 30, 2026. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Aiswarya.pdf' target='CSEL'>Abstract<\/a>"
                 },
                 {
                     "edit": false,
-                    "point": "Rui Ming (2019), \"Secure and Reliable Storage of Personal Account Information Using Blockchain Technology,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth."
+                    "point": "Lavanya Murugesan  (2026), \"A Prolog-Based Conversational Expert System for Preliminary Disease Screening,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth, Tuesday, November 17, 2026. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Lavanya.pdf' target='CSEL'>Abstract<\/a> <a href='..\/Papers\/UMD\/2019\/CP\/CSCI2026-Murugesan-Xu.pdf' target='CSEL'>Paper-1<\/a> <a href='..' target='CSEL'>Paper-2<\/a>"
                 },
                 {
                     "edit": false,
-                    "point": "Naoto Nicol (2018), \"A Blockchainless Approach for Trusted Public Construction Bidding,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Naoto.pdf' target='CSEL'>Abstract<\/a>"
+                    "point": "Omokhefe Ilalokhoin (2026), \"Hybrid Transformer and Rule-Based Approach for PHQ-8 Depression Severity Prediction from Clinical Dialogue,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth, Friday, February 13, 2026. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Omokhefe.pdf' target='CSEL'>Abstract<\/a>"
                 },
                 {
                     "edit": false,
-                    "point": "Vishalkumar Limbachiya (2018), \"An Interface for Cloud-Based Records of Student Profiles Using AngularJS,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Vishalkumar.pdf' target='CSEL'>Abstract<\/a>"
+                    "point": "Prathamesh Mane (2025), \"BERT-Powered Deep Learning for Identifying AI-Written Academic Texts,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth, Friday, December 19, 2025. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Prathamesh.pdf' target='CSEL'>Abstract<\/a>"
                 },
                 {
                     "edit": false,
-                    "point": "Rutul H. Parikh (2018), \"A Lightweight and Platform-Independent JSON Editor for Creating and Updating Data-Interchange Files,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Rutul.pdf' target='CSEL'>Abstract<\/a>"
+                    "point": "Snehashish Srivastava (2025), \"Prediction of Storm Formation Through Anomaly Detection with Autoencoder Networks,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth, Friday, May 30, 2025. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Snehashish.pdf' target='CSEL'>Abstract<\/a>"
                 },
                 {
                     "edit": false,
-                    "point": "Minh Hai Ha (2018), \"Applying the VCG Mechanism in Online Auctions for Product Bundling,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-HaiHa.pdf' target='CSEL'>Abstract<\/a>"
+                    "point": "Ryan Joseph (2025), \"AlphaCare+: An AI-Powered, Web-based Screening Tool for the Early Detection of Skin Cancer,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth, Friday, October 4, 2024. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Ryan.pdf' target='CSEL'>Abstract<\/a>"
                 },
                 {
                     "edit": false,
-                    "point": "Hardik Sankhla (2018), \"Prediction and Visualization of Energy Usage for Smart Cities,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Hardik.pdf' target='CSEL'>Abstract<\/a>"
+                    "point": "Aakash Kothapally and Anish K. Kalisetti (2024), \"Integrating AI for Enhanced ICD Code Assignment: A Django-Based Approach,\" <i>Team-Based Master's Project<\/i>, Data Science Program, CIS Department, UMass Dartmouth, Friday, July 26, 2024. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Aakash-Anish.pdf' target='CSEL'>Abstract<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Aravind Pagadala  (2024), \"Prototype Blockchain for Storing Trusted Neural Network Predictive Models,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth, Monday, July 29, 2024. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Aravind.pdf' target='CSEL'>Abstract<\/a>"
                 }
             ],
             "phdDissertation": [
                 {
                     "edit": false,
-                    "point": "Richard de Groof, \"Analysis of Online Product Reviews Using Text Mining,\" <i>Ph.D. Dissertation<\/i>, CIS Department, UMass Dartmouth. <a href='..\/Papers\/UMD\/2009\/CP\/IEEE-BigData-2017-XU.pdf' target='CSEL'>Paper-1<\/a> <a href='..\/Papers\/UMD\/2009\/CP\/ICDATA-2018-XU.pdf' target='CSEL'>Paper-2<\/a> <a href='..\/Papers\/UMD\/2009\/JP\/JECR-XU-2018.pdf' target='CSEL'>Paper-3<\/a>  Paper-4 Paper-5 <a href='..\/Papers\/UMD\/2009\/CP\/ResearchPoster-2018-Richard.pdf' target='CSEL'>Poster<\/a>"
+                    "point": "Snehashish Srivastava, TBD, <i>Ph.D. Dissertation<\/i>, CIS Department, UMass Dartmouth. <a href='https:\/\/www.jenrs.com\/v05\/i05\/p003\/' target='CSEL'>Paper-1<\/a> <a href='..\/Papers\/UMD\/2019\/CP\/ResearchPoster-MUSTDays-2025.pdf' target='CSEL'>Poster-1<\/a> <a href='..\/Papers\/UMD\/2019\/CP\/ResearchPoster-MUSTDays-2026.pdf' target='CSEL'>Poster-2<\/a>"
                 },
                 {
                     "edit": false,
-                    "point": "Jean F. Rahme (2017), \"Software Reliability Models for Cloud-Based Software Rejuvenation Using Dynamic Fault Trees,\" <i><a href='..\/Papers\/UMD\/2009\/BK\/Jean_Rahme_Thesis.pdf' target='CSEL'>Ph.D. Dissertation<\/a><\/i>, CIS Department, UMass Dartmouth, Ph.D. Thesis Proposal Defense (<a href='..\/Projects\/UMD\/Abstract\/ProposalAbstract-JeanRahme.pdf' target='CSEL'>Abstract<\/a>), Friday, February 24, 2017; Ph.D. Thesis Defense (<a href='..\/Projects\/UMD\/Abstract\/PhDThesisAbstract-John.pdf' target='CSEL'>Abstarct<\/a>), Friday, November 3, 2017. <a href='..\/Papers\/UMD\/2009\/CP\/SEKE-2015-XU-2.pdf' target='CSEL'>Paper-1<\/a> <a href='..\/Papers\/UMD\/2009\/JP\/IJSEKE-2015-XU-2.pdf' target='CSEL'>Paper-2<\/a> <a href='..\/Papers\/UMD\/2009\/CP\/IEEE-ATC-2017-XU.pdf' target='CSEL'>Paper-3<\/a> <a href='..\/Papers\/UMD\/2009\/CP\/IEEE-ATC-2017-XU-2.pdf' target='CSEL'>Paper-4<\/a> <a href='..\/Papers\/UMD\/2009\/CP\/ResearchPoster-2017-Jean.pdf' target='CSEL'>Poster<\/a>"
+                    "point": "William Girard, \"LLM-Assisted Knowledge Acquisition for Rule-Based Medical Expert Systems,\" <i>Ph.D. Dissertation<\/i>, CIS Department, UMass Dartmouth. <a href='https:\/\/ieeexplore.ieee.org\/document\/10585701' target='CSEL'>Paper-1<\/a> <a href='..\/Papers\/UMD\/2019\/CP\/IEEE-ICMI25-Girard-Xu-Yan.pdf' target='CSEL'>Paper-2<\/a> <a href='..\/Papers\/UMD\/2019\/CP\/ResearchPoster-APEX-2025-William.pdf' target='CSEL'>Poster-1<\/a> <a href='..\/Papers\/UMD\/2019\/CP\/ResearchPoster-SigmaXi-2025.pdf' target='CSEL'>Poster-2<\/a> <a href='https:\/\/www.mdpi.com\/1424-8220\/26\/2\/676' target='CSEL'>Paper-3<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Joshua Carberry (2024), \"Explainable Hierarchical Fine-Grained ICD Code Assignment Using Large Language Models,\" <i>Ph.D. Dissertation<\/i>, CIS Department, UMass Dartmouth, Ph.D. Thesis Proposal Defense (<a href='..\/Projects\/UMD\/Abstract\/ProposalAbstract-Joshua.pdf' target='CSEL'>Abstract<\/a>), Friday, August 4, 2023; Ph.D. Thesis Defense (<a href='..\/Projects\/UMD\/Abstract\/PhDThesisAbstract-Joshua.pdf' target='CSEL'>Abstarct<\/a>), Friday, August 9, 2024. <a href='..\/Papers\/UMD\/2019\/CP\/IEEE-IRI22-Carberry-Xu.pdf' target='CSEL'>Paper-1<\/a> <a href='..\/Papers\/UMD\/2019\/JP\/IJSC-XU-2022.pdf' target='CSEL'>Paper-2<\/a> <a href='..\/Papers\/UMD\/2019\/CP\/IEEE-ICMI24-Carberry-Xu.pdf' target='CSEL'>Paper-3<\/a> <a href='..\/Papers\/UMD\/2019\/JP\/ASTESJ-2024-Carberry-Xu-Proof.pdf' target='CSEL'>Paper-4<\/a> <a href='..\/Papers\/UMD\/2019\/JP\/IJSC-2023-Rev.pdf' target='CSEL'>Paper-5<\/a> <a href='https:\/\/www.sciencedirect.com\/science\/article\/abs\/pii\/S0164121224002139' target='CSEL'>Paper-6<\/a> <a href='..\/Papers\/UMD\/2019\/CP\/IEEE-BDS25-Bhat-Xu-Carberry.pdf' target='CSEL'>Paper-7<\/a> <a href='..\/Papers\/UMD\/2019\/JP\/Analytics-2026-Rev.pdf' target='CSEL'>Paper-8<\/a> <a href='..\/Papers\/UMD\/2019\/CP\/ResearchPoster-2023-Joshua.pdf' target='CSEL'>Poster-1<\/a> <a href='..\/Papers\/UMD\/2019\/CP\/IndustryDayPoster-Oct-2023.pdf' target='CSEL'>Poster-2<\/a> <a href='..\/Papers\/UMD\/2019\/CP\/ResearchPoster-SigmaXi-2024.pdf' target='CSEL'>Poster-3<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Pratiksha Rakesh Singh, \"Automated Optimization of Classifier Parameters in Partially Connected Deep Neural Networks,\" <i>Ph.D. Dissertation<\/i>, CIS Department, UMass Dartmouth. <a href='https:\/\/www.astesj.com\/v10\/i06\/p03\/' target='CSEL'>Paper<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Yerandy Minaya, TBD, <i>Ph.D. Dissertation<\/i>, CIS Department, UMass Dartmouth."
+                },
+                {
+                    "edit": false,
+                    "point": "Richard de Groof, \"Analysis of Online Product Reviews Using Text Mining,\" <i>Ph.D. Dissertation<\/i>, CIS Department, UMass Dartmouth. <a href='..\/Papers\/UMD\/2009\/CP\/IEEE-BigData-2017-XU.pdf' target='CSEL'>Paper-1<\/a> <a href='..\/Papers\/UMD\/2009\/CP\/ICDATA-2018-XU.pdf' target='CSEL'>Paper-2<\/a> <a href='..\/Papers\/UMD\/2009\/JP\/JECR-XU-2018.pdf' target='CSEL'>Paper-3<\/a> <a href='..\/Papers\/UMD\/2019\/JP\/IJSC-XU-2022.pdf' target='CSEL'>Paper-4<\/a> <a href='..\/Papers\/UMD\/2009\/CP\/2019ABST-Raymond.pdf' target='CSEL'>Abstract-1<\/a> <a href='..\/Papers\/UMD\/2019\/CP\/AMA-Abstract-2019.pdf' target='CSEL'>Abstract-2<\/a> <a href='..\/Papers\/UMD\/2009\/CP\/ResearchPoster-2018-Richard.pdf' target='CSEL'>Poster<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "John Rahme (2018), \"Software Reliability Models for Cloud-Based Software Rejuvenation Using Dynamic Fault Trees,\" <i><a href='..\/Papers\/UMD\/2009\/BK\/Jean_Rahme_Thesis.pdf' target='CSEL'>Ph.D. Dissertation<\/a><\/i>, CIS Department, UMass Dartmouth, Ph.D. Thesis Proposal Defense (<a href='..\/Projects\/UMD\/Abstract\/ProposalAbstract-JeanRahme.pdf' target='CSEL'>Abstract<\/a>), Friday, February 24, 2017; Ph.D. Thesis Defense (<a href='..\/Projects\/UMD\/Abstract\/PhDThesisAbstract-John.pdf' target='CSEL'>Abstarct<\/a>), Friday, November 3, 2017 <b>[the first graduated PhD at the CIS Department]<\/b>. <a href='..\/Papers\/UMD\/2009\/CP\/SEKE-2015-XU-2.pdf' target='CSEL'>Paper-1<\/a> <a href='..\/Papers\/UMD\/2009\/JP\/IJSEKE-2015-XU-2.pdf' target='CSEL'>Paper-2<\/a> <a href='..\/Papers\/UMD\/2009\/CP\/IEEE-ATC-2017-XU.pdf' target='CSEL'>Paper-3<\/a> <a href='..\/Papers\/UMD\/2009\/CP\/IEEE-ATC-2017-XU-2.pdf' target='CSEL'>Paper-4<\/a> <a href='https:\/\/www.sciencedirect.com\/science\/article\/abs\/pii\/S0164121224002139' target='CSEL'>Paper-5<\/a> <a href='..\/Papers\/UMD\/2009\/CP\/ResearchPoster-2017-Jean.pdf' target='CSEL'>Poster<\/a>"
                 },
                 {
                     "edit": false,
                     "point": "Fei Dong (2012), \"Automated Inference of Shilling Behavior in Online Auction Systems,\" <i><a href='..\/Papers\/UMD\/2009\/BK\/Fei_Dong_Dissertation.pdf' target='CSEL'>Ph.D. Dissertation<\/a><\/i>, Department of Computer Science, University of Illinois at Chicago, Co-advised with Dr. Sol M. Shatz. Ph.D. Preliminary Exam, Tuesday, June 1, 2010; Ph.D. Thesis Defense, Monday, April 23, 2012. <a href='..\/Papers\/UMD\/2003\/CP\/ITNG-2009-Shatz.pdf' target='CSEL'>Paper-1<\/a> <a href='..\/Papers\/UMD\/2009\/JP\/CSR-2009.pdf' target='CSEL'>Paper-2<\/a> <a href='..\/Papers\/UMD\/2009\/JP\/IJSEKE-2009.pdf' target='CSEL'>Paper-3<\/a> <a href='..\/Papers\/UMD\/2009\/CP\/SEKE-2010-Fei.pdf' target='CSEL'>Paper-4<\/a> <a href='..\/Papers\/UMD\/2009\/JP\/ECRA-2011.pdf' target='CSEL'>Paper-5<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Zhenhua Yu (2007), \"A Novel \u03c0-Net Based Architecture Description Language for Multi-Agent Systems,\" <i>Ph.D. Dissertation<\/i>, School of Electronics and Information Engineering, Xi'an Jiaotong University, Co-advised with Dr. Yuanli Cai. Ph.D. Thesis Defense, July 2007. <a href='..\/Papers\/UMD\/2003\/JP\/FEEEC-XU-2008.pdf' target='CSEL'>Paper-1<\/a> <a href='..\/Papers\/UMD\/2003\/JP\/JXJU-2007.pdf' target='CSEL'>Paper-2<\/a> <a href='..\/Papers\/UMD\/2003\/JP\/JCD-2007.pdf' target='CSEL'>Paper-3<\/a> <a href='..\/Papers\/UMD\/2003\/JP\/SETP-2007.pdf' target='CSEL'>Paper-4<\/a> <a href='..\/Papers\/UMD\/2009\/JP\/SETP-2014-XU.pdf' target='CSEL'>Paper-5<\/a>"
                 }
             ]
         },
         "visitingScholar": [
             {
                 "edit": false,
-                "point": "Dr. Lexin Zhou, \"Knowledge-Based Online Auctions, Logistics and Supply Chain Trading, Design of Area Logistics Trading Centers Using Online Auction Theories and the Latest Computer Technologies,\" <i>Visiting Scholar<\/i>, <a href='http:\/\/www.gzu.edu.cn\/en\/' target='CSEL'>Guizhou University<\/a>, China, November 2015 - November 2016. <a href='..\/Papers\/UMD\/2009\/CP\/MobileCloud-2017-XU.pdf' target='CSEL'>Paper-1<\/a> Paper-2"
+                "point": "Dr. Lexin Zhou, \"Knowledge-Based Online Auctions, Logistics and Supply Chain Trading, Design of Area Logistics Trading Centers Using Online Auction Theories and the Latest Computer Technologies,\" <i>Visiting Scholar<\/i>, <a href='http:\/\/www.gzu.edu.cn\/en\/' target='CSEL'>Guizhou University<\/a>, China, November 2015 - November 2016. <a href='..\/Papers\/UMD\/2009\/CP\/MobileCloud-2017-XU.pdf' target='CSEL'>Paper-1<\/a> <a href='http:\/\/kns.cnki.net\/kcms\/detail\/11.2835.g3.20191014.1528.004.html' target='CSEL'>Paper-2<\/a>"
             },
             {
                 "edit": false,
@@ -74,6 +114,38 @@
             "mastersThesis": [
                 {
                     "edit": false,
+                    "point": "Brendan Gallagher (2024), \"Efficient Client-Side Security in Cloud Computing: Implementing Data Shifting, Splitting, and Shuffling Techniques,\" <i>Master's Thesis<\/i>, CIS Department, UMass Dartmouth, Wednesday, November 13, 2024. <a href='..\/Projects\/UMD\/Abstract\/ThesisAbstract-Brendan.pdf' target='CSEL'>Abstract<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Brandon Wetzel (2024), \"Ensuring Trustworthiness in Immutable Predictive Models Using Public Blockchain,\" <i>Master's Thesis<\/i>, CIS Department, UMass Dartmouth, Friday, May 3, 2024. <a href='..\/Projects\/UMD\/Abstract\/ThesisAbstract-Brandon.pdf' target='CSEL'>Abstract<\/a> <a href='..\/Papers\/UMD\/2019\/JP\/ASTESJ-2024-Wetzel-Xu-Proof.pdf' target='CSEL'>Paper<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Marcos Felipe (2023), \"Developing a Scalable Solution for Storing On-Chain Big Data in a Consortium Blockchain Network,\" <i>Master's Thesis<\/i>, CIS Department, UMass Dartmouth, Friday, April 14, 2023. <a href='..\/Projects\/UMD\/Abstract\/ThesisAbstract-Marcos.pdf' target='CSEL'>Abstract<\/a> <a href='..\/Papers\/UMD\/2019\/CP\/IEEE-BSC2022-Felipe-Xu.pdf' target='CSEL'>Paper-1<\/a> <a href='..\/Papers\/UMD\/2019\/JP\/ASTESJ-2023-Felipe-Xu.pdf' target='CSEL'>Paper-2<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Shannon Gibbs (2023), \"An Automated Approach to Optimizing the Number of Hidden Neurons in Partially Connected Artificial Neural Networks,\" <i>Master's Thesis<\/i>, CIS Department, UMass Dartmouth, Thursday, April 27, 2023. <a href='..\/Projects\/UMD\/Abstract\/ThesisAbstract-Shannon.pdf' target='CSEL'>Abstract<\/a> <a href='..\/Papers\/UMD\/2019\/CP\/ICDATA21-XU.pdf' target='CSEL'>Paper-1<\/a> <a href='https:\/\/www.astesj.com\/v10\/i06\/p03\/' target='CSEL'>Paper-2<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Rui Ming (2022), \"A Deep Learning Approach to Building Budget-Constrained Models for Big Data Analytics,\" <i>Master's Thesis<\/i>, CIS Department, UMass Dartmouth, Friday, March 4, 2022. <a href='..\/Projects\/UMD\/Abstract\/ThesisAbstract-Rui.pdf' target='CSEL'>Abstract<\/a> <a href='..\/Papers\/UMD\/2019\/CP\/IEEE-BSC2020-XU.pdf' target='CSEL'>Paper-1<\/a> <a href='..\/Papers\/UMD\/2019\/CP\/ICDATA21-XU.pdf' target='CSEL'>Paper-2<\/a> <a href='..\/Papers\/UMD\/2019\/JP\/ASTES-2022-Thamrin-Xu-Ming.pdf' target='CSEL'>Paper-3<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Alvin Thamrin (2021), \"Hierarchical Cloud-Based Consortium Blockchains for Secure and Reliable Big Data Storage Service in Healthcare Systems,\" <i>Master's Thesis<\/i>, CIS Department, UMass Dartmouth, Friday, October 29, 2021. <a href='..\/Projects\/UMD\/Abstract\/ThesisAbstract-Alvin.pdf' target='CSEL'>Abstract<\/a> <a href='..\/Papers\/UMD\/2019\/CP\/IEEE-SOSE-2021-Thamrin-Xu.pdf' target='CSEL'>Paper-1<\/a> <a href='..\/Papers\/UMD\/2019\/CP\/IEEE-BSC2021-Thamrin-Xu.pdf' target='CSEL'>Paper-2<\/a> <a href='..\/Papers\/UMD\/2019\/JP\/ASTES-2022-Thamrin-Xu-Ming.pdf' target='CSEL'>Paper-3<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Joshua Carberry (2021), \"Real-Time Rejuvenation Scheduling for Cloud Systems with Virtualized Software Spares,\" <i>Master's Thesis<\/i>, CIS Department, UMass Dartmouth. <a href='..\/Projects\/UMD\/Abstract\/ThesisAbstract-Joshua.pdf' target='CSEL'>Abstract<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Minh Hai Ha (2019), \"Design of a VCG-Based Double Auction Mechanism for Online Product Bundling,\" <i>Master's Thesis<\/i>, CIS Department, UMass Dartmouth, Tuesday, January 8, 2019. <a href='..\/Projects\/UMD\/Abstract\/ThesisAbstract-HaiHa.pdf' target='CSEL'>Abstract<\/a>"
+                },
+                {
+                    "edit": false,
                     "point": "Vipanch Erram (2017), \"Automated Product Feature Extraction Using Recurrent Neural Networks,\" <i>Master's Thesis<\/i>, CIS Department, UMass Dartmouth, Tuesday, September 5, 2017. <a href='..\/Projects\/UMD\/Abstract\/ThesisAbstract-Vipanch.pdf' target='CSEL'>Abstract<\/a>"
                 },
                 {
@@ -82,7 +154,7 @@
                 },
                 {
                     "edit": false,
-                    "point": "Yuhan Zhang (2015), \"SLTM: A Sentence Level Topic Model for Analysis of Online Product Reviews,\" <i>Master's Thesis<\/i>, CIS Department, UMass Dartmouth. <a href='..\/Projects\/UMD\/Abstract\/ThesisAbstract-Yuhan.pdf' target='CSEL'>Abstract<\/a> <a href='..\/Papers\/UMD\/2009\/CP\/SEKE-2016-XU.pdf' target='CSEL'>Paper<\/a>"
+                    "point": "Yuhan Zhang (2015), \"SLTM: A Sentence Level Topic Model for Analysis of Online Product Reviews,\" <i>Master's Thesis<\/i>, CIS Department, UMass Dartmouth. <a href='..\/Projects\/UMD\/Abstract\/ThesisAbstract-Yuhan.pdf' target='CSEL'>Abstract<\/a> <a href='..\/Papers\/UMD\/2009\/CP\/SEKE-2016-XU.pdf' target='CSEL'>Paper-1<\/a> <a href='..\/Papers\/UMD\/2009\/JP\/JECR-XU-2018.pdf' target='CSEL'>Paper-2<\/a>"
                 },
                 {
                     "edit": false,
@@ -110,7 +182,7 @@
                 },
                 {
                     "edit": false,
-                    "point": "Daniel F. Fitch (2011), \"A Petri Net Model for Secure and Fault Tolerant Cloud Based Information Storage,\" <i>Master's Thesis<\/i>, CIS Department, UMass Dartmouth. <a href='..\/Projects\/UMD\/Abstract\/ThesisAbstract-Daniel.pdf' target='CSEL'>Abstract<\/a> <a href='..\/Papers\/UMD\/2009\/CP\/SEKE-2012-XU.pdf' target='CSEL'>Paper<\/a>"
+                    "point": "Daniel F. Fitch (2011), \"A Petri Net Model for Secure and Fault Tolerant Cloud Based Information Storage,\" <i>Master's Thesis<\/i>, CIS Department, UMass Dartmouth. <a href='..\/Projects\/UMD\/Abstract\/ThesisAbstract-Daniel.pdf' target='CSEL'>Abstract<\/a> <a href='..\/Papers\/UMD\/2009\/CP\/SEKE-2012-XU.pdf' target='CSEL'>Paper-1<\/a> <a href='..\/Papers\/UMD\/2009\/JP\/IJSEKE-XU-2013.pdf' target='CSEL'>Paper-2<\/a>"
                 },
                 {
                     "edit": false,
@@ -118,7 +190,7 @@
                 },
                 {
                     "edit": false,
-                    "point": "Benjamin J. Ford (2010), \"Data Mining Approaches for Detection of Suspicious Bidders in Online Auctions,\" <i>Master's Thesis<\/i>, CIS Department, UMass Dartmouth. <a href='..\/Projects\/UMD\/Abstract\/ThesisAbstract-Ben.pdf' target='CSEL'>Abstract<\/a> <a href='..\/Papers\/UMD\/2009\/CP\/ICAI-2010-XU.pdf' target='CSEL'>Paper<\/a>"
+                    "point": "Benjamin J. Ford (2010), \"Data Mining Approaches for Detection of Suspicious Bidders in Online Auctions,\" <i>Master's Thesis<\/i>, CIS Department, UMass Dartmouth. <a href='..\/Projects\/UMD\/Abstract\/ThesisAbstract-Ben.pdf' target='CSEL'>Abstract<\/a> <a href='..\/Papers\/UMD\/2009\/CP\/ICAI-2010-XU.pdf' target='CSEL'>Paper-1<\/a> <a href='..\/Papers\/UMD\/2009\/JP\/CJ-XU-2013.pdf' target='CSEL'>Paper-2<\/a>"
                 },
                 {
                     "edit": false,
@@ -150,6 +222,86 @@
                 }
             ],
             "mastersProject": [
+                {
+                    "edit": false,
+                    "point": "Oleksandra Poliakhova (2023), \"FoodApp: a Web-Based Food Diary and Symptom Tracking Application for Digestive Health,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth, Monday, May 29, 2023. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Oleksandra.pdf' target='CSEL'>Abstract<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Richard Gazzo (2023), \"Cloud-Based Secure Storage of User Account Information Using Amazon Web Services,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth, Wednesday, April 5, 2023. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Richard.pdf' target='CSEL'>Abstract<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Patrick F. Lee (2022), \"A Secure and Reliable Approach to Browser-Based Peer-to-Peer Video Conferencing,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth, Friday, November 11, 2022. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Patrick.pdf' target='CSEL'>Abstract<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Aditya Shah (2022), \"Developing a Secure and Reliable Electronic Voting System Using Ethereum Blockchain,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth, Monday, July 25, 2022. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Aditya.pdf' target='CSEL'>Abstract<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Alex Sluborski (2022), \"PostureCheck: A Real-Time Posture Tracking and Assessment Tool Using Deep Neural Networks,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth, Friday, April 29, 2022. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Alex.pdf' target='CSEL'>Abstract<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Salim Laaguel (2021), \"An On-Device Deep Learning Approach to Monitoring and Detecting Fall Incidents of Elderly People,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth, Monday, May 3, 2021. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Salim.pdf' target='CSEL'>Abstract<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Vinayak Nataraj (2021), A Real-Time Fall Detection and Alert System for Elderly People Using Deep Neural Networks, <i>Master's Project<\/i>, CIS Department, UMass Dartmouth, January 18, 2021. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Vinayak.pdf' target='CSEL'>Abstract<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Asfina Shabbir (2021), Using k-Means Clustering to Support Semantic Search in Emails, <i>Master's Project<\/i>, CIS Department, UMass Dartmouth, January 2, 2021. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Asfina.pdf' target='CSEL'>Abstract<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Timothy Lee (2020), Scalable Contact Tracking Mobile App Using Clean Architecture Principles and Microservices, <i>Master's Project<\/i>, CIS Department, UMass Dartmouth, UMass Dartmouth, November 20, 2020. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Timothy.pdf' target='CSEL'>Abstract<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Naisargi Patel (2020), \"A Trusted and Easy-to-Use Cloud-Based User Account Management System,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth, UMass Dartmouth, May 18, 2020. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Naisargi.pdf' target='CSEL'>Abstract<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Hely Sanjiv Parikh (2020), \"Deep Learning Based Prediction of Medical Conditions Using Radiographic Images,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth, May 18, 2020. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Hely.pdf' target='CSEL'>Abstract<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Alvin Thamrin (2020), \"Enhanced Blockchain Techniques Using Cloud Services for Secure and Reliable Storage of Student Records,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth, February 18, 2020. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Alvin.pdf' target='CSEL'>Abstract<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Joshua LaPlante (2019), \"A Machine Learning Approach to Automated Medical Coding,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth, December 6, 2019. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Joshua.pdf' target='CSEL'>Abstract<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Mansoor Kamthewala (2019), \"Design and Implementation of an Online JSON Editor for Dynamic Web Applications,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth, November 18, 2019. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Mansoor.pdf' target='CSEL'>Abstract<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Rui Ming (2019), \"Secure and Reliable Storage of Personal Account Information Using Blockchain Technology,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth, Thursday, August 22, 2019. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-RuiMing.pdf' target='CSEL'>Abstract<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Naoto Nicol (2018), \"A Blockchainless Approach for Trusted Public Construction Bidding,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Naoto.pdf' target='CSEL'>Abstract<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Vishalkumar Limbachiya (2018), \"An Interface for Cloud-Based Records of Student Profiles Using AngularJS,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Vishalkumar.pdf' target='CSEL'>Abstract<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Rutul H. Parikh (2018), \"A Lightweight and Platform-Independent JSON Editor for Creating and Updating Data-Interchange Files,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Rutul.pdf' target='CSEL'>Abstract<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Minh Hai Ha (2018), \"Applying the VCG Mechanism in Online Auctions for Product Bundling,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-HaiHa.pdf' target='CSEL'>Abstract<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Hardik Sankhla (2018), \"Prediction and Visualization of Energy Usage for Smart Cities,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Hardik.pdf' target='CSEL'>Abstract<\/a>"
+                },
                 {
                     "edit": false,
                     "point": "Yucong Cao (2017), \"An Efficient and Secure Personal Cloud Storage on Google App Engine,\" <i>Master's Project<\/i>, CIS Department, UMass Dartmouth. <a href='..\/Projects\/UMD\/Abstract\/ProjectAbstract-Yucong.pdf' target='CSEL'>Abstract<\/a>"
@@ -374,11 +526,15 @@
             "phdDissertation": [
                 {
                     "edit": false,
-                    "point": "Fei Dong (2012), \"Automated Inference of Shilling Behavior in Online Auction Systems,\" <i>Ph.D. Dissertation<\/i>, Department of Computer Science, University of Illinois at Chicago, Co-advised with Dr. Sol M. Shatz."
+                    "point": "Jean F. Rahme (2017), \"Software Reliability Models for Cloud-Based Software Rejuvenation Using Dynamic Fault Trees,\" <i><a href='..\/Papers\/UMD\/2009\/BK\/Jean_Rahme_Thesis.pdf' target='CSEL'>Ph.D. Dissertation<\/a><\/i>, CIS Department, UMass Dartmouth, Ph.D. Thesis Proposal Defense (<a href='..\/Projects\/UMD\/Abstract\/ProposalAbstract-JeanRahme.pdf' target='CSEL'>Abstract<\/a>), Friday, February 24, 2017; Ph.D. Thesis Defense (<a href='..\/Projects\/UMD\/Abstract\/PhDThesisAbstract-John.pdf' target='CSEL'>Abstarct<\/a>), Friday, November 3, 2017 <b>[the first graduated PhD at the CIS Department]<\/b>. <a href='..\/Papers\/UMD\/2009\/CP\/SEKE-2015-XU-2.pdf' target='CSEL'>Paper-1<\/a> <a href='..\/Papers\/UMD\/2009\/JP\/IJSEKE-2015-XU-2.pdf' target='CSEL'>Paper-2<\/a> <a href='..\/Papers\/UMD\/2009\/CP\/IEEE-ATC-2017-XU.pdf' target='CSEL'>Paper-3<\/a> <a href='..\/Papers\/UMD\/2009\/CP\/IEEE-ATC-2017-XU-2.pdf' target='CSEL'>Paper-4<\/a> <a href='..\/Papers\/UMD\/2009\/CP\/ResearchPoster-2017-Jean.pdf' target='CSEL'>Poster<\/a>"
                 },
                 {
                     "edit": false,
-                    "point": "Zhenhua Yu (2007), \"A Novel \u03c0-Net Based Architecture Description Language for Multi-Agent Systems,\" <i>Ph.D. Dissertation<\/i>, School of Electronics and Information Engineering, Xi'an Jiaotong University, Co-advised with Dr. Yuanli Cai."
+                    "point": "Fei Dong (2012), \"Automated Inference of Shilling Behavior in Online Auction Systems,\" <i><a href='..\/Papers\/UMD\/2009\/BK\/Fei_Dong_Dissertation.pdf' target='CSEL'>Ph.D. Dissertation<\/a><\/i>, Department of Computer Science, University of Illinois at Chicago, Co-advised with Dr. Sol M. Shatz. Ph.D. Preliminary Exam, Tuesday, June 1, 2010; Ph.D. Thesis Defense, Monday, April 23, 2012. <a href='..\/Papers\/UMD\/2003\/CP\/ITNG-2009-Shatz.pdf' target='CSEL'>Paper-1<\/a> <a href='..\/Papers\/UMD\/2009\/JP\/CSR-2009.pdf' target='CSEL'>Paper-2<\/a> <a href='..\/Papers\/UMD\/2009\/JP\/IJSEKE-2009.pdf' target='CSEL'>Paper-3<\/a> <a href='..\/Papers\/UMD\/2009\/CP\/SEKE-2010-Fei.pdf' target='CSEL'>Paper-4<\/a> <a href='..\/Papers\/UMD\/2009\/JP\/ECRA-2011.pdf' target='CSEL'>Paper-5<\/a>"
+                },
+                {
+                    "edit": false,
+                    "point": "Zhenhua Yu (2007), \"A Novel \u03c0-Net Based Architecture Description Language for Multi-Agent Systems,\" <i>Ph.D. Dissertation<\/i>, School of Electronics and Information Engineering, Xi'an Jiaotong University, Co-advised with Dr. Yuanli Cai. Ph.D. Thesis Defense, July 2007. <a href='..\/Papers\/UMD\/2003\/JP\/FEEEC-XU-2008.pdf' target='CSEL'>Paper-1<\/a> <a href='..\/Papers\/UMD\/2003\/JP\/JXJU-2007.pdf' target='CSEL'>Paper-2<\/a> <a href='..\/Papers\/UMD\/2003\/JP\/JCD-2007.pdf' target='CSEL'>Paper-3<\/a> <a href='..\/Papers\/UMD\/2003\/JP\/SETP-2007.pdf' target='CSEL'>Paper-4<\/a> <a href='..\/Papers\/UMD\/2009\/JP\/SETP-2014-XU.pdf' target='CSEL'>Paper-5<\/a>"
                 }
             ]
         }
